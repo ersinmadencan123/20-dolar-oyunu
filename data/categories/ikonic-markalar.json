@@ -1,0 +1,569 @@
+{
+  "id": "ikonic-markalar",
+  "name": "Efsane Markalar & Küresel Devler",
+  "emoji": "🏷️",
+  "difficulty": "medium",
+  "color": "from-rose-600 to-amber-500",
+  "tagline": "Dünyanın en güçlü holdingini kur, hangi devleri portföyüne katacaksın?",
+  "judgePersona": "Wall Street tecrübeli, marka stratejisi ve reklamcılık tarihine hakim sivri dilli bir CEO",
+  "items": [
+    {
+      "id": "apple-ekosistem",
+      "name": "Elmalı Teknoloji Devi (Apple)",
+      "emoji": "🍎",
+      "basePoints": 29,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Yeni model çıkınca insanlar bir gece önceden kuyruğa girer.",
+      "tags": [
+        "tech",
+        "luxury",
+        "legend"
+      ]
+    },
+    {
+      "id": "google-arama",
+      "name": "Bilgi İmparatorluğu (Google)",
+      "emoji": "🔍",
+      "basePoints": 29,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Adı fiile dönüşmüş, her sorunun ilk durağı.",
+      "tags": [
+        "tech",
+        "global",
+        "legend"
+      ]
+    },
+    {
+      "id": "nike-swoosh",
+      "name": "Spor ve Sokak İkonu (Nike)",
+      "emoji": "👟",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Tek bir tik işaretiyle dünyaya ilham veren tasarım gücü.",
+      "tags": [
+        "fashion",
+        "sport"
+      ]
+    },
+    {
+      "id": "lego-bloklari",
+      "name": "Yaratıcılık Krallığı (LEGO)",
+      "emoji": "🧱",
+      "basePoints": 27,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "7'den 77'ye herkesin sevdiği, çıplak ayağa basınca tehlikeli dev.",
+      "tags": [
+        "toy",
+        "legend",
+        "funny"
+      ]
+    },
+    {
+      "id": "spotify-muzik",
+      "name": "Yıl Sonu Özeti Kralı (Spotify)",
+      "emoji": "🎧",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Aralık ayında herkesin müzik zevkini dünyaya ifşa eder.",
+      "tags": [
+        "tech",
+        "media"
+      ]
+    },
+    {
+      "id": "netflix-yayin",
+      "name": "Bir Bölüm Daha Makinesi (Netflix)",
+      "emoji": "🎬",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Tudum sesi duyulunca gece 03:00'e kadar uyku iptal.",
+      "tags": [
+        "media",
+        "global"
+      ]
+    },
+    {
+      "id": "toyota-dayanikli",
+      "name": "Bozulmayı Unutan Otomotiv Devi (Toyota)",
+      "emoji": "🚗",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "500.000 kilometrede bile sadece yağ değiştirip yoluna gider.",
+      "tags": [
+        "auto",
+        "reliable"
+      ]
+    },
+    {
+      "id": "ikea-mobilya",
+      "name": "İsveç Köfteli Mobilya Labirenti (IKEA)",
+      "emoji": "🛋️",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Bir bardak almaya girip iki dolap ve köfteyle çıkarsın.",
+      "tags": [
+        "retail",
+        "funny"
+      ]
+    },
+    {
+      "id": "nintendo-oyun",
+      "name": "Nesillerin Neşesi Oyun Devi (Nintendo)",
+      "emoji": "🎮",
+      "basePoints": 27,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "40 yıldır aynı karakterlerle rekor kıran sihirli stüdyo.",
+      "tags": [
+        "gaming",
+        "legend"
+      ]
+    },
+    {
+      "id": "thy-ucus",
+      "name": "Dünyanın En Çok Ülkesine Uçan Havayolu (THY)",
+      "emoji": "✈️",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Uçak içi ikramları ve küresel ağıyla gurur kaynağı.",
+      "tags": [
+        "travel",
+        "local",
+        "global"
+      ]
+    },
+    {
+      "id": "sony-elektronik",
+      "name": "PlayStation ve Kamera Efsanesi (Sony)",
+      "emoji": "📷",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Walkman'den konsola eğlence teknolojisinin ustası.",
+      "tags": [
+        "tech",
+        "gaming"
+      ]
+    },
+    {
+      "id": "rolex-saat",
+      "name": "Prestij ve Zamanın Zirvesi (Rolex)",
+      "emoji": "⌚",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Sadece saati değil statüyü gösteren İsviçre efsanesi.",
+      "tags": [
+        "luxury",
+        "classic"
+      ]
+    },
+    {
+      "id": "amazon-kargo",
+      "name": "Ertesi Gün Kapında E-Ticaret Devi (Amazon)",
+      "emoji": "📦",
+      "basePoints": 28,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Kitapçıdan başlayıp bulut ve lojistik imparatorluğuna dönüştü.",
+      "tags": [
+        "retail",
+        "tech",
+        "global"
+      ]
+    },
+    {
+      "id": "sahte-taklit-marka",
+      "name": "İki Harfi Yanlış Pazar Taklidi Marka",
+      "emoji": "🩳",
+      "basePoints": -6,
+      "rarity": "cursed",
+      "difficulty": "easy",
+      "description": "İlk yıkamada logosu soldu, dikişleri bağımsızlığını ilan etti.",
+      "tags": [
+        "cursed",
+        "fashion",
+        "funny"
+      ]
+    },
+    {
+      "id": "nvidia-cip",
+      "name": "Yapay Zeka Çağının Çip Kralı (NVIDIA)",
+      "emoji": "⚡",
+      "basePoints": 29,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "Oyun ekran kartından tüm AI devriminin motoruna dönüştü.",
+      "tags": [
+        "tech",
+        "legend"
+      ]
+    },
+    {
+      "id": "ferrari-kirmizi",
+      "name": "Kırmızı Hız ve Tutku Sembolü (Ferrari)",
+      "emoji": "🏎️",
+      "basePoints": 27,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "Reklam vermeye bile ihtiyaç duymayan İtalyan şahlanan atı.",
+      "tags": [
+        "auto",
+        "luxury",
+        "legend"
+      ]
+    },
+    {
+      "id": "samsung-dev",
+      "name": "Telefondan Gemiye Her Şeyi Üreten Dev (Samsung)",
+      "emoji": "📱",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "Ekran teknolojileri ve dev sanayi gücü bir arada.",
+      "tags": [
+        "tech",
+        "global"
+      ]
+    },
+    {
+      "id": "disney-sihir",
+      "name": "Masallar ve Tema Parklar İmparatorluğu (Disney)",
+      "emoji": "🏰",
+      "basePoints": 27,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "Çocukluğun en büyük stüdyolarını tek çatıda topladı.",
+      "tags": [
+        "media",
+        "legend"
+      ]
+    },
+    {
+      "id": "adidas-uc-cizgi",
+      "name": "Üç Çizgili Spor Klasiği (Adidas)",
+      "emoji": "⚽",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Dünya Kupası toplarından sokak modasına zamansız stil.",
+      "tags": [
+        "fashion",
+        "sport"
+      ]
+    },
+    {
+      "id": "starbucks-kahve",
+      "name": "Bardağa Adını Yanlış Yazan Kahve Zinciri",
+      "emoji": "☕",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Her şehrin köşesinde aynı koku ve serbest çalışma masası.",
+      "tags": [
+        "food",
+        "global",
+        "funny"
+      ]
+    },
+    {
+      "id": "bosch-alman",
+      "name": "Evden Sanayiye Güvenilir Mühendislik (Bosch)",
+      "emoji": "🔧",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Matkaptan çamaşır makinesine sessiz ve sağlam performans.",
+      "tags": [
+        "reliable",
+        "tech"
+      ]
+    },
+    {
+      "id": "lego-degil-patagonia",
+      "name": "Doğa Dostu Dış Giyim Öncüsü (Patagonia)",
+      "emoji": "🏔️",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Kârını gezegeni korumaya adayan saygın marka kültürü.",
+      "tags": [
+        "fashion",
+        "eco"
+      ]
+    },
+    {
+      "id": "red-bull-kanat",
+      "name": "Ekstrem Sporlar ve F1 Sponsoru (Red Bull)",
+      "emoji": "🐂",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "İçecekten çok adrenalin ve medya imparatorluğu kurdu.",
+      "tags": [
+        "sport",
+        "media"
+      ]
+    },
+    {
+      "id": "dyson-hava",
+      "name": "Tasarım Harikası Süpürge ve Kurutucu (Dyson)",
+      "emoji": "🌪️",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Sıradan ev aletini statü sembolüne çeviren mühendislik.",
+      "tags": [
+        "tech",
+        "luxury"
+      ]
+    },
+    {
+      "id": "getir-dakika",
+      "name": "Dakikalar İçinde Kapında Yerli Girişim (Getir)",
+      "emoji": "🛵",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Mor kuryelerle hızlı teslimat kavramını dünyaya tanıttı.",
+      "tags": [
+        "local",
+        "retail"
+      ]
+    },
+    {
+      "id": "mavi-jean",
+      "name": "Türkiye'den Dünyaya Açılan Denim Markası (Mavi)",
+      "emoji": "👖",
+      "basePoints": 21,
+      "rarity": "common",
+      "difficulty": "medium",
+      "description": "Rahat kesimi ve ikonik reklamlarıyla nesillerin tercihi.",
+      "tags": [
+        "local",
+        "fashion"
+      ]
+    },
+    {
+      "id": "iflas-eden-nostalji",
+      "name": "İnterneti Küçümseyip Batan Video Kaset Zinciri",
+      "emoji": "📼",
+      "basePoints": -8,
+      "rarity": "cursed",
+      "difficulty": "medium",
+      "description": "Dijital çağı kaçırdı, tarih kitaplarına ders diye girdi.",
+      "tags": [
+        "cursed",
+        "media",
+        "funny"
+      ]
+    },
+    {
+      "id": "gizli-abonelik",
+      "name": "İptal Butonu 14 Sayfa Derinde Olan Marka",
+      "emoji": "🕸️",
+      "basePoints": -6,
+      "rarity": "cursed",
+      "difficulty": "medium",
+      "description": "Üye olmak 3 saniye, ayrılmak için noter onayı gerekiyor.",
+      "tags": [
+        "cursed",
+        "tech",
+        "funny"
+      ]
+    },
+    {
+      "id": "asml-litografi",
+      "name": "Dünyadaki Tüm Gelişmiş Çipleri Üreten Makine (ASML)",
+      "emoji": "🔬",
+      "basePoints": 28,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Kimse adını bilmez ama o olmadan tek modern telefon yapılamaz.",
+      "tags": [
+        "tech",
+        "legend"
+      ]
+    },
+    {
+      "id": "tsmc-dokumhane",
+      "name": "Gezegenin Silikon Kalbi Çip Fabrikası (TSMC)",
+      "emoji": "💾",
+      "basePoints": 28,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Teknoloji devlerinin tamamı sıraya girip çipini burada bastırır.",
+      "tags": [
+        "tech",
+        "global",
+        "legend"
+      ]
+    },
+    {
+      "id": "leica-lens",
+      "name": "Fotoğrafçılığın Zirvesi Alman Optik (Leica)",
+      "emoji": "📸",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Kırmızı noktasıyla yüzyıllık keskinlik ve sanat mirası.",
+      "tags": [
+        "luxury",
+        "classic"
+      ]
+    },
+    {
+      "id": "steinway-piyano",
+      "name": "Konser Salonlarının Tartışmasız Piyanosu (Steinway)",
+      "emoji": "🎹",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Dünya piyanistlerinin %95'inin tercih ettiği el işçiliği.",
+      "tags": [
+        "luxury",
+        "classic"
+      ]
+    },
+    {
+      "id": "victorinox-caki",
+      "name": "Her Derde Deva İsviçre Çakısı (Victorinox)",
+      "emoji": "🔪",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "1897'den beri cepte taşınan efsanevi çok amaçlı güven.",
+      "tags": [
+        "reliable",
+        "classic"
+      ]
+    },
+    {
+      "id": "michelin-lastik",
+      "name": "Lastik Satmak İçin Gurme Rehberi Kuran Dev (Michelin)",
+      "emoji": "⭐",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Pazarlama tarihinin en dahi hamlesiyle iki sektöre birden hükmetti.",
+      "tags": [
+        "auto",
+        "food",
+        "legend"
+      ]
+    },
+    {
+      "id": "ykk-fermuar",
+      "name": "Dünyadaki Fermuarların Yarısını Üreten Sessiz Dev (YKK)",
+      "emoji": "🧥",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Şu an üzerindeki monta bak, büyük ihtimalle orada yazıyor!",
+      "tags": [
+        "reliable",
+        "global"
+      ]
+    },
+    {
+      "id": "moleskine-defter",
+      "name": "Yazarların ve Sanatçıların İkonik Defteri",
+      "emoji": "📓",
+      "basePoints": 20,
+      "rarity": "common",
+      "difficulty": "hard",
+      "description": "Lastikli siyah kapağıyla fikirlerin en şık evi.",
+      "tags": [
+        "classic",
+        "fashion"
+      ]
+    },
+    {
+      "id": "zippo-cakmak",
+      "name": "Ömür Boyu Garantili Rüzgar Geçirmez İkon",
+      "emoji": "🔥",
+      "basePoints": 21,
+      "rarity": "common",
+      "difficulty": "hard",
+      "description": "Kapak açılış sesi bile tescilli tasarım klasiği.",
+      "tags": [
+        "classic",
+        "reliable"
+      ]
+    },
+    {
+      "id": "pixar-animasyon",
+      "name": "Her Filmiyle Ağlatıp Güldüren Stüdyo (Pixar)",
+      "emoji": "💡",
+      "basePoints": 27,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Zıplayan masa lambası çıktığında kalitenin garantisi verilir.",
+      "tags": [
+        "media",
+        "legend"
+      ]
+    },
+    {
+      "id": "patlayan-pr-krizi",
+      "name": "Yanlış Tweet Yüzünden Hissesi %40 Düşen Şirket",
+      "emoji": "📉",
+      "basePoints": -7,
+      "rarity": "cursed",
+      "difficulty": "hard",
+      "description": "Sosyal medya stajyeri kişisel hesabıyla kurumsal hesabı karıştırdı.",
+      "tags": [
+        "cursed",
+        "funny"
+      ]
+    },
+    {
+      "id": "bitmeyen-reklam",
+      "name": "5 Saniye Sonra Geçilemeyen 30 Saniyelik Reklam",
+      "emoji": "📢",
+      "basePoints": -5,
+      "rarity": "cursed",
+      "difficulty": "hard",
+      "description": "Kullanıcıların markadan koşarak uzaklaşmasını garantiler.",
+      "tags": [
+        "cursed",
+        "media"
+      ]
+    },
+    {
+      "id": "valve-steam",
+      "name": "PC Oyuncularının Kalesi (Steam)",
+      "emoji": "🎮",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Yaz indirimlerinde cüzdanları boşaltan efsane platform.",
+      "tags": [
+        "gaming",
+        "tech"
+      ]
+    },
+    {
+      "id": "pasabahce-cam",
+      "name": "İnce Belli Çay Bardağının Ustası (Paşabahçe)",
+      "emoji": "🫖",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Türkiye'nin her evinde mutlaka en az bir rafı bulunan tasarım mirası.",
+      "tags": [
+        "local",
+        "classic"
+      ]
+    }
+  ]
+}

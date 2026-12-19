@@ -1,0 +1,578 @@
+{
+  "id": "hayvanlar-alemi",
+  "name": "Vahşi Doğa & Hayvanlar Alemi",
+  "emoji": "🦁",
+  "difficulty": "easy",
+  "color": "from-lime-500 to-emerald-700",
+  "tagline": "Doğanın en güçlü sürüsünü kur, avcı mı olacaksın av mı?",
+  "judgePersona": "Belgesel sesiyle konuşan, hayvan davranışlarına hayran ama esprili bir doğa bilimci",
+  "items": [
+    {
+      "id": "afrika-aslani",
+      "name": "Yeleli Savana Kralı Aslan",
+      "emoji": "🦁",
+      "basePoints": 28,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Kükremesi 8 kilometre öteden duyulur; günde 18 saat uyur.",
+      "tags": [
+        "predator",
+        "land",
+        "legend"
+      ]
+    },
+    {
+      "id": "cita",
+      "name": "Saatte 120 km Koşan Çita",
+      "emoji": "🐆",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Doğanın spor otomobili, 3 saniyede 100'e çıkar.",
+      "tags": [
+        "predator",
+        "speed",
+        "land"
+      ]
+    },
+    {
+      "id": "afrika-fili",
+      "name": "Hafızası Fil Gibi Dev Afrika Fili",
+      "emoji": "🐘",
+      "basePoints": 27,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Karadaki en ağır güç; hem akıllı hem yıkıcı.",
+      "tags": [
+        "giant",
+        "smart",
+        "land"
+      ]
+    },
+    {
+      "id": "orkinos-orka",
+      "name": "Okyanusun Zeki Avcısı Katil Balina",
+      "emoji": "🐋",
+      "basePoints": 29,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Köpekbalıklarının bile yolunu değiştirdiği deniz stratejisti.",
+      "tags": [
+        "predator",
+        "water",
+        "legend"
+      ]
+    },
+    {
+      "id": "kel-kartal",
+      "name": "3 km Öteden Gören Dev Kartal",
+      "emoji": "🦅",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Gökyüzünün tartışmasız keskin nişancısı.",
+      "tags": [
+        "air",
+        "predator"
+      ]
+    },
+    {
+      "id": "yunus",
+      "name": "Sonarlı ve Oyuncu Şişe Burunlu Yunus",
+      "emoji": "🐬",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Takım çalışması ve zekada denizlerin bir numarası.",
+      "tags": [
+        "water",
+        "smart"
+      ]
+    },
+    {
+      "id": "kutup-ayisi",
+      "name": "Buzulların Beyaz Devi Kutup Ayısı",
+      "emoji": "🐻‍❄️",
+      "basePoints": 27,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Eksi 40 derecede keyifle yüzen devasa avcı.",
+      "tags": [
+        "predator",
+        "cold",
+        "giant"
+      ]
+    },
+    {
+      "id": "penguen",
+      "name": "Smokinli İmparator Penguen",
+      "emoji": "🐧",
+      "basePoints": 19,
+      "rarity": "common",
+      "difficulty": "easy",
+      "description": "Karada paytak paytak yürür ama suda torpido gibidir.",
+      "tags": [
+        "water",
+        "cold",
+        "cute"
+      ]
+    },
+    {
+      "id": "panda",
+      "name": "Bambu Aşığı Sevimli Dev Panda",
+      "emoji": "🐼",
+      "basePoints": 18,
+      "rarity": "common",
+      "difficulty": "easy",
+      "description": "Tek taktiği yuvarlanmak ve herkesin kalbini kazanmak.",
+      "tags": [
+        "cute",
+        "land",
+        "funny"
+      ]
+    },
+    {
+      "id": "tembel-hayvan",
+      "name": "Dakikada 2 Metre Giden Tembel Hayvan",
+      "emoji": "🦥",
+      "basePoints": 7,
+      "rarity": "cursed",
+      "difficulty": "easy",
+      "description": "Tehlike geldiğinde kaçmayı ertesi haftaya erteleyen filozof.",
+      "tags": [
+        "cursed",
+        "funny",
+        "cute"
+      ]
+    },
+    {
+      "id": "ahtapot",
+      "name": "Üç Kalpli Kaçış Ustası Ahtapot",
+      "emoji": "🐙",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Renk değiştirir, kavanoz açar, her delikten sızar.",
+      "tags": [
+        "water",
+        "smart",
+        "stealth"
+      ]
+    },
+    {
+      "id": "zurafa",
+      "name": "5.5 Metrelik Gözetleme Kulesi Zürafa",
+      "emoji": "🦒",
+      "basePoints": 20,
+      "rarity": "common",
+      "difficulty": "easy",
+      "description": "Savanadaki tüm dedikoduları en yüksekten izler.",
+      "tags": [
+        "land",
+        "giant"
+      ]
+    },
+    {
+      "id": "kanguru",
+      "name": "Boksör Keseli Dev Kanguru",
+      "emoji": "🦘",
+      "basePoints": 21,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Tek zıplayışta 9 metre gider, tekmesi kamyon gibi.",
+      "tags": [
+        "land",
+        "power"
+      ]
+    },
+    {
+      "id": "karga",
+      "name": "Yüzleri Unutmayan Zeki Kuzgun",
+      "emoji": "🐦‍⬛",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Alet kullanır, bulmaca çözer, kin tutar.",
+      "tags": [
+        "air",
+        "smart"
+      ]
+    },
+    {
+      "id": "bal-porsugu",
+      "name": "Korkusuz Efsane Bal Porsuğu",
+      "emoji": "🦡",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "Aslanlara bile kafa tutan, doğanın en inatçı savaşçısı.",
+      "tags": [
+        "predator",
+        "legend",
+        "chaotic"
+      ]
+    },
+    {
+      "id": "bukalemun",
+      "name": "360 Derece Gözlü Görünmez Bukalemun",
+      "emoji": "🦎",
+      "basePoints": 20,
+      "rarity": "common",
+      "difficulty": "medium",
+      "description": "Saniyede ortama karışır, diliyle sineği havada kapar.",
+      "tags": [
+        "stealth",
+        "land"
+      ]
+    },
+    {
+      "id": "komodo-ejderi",
+      "name": "Tarih Öncesi Dev Komodo Ejderi",
+      "emoji": "🐊",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "Günümüzde yaşayan gerçek ejderha.",
+      "tags": [
+        "predator",
+        "giant"
+      ]
+    },
+    {
+      "id": "kapibara",
+      "name": "Herkesle Dost Olan Sakin Kapibara",
+      "emoji": "🐹",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Timsahların bile sırtında oturmasına izin verdiği barış elçisi.",
+      "tags": [
+        "cute",
+        "funny",
+        "water"
+      ]
+    },
+    {
+      "id": "gergedan",
+      "name": "Zırhlı Boynuzlu Tank Gergedan",
+      "emoji": "🦏",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "Koşmaya başladığında önüne duvar koysan yıkılır.",
+      "tags": [
+        "giant",
+        "power",
+        "land"
+      ]
+    },
+    {
+      "id": "mavi-balina",
+      "name": "Dünyanın En Büyük Canlısı Mavi Balina",
+      "emoji": "🐳",
+      "basePoints": 28,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "Kalbi bir otomobil büyüklüğünde, sesi okyanusu aşar.",
+      "tags": [
+        "water",
+        "giant",
+        "legend"
+      ]
+    },
+    {
+      "id": "baykus",
+      "name": "Sıfır Sesle Uçan Gece Baykuşu",
+      "emoji": "🦉",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Kafasını 270 derece çeviren sessiz gece bekçisi.",
+      "tags": [
+        "air",
+        "stealth"
+      ]
+    },
+    {
+      "id": "su-aygiri",
+      "name": "Nehirlerin Gerçek Patronu Su Aygırı",
+      "emoji": "🦛",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "Sevimli görünür ama timsahları bile nehirde hizaya sokar.",
+      "tags": [
+        "water",
+        "power",
+        "giant"
+      ]
+    },
+    {
+      "id": "kunduz",
+      "name": "Doğanın Baraj Mühendisi Kunduz",
+      "emoji": "🦫",
+      "basePoints": 21,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Nehir akışını beğenmezse kendi gölünü inşa eder.",
+      "tags": [
+        "water",
+        "smart"
+      ]
+    },
+    {
+      "id": "kar-leopari",
+      "name": "Himalayaların Hayaleti Kar Leoparı",
+      "emoji": "❄️",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "Sarp kayalıklarda 15 metre atlayan gizemli kedi.",
+      "tags": [
+        "predator",
+        "cold",
+        "stealth"
+      ]
+    },
+    {
+      "id": "sinek-kusu",
+      "name": "Geriye Doğru Uçabilen Kolibri",
+      "emoji": "🐦",
+      "basePoints": 19,
+      "rarity": "common",
+      "difficulty": "medium",
+      "description": "Saniyede 80 kez kanat çırpan doğanın helikopteri.",
+      "tags": [
+        "air",
+        "speed"
+      ]
+    },
+    {
+      "id": "fok-baligi",
+      "name": "Bıyıklı Akrobat Deniz Aslanı",
+      "emoji": "🦭",
+      "basePoints": 18,
+      "rarity": "common",
+      "difficulty": "medium",
+      "description": "Denge ustası, soğuk suların enerjik oyuncusu.",
+      "tags": [
+        "water",
+        "cute"
+      ]
+    },
+    {
+      "id": "kirpi",
+      "name": "5000 Dikenli Savunma Topu Kirpi",
+      "emoji": "🦔",
+      "basePoints": 17,
+      "rarity": "common",
+      "difficulty": "medium",
+      "description": "Sıkışınca top olur, dokunan pişman olur.",
+      "tags": [
+        "cute",
+        "land"
+      ]
+    },
+    {
+      "id": "sivrisinek",
+      "name": "Gece 02:00'de Kulakta Vızıldayan Sivrisinek",
+      "emoji": "🦟",
+      "basePoints": -8,
+      "rarity": "cursed",
+      "difficulty": "medium",
+      "description": "Işığı açınca kaybolur, kapatınca konserine devam eder.",
+      "tags": [
+        "cursed",
+        "air",
+        "funny"
+      ]
+    },
+    {
+      "id": "ornitorenk",
+      "name": "Ördek Gagalı Gizemli Ornitorenk",
+      "emoji": "🦆",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Yumurtlayan, elektrik algılayan, doğanın şaka gibi harikası.",
+      "tags": [
+        "water",
+        "funny",
+        "smart"
+      ]
+    },
+    {
+      "id": "mantis-karides",
+      "name": "Mermi Hızında Yumruk Atan Mantis Karidesi",
+      "emoji": "🦐",
+      "basePoints": 27,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Yumruğu suyu kaynatır, 16 farklı renk kanalı görür.",
+      "tags": [
+        "water",
+        "power",
+        "legend"
+      ]
+    },
+    {
+      "id": "tardigrad",
+      "name": "Uzayda Bile Yaşayan Su Ayısı Tardigrad",
+      "emoji": "🔬",
+      "basePoints": 28,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Radyasyon, vakum ve kaynar suya banamısın demez.",
+      "tags": [
+        "legend",
+        "smart"
+      ]
+    },
+    {
+      "id": "aksolotl",
+      "name": "Kopmuş Uzvunu Yenileyen Gülümseyen Aksolotl",
+      "emoji": "🦎",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Sonsuza dek genç kalan sevimli biyoloji mucizesi.",
+      "tags": [
+        "water",
+        "cute"
+      ]
+    },
+    {
+      "id": "albatros",
+      "name": "3.5 Metre Kanatlı Okyanus Gezgini Albatros",
+      "emoji": "🕊️",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Yıllarca karaya inmeden rüzgarla süzülür.",
+      "tags": [
+        "air",
+        "speed"
+      ]
+    },
+    {
+      "id": "okapi",
+      "name": "Zebra Bacaklı Orman Zürafası Okapi",
+      "emoji": "🦓",
+      "basePoints": 21,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Kongo ormanlarının nadir görülen zarif sırrı.",
+      "tags": [
+        "land",
+        "stealth"
+      ]
+    },
+    {
+      "id": "pangolin",
+      "name": "Doğal Pullu Zırhlı Pangolin",
+      "emoji": "🛡️",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Aslanın bile diş geçiremediği yürüyen kozalak.",
+      "tags": [
+        "land",
+        "stealth"
+      ]
+    },
+    {
+      "id": "fener-baligi",
+      "name": "Karanlık Okyanusun Işıklı Fener Balığı",
+      "emoji": "🐠",
+      "basePoints": 20,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Alnındaki biyolüminesans fenerle avını büyüler.",
+      "tags": [
+        "water",
+        "predator"
+      ]
+    },
+    {
+      "id": "quokka",
+      "name": "Dünyanın En Mutlu Hayvanı Quokka",
+      "emoji": "😊",
+      "basePoints": 21,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Her selfie'de kameraya gülümseyen Avustralya yıldızı.",
+      "tags": [
+        "cute",
+        "funny"
+      ]
+    },
+    {
+      "id": "peregrine-sahin",
+      "name": "Dalışta 389 km/s Hıza Ulaşan Gökdoğan",
+      "emoji": "⚡",
+      "basePoints": 29,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Gezegenin yaşayan en hızlı canlısı.",
+      "tags": [
+        "air",
+        "speed",
+        "legend"
+      ]
+    },
+    {
+      "id": "kokarca",
+      "name": "3 Metreden Kimyasal Savunma Yapan Kokarca",
+      "emoji": "🦨",
+      "basePoints": -4,
+      "rarity": "cursed",
+      "difficulty": "hard",
+      "description": "Rakipleri kaçırır ama kendi takımın da yanına yaklaşamaz.",
+      "tags": [
+        "cursed",
+        "funny"
+      ]
+    },
+    {
+      "id": "denizanasi-olumsuz",
+      "name": "Yaşlanınca Gençleşen Ölümsüz Denizanası",
+      "emoji": "🪼",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Biyolojik saati geri saran okyanus mucizesi.",
+      "tags": [
+        "water",
+        "legend"
+      ]
+    },
+    {
+      "id": "kizgin-kaz",
+      "name": "Parkta Herkesi Kovalayan İnatçı Kaz",
+      "emoji": "🦢",
+      "basePoints": -3,
+      "rarity": "cursed",
+      "difficulty": "medium",
+      "description": "Aslan değil ama ondan daha çok insan kaçırmıştır.",
+      "tags": [
+        "cursed",
+        "chaotic",
+        "funny"
+      ]
+    },
+    {
+      "id": "mirket-gozcu",
+      "name": "Nöbetleşe Gözcülük Yapan Mirket Takımı",
+      "emoji": "👀",
+      "basePoints": 20,
+      "rarity": "common",
+      "difficulty": "hard",
+      "description": "İki ayak üstünde durup çölün tüm güvenliğini sağlar.",
+      "tags": [
+        "land",
+        "smart",
+        "cute"
+      ]
+    }
+  ]
+}

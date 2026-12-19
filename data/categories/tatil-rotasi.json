@@ -1,0 +1,586 @@
+{
+  "id": "tatil-rotasi",
+  "name": "Tatil Rotası Planla",
+  "emoji": "✈️",
+  "difficulty": "easy",
+  "color": "from-sky-400 to-indigo-600",
+  "tagline": "Rüya gibi bir kaçamak mı, yoksa bavulsuz dram mı?",
+  "judgePersona": "Dünyayı gezmiş, lüks otelleri de sırt çantalı hostelleri de iyi bilen alaycı bir seyahat yazarı",
+  "items": [
+    {
+      "id": "5-yildiz-otel",
+      "name": "5 Yıldızlı Ultra Her Şey Dahil Resort",
+      "emoji": "🏨",
+      "basePoints": 27,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Bilekliği taktığın an sorumluluklar biter.",
+      "tags": [
+        "luxury",
+        "stay",
+        "comfort"
+      ]
+    },
+    {
+      "id": "cadir-kampi",
+      "name": "Yıldızların Altında Doğa Çadır Kampı",
+      "emoji": "⛺",
+      "basePoints": 18,
+      "rarity": "common",
+      "difficulty": "easy",
+      "description": "Huzur, kamp ateşi ve 47 adet sivrisinek ısırığı.",
+      "tags": [
+        "nature",
+        "stay",
+        "budget"
+      ]
+    },
+    {
+      "id": "kaybolan-bavul",
+      "name": "Aktarmada Kaybolan Valiz",
+      "emoji": "🧳",
+      "basePoints": -7,
+      "rarity": "cursed",
+      "difficulty": "easy",
+      "description": "Tüm tatili havalimanından aldığın tişörtle geçirirsin.",
+      "tags": [
+        "cursed",
+        "drama"
+      ]
+    },
+    {
+      "id": "acik-bufe",
+      "name": "Sınırsız Gece Yarısı Açık Büfe",
+      "emoji": "🍤",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Tabağa 5 kat yemek dizip tatilde kalori sayılmaz deme hakkı.",
+      "tags": [
+        "food",
+        "luxury",
+        "comfort"
+      ]
+    },
+    {
+      "id": "tekne-turu",
+      "name": "Özel Koyları Gezen Mavi Yolculuk Teknesi",
+      "emoji": "⛵",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Turkuaz sular, müzik ve sıfır trafik.",
+      "tags": [
+        "activity",
+        "sea",
+        "luxury"
+      ]
+    },
+    {
+      "id": "vize-reddi",
+      "name": "Son Gün Gelen Schengen Vize Reddi",
+      "emoji": "🛂",
+      "basePoints": -9,
+      "rarity": "cursed",
+      "difficulty": "easy",
+      "description": "Paris hayali kurarken kendini balkonda otururken bulursun.",
+      "tags": [
+        "cursed",
+        "drama"
+      ]
+    },
+    {
+      "id": "hostel-odasi",
+      "name": "12 Kişilik Horlamalı Hostel Odası",
+      "emoji": "🛏️",
+      "basePoints": 9,
+      "rarity": "common",
+      "difficulty": "easy",
+      "description": "Bütçe dostu, sosyalleşme garantili, uyku garantisiz.",
+      "tags": [
+        "budget",
+        "stay",
+        "funny"
+      ]
+    },
+    {
+      "id": "business-class",
+      "name": "Yatay Yataklı Business Class Uçuş",
+      "emoji": "🛫",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Uçaktan inmek istemeyeceğin lüks transfer.",
+      "tags": [
+        "luxury",
+        "transport"
+      ]
+    },
+    {
+      "id": "yerel-rehber",
+      "name": "Gizli Mekanları Bilen Yerel Rehber",
+      "emoji": "🗺️",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Turist tuzaklarından korur, en iyi lokantaları gösterir.",
+      "tags": [
+        "smart",
+        "activity",
+        "food"
+      ]
+    },
+    {
+      "id": "gunes-yanigi",
+      "name": "İlk Gün 3. Derece Güneş Yanığı",
+      "emoji": "🦞",
+      "basePoints": -5,
+      "rarity": "cursed",
+      "difficulty": "easy",
+      "description": "Tatilin geri kalanında yoğurt sürülerek dolaşırsın.",
+      "tags": [
+        "cursed",
+        "sea",
+        "funny"
+      ]
+    },
+    {
+      "id": "balon-turu",
+      "name": "Gün Doğumunda Kapadokya Balon Turu",
+      "emoji": "🎈",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Hayatta en az bir kez yaşanması gereken büyülü sabah.",
+      "tags": [
+        "activity",
+        "nature",
+        "legend"
+      ]
+    },
+    {
+      "id": "sinirsiz-internet",
+      "name": "Her Yerde Çeken Sınırsız 5G eSIM",
+      "emoji": "📶",
+      "basePoints": 17,
+      "rarity": "common",
+      "difficulty": "easy",
+      "description": "Fotoğraf paylaşmadan tatil yapmış sayılmazsın.",
+      "tags": [
+        "comfort",
+        "smart"
+      ]
+    },
+    {
+      "id": "ust-acik-araba",
+      "name": "Sahil Yolunda Üstü Açık Kiralık Araba",
+      "emoji": "🚗",
+      "basePoints": 21,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Rüzgar saçlarında, güneş gözlüğün gözünde.",
+      "tags": [
+        "transport",
+        "luxury",
+        "activity"
+      ]
+    },
+    {
+      "id": "sokak-lezzetleri",
+      "name": "Gurme Sokak Lezzetleri Turu",
+      "emoji": "🌮",
+      "basePoints": 20,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Ucuz, lezzetli ve unutulmaz kültür deneyimi.",
+      "tags": [
+        "food",
+        "budget",
+        "activity"
+      ]
+    },
+    {
+      "id": "spa-masaj",
+      "name": "Bali Masajı ve Termal Spa Günü",
+      "emoji": "💆",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Tüm yılın stresini 90 dakikada sıfırlar.",
+      "tags": [
+        "comfort",
+        "luxury"
+      ]
+    },
+    {
+      "id": "muson-yagmuru",
+      "name": "5 Gün Kesintisiz Tropikal Fırtına",
+      "emoji": "⛈️",
+      "basePoints": -6,
+      "rarity": "cursed",
+      "difficulty": "medium",
+      "description": "Plaj yerine otel lobisinde okey oynama tatili.",
+      "tags": [
+        "cursed",
+        "nature"
+      ]
+    },
+    {
+      "id": "kuzey-isiklari",
+      "name": "Cam İgloda Kuzey Işıkları Seyri",
+      "emoji": "🌌",
+      "basePoints": 28,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "Yatağından yeşil gökyüzü dansını izleme büyüsü.",
+      "tags": [
+        "nature",
+        "luxury",
+        "legend"
+      ]
+    },
+    {
+      "id": "maldiv-bungalov",
+      "name": "Okyanus Üzerinde Su Villası",
+      "emoji": "🏝️",
+      "basePoints": 29,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "Yataktan kalkıp 3 adımda mercan resifine atla.",
+      "tags": [
+        "stay",
+        "sea",
+        "luxury"
+      ]
+    },
+    {
+      "id": "dogu-ekspresi",
+      "name": "Karlı Dağlardan Geçen Yataklı Tren Turu",
+      "emoji": "🚂",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Pencereden beyaz manzara, kompartımanda termos çay.",
+      "tags": [
+        "transport",
+        "nature",
+        "comfort"
+      ]
+    },
+    {
+      "id": "tüp-dalis",
+      "name": "Batık Gemi ve Mercan Resifi Dalışı",
+      "emoji": "🤿",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Sualtı dünyasında kaplumbağalarla yüzme deneyimi.",
+      "tags": [
+        "activity",
+        "sea"
+      ]
+    },
+    {
+      "id": "safari-jipi",
+      "name": "Serengeti'de Gün Doğumu Safarisi",
+      "emoji": "🦒",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "Belgesel sahnesinin tam ortasında canlı macera.",
+      "tags": [
+        "activity",
+        "nature",
+        "legend"
+      ]
+    },
+    {
+      "id": "kayak-dag-evi",
+      "name": "Alplerde Şömineli Kayak Merkezi",
+      "emoji": "⛷️",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "Gündüz bembeyaz pistler, akşam sıcak çikolata.",
+      "tags": [
+        "stay",
+        "activity",
+        "luxury"
+      ]
+    },
+    {
+      "id": "butik-bag-evi",
+      "name": "Toskana'da Zeytinlikler İçinde Taş Ev",
+      "emoji": "🍇",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Zamanın yavaşladığı, gurme kahvaltılı rüya kaçamak.",
+      "tags": [
+        "stay",
+        "food",
+        "comfort"
+      ]
+    },
+    {
+      "id": "vip-lounge",
+      "name": "Havalimanı Sınırsız VIP Lounge Girişi",
+      "emoji": "🥂",
+      "basePoints": 19,
+      "rarity": "common",
+      "difficulty": "medium",
+      "description": "Uçuş beklerken sandalye arama derdine son.",
+      "tags": [
+        "comfort",
+        "transport"
+      ]
+    },
+    {
+      "id": "karavan-yolculugu",
+      "name": "Ege ve Akdeniz Kıyılarında Özgür Karavan",
+      "emoji": "🚐",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Her sabah başka bir koyda uyanma özgürlüğü.",
+      "tags": [
+        "transport",
+        "stay",
+        "nature"
+      ]
+    },
+    {
+      "id": "muze-fast-track",
+      "name": "Sıra Beklemeden Tüm Müzelere VIP Giriş",
+      "emoji": "🏛️",
+      "basePoints": 21,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Louvre önünde 3 saat güneş altında bekleyenlere el salla.",
+      "tags": [
+        "smart",
+        "activity"
+      ]
+    },
+    {
+      "id": "yamac-parasutu",
+      "name": "Ölüdeniz Babadağ'dan Yamaç Paraşütü",
+      "emoji": "🪂",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "1900 metreden turkuaz lagüne süzülen saf adrenalin.",
+      "tags": [
+        "activity",
+        "sea",
+        "nature"
+      ]
+    },
+    {
+      "id": "cruise-gemisi",
+      "name": "7 Liman Gezen Dev Yolcu Gemisi",
+      "emoji": "🚢",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Bavul toplamadan her sabah başka ülkede uyan.",
+      "tags": [
+        "stay",
+        "transport",
+        "luxury"
+      ]
+    },
+    {
+      "id": "antik-sehir-gece",
+      "name": "Ay Işığında Özel Efes Antik Kent Turu",
+      "emoji": "🌙",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Kalabalıktan uzak, tarihle baş başa büyülü gece.",
+      "tags": [
+        "activity",
+        "smart",
+        "legend"
+      ]
+    },
+    {
+      "id": "helikopter-tur",
+      "name": "Manhattan veya Boğaz Üzeri Helikopter Turu",
+      "emoji": "🚁",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Şehri kuş bakışı izlemenin en havalı yolu.",
+      "tags": [
+        "transport",
+        "luxury"
+      ]
+    },
+    {
+      "id": "gizli-plaj",
+      "name": "Sadece Tekneyle Ulaşılan Bakir Koy",
+      "emoji": "🏖️",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Şezlong savaşı yok, müzik gürültüsü yok, sadece dalga sesi.",
+      "tags": [
+        "sea",
+        "nature",
+        "comfort"
+      ]
+    },
+    {
+      "id": "gece-pazari",
+      "name": "Asya Neon Işıklı Gece Pazarı Turu",
+      "emoji": "🏮",
+      "basePoints": 21,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Egzotik tatlar, pazarlık heyecanı ve fotoğraf cenneti.",
+      "tags": [
+        "food",
+        "activity",
+        "budget"
+      ]
+    },
+    {
+      "id": "kaplica-onsen",
+      "name": "Japonya Karlı Dağlarda Doğal Kaplıca",
+      "emoji": "♨️",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Dışarısı eksi 5 derece, su 40 derece; saf huzur.",
+      "tags": [
+        "comfort",
+        "nature",
+        "luxury"
+      ]
+    },
+    {
+      "id": "ucus-rotar",
+      "name": "11 Saatlik Rötar ve Sert Havalimanı Bankı",
+      "emoji": "⏳",
+      "basePoints": -6,
+      "rarity": "cursed",
+      "difficulty": "medium",
+      "description": "Tatilin ilk gününü kapı değişikliği anonslarıyla geçirirsin.",
+      "tags": [
+        "cursed",
+        "transport",
+        "drama"
+      ]
+    },
+    {
+      "id": "turist-tuzagi",
+      "name": "İki Kahveye 80 Euro Yazan Meydan Kafesi",
+      "emoji": "💸",
+      "basePoints": -5,
+      "rarity": "cursed",
+      "difficulty": "hard",
+      "description": "Menüde fiyat yazmıyordu, hesap gelince kalp ritmin değişti.",
+      "tags": [
+        "cursed",
+        "food",
+        "funny"
+      ]
+    },
+    {
+      "id": "telefon-denize",
+      "name": "İlk Gün Denize Düşen Fotoğraf Dolu Telefon",
+      "emoji": "📱",
+      "basePoints": -8,
+      "rarity": "cursed",
+      "difficulty": "hard",
+      "description": "Pirince yatırdın ama artık tek anın zihninde.",
+      "tags": [
+        "cursed",
+        "drama",
+        "sea"
+      ]
+    },
+    {
+      "id": "yanlis-otel",
+      "name": "Fotoğrafta Saray, Gerçekte İnşaat Yanı Pansiyon",
+      "emoji": "🏗️",
+      "basePoints": -7,
+      "rarity": "cursed",
+      "difficulty": "hard",
+      "description": "Deniz manzarası sadece balkondan sarkıp 2 km uzağa bakınca var.",
+      "tags": [
+        "cursed",
+        "stay",
+        "funny"
+      ]
+    },
+    {
+      "id": "hizli-tren-pass",
+      "name": "Avrupa Sınırsız Hızlı Tren Bileti",
+      "emoji": "🚄",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Sabah Paris'te kruvasan, akşam Milano'da pizza.",
+      "tags": [
+        "transport",
+        "smart"
+      ]
+    },
+    {
+      "id": "gastronomi-atolye",
+      "name": "İtalyan Nineden Özel Makarna Atölyesi",
+      "emoji": "🍝",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Tatil bitse bile eve ömürlük şef tarifiyle dönersin.",
+      "tags": [
+        "food",
+        "activity"
+      ]
+    },
+    {
+      "id": "bisiklet-turu-amsterdam",
+      "name": "Kanal Boyunca Özgür Bisiklet Keşfi",
+      "emoji": "🚲",
+      "basePoints": 19,
+      "rarity": "common",
+      "difficulty": "medium",
+      "description": "Turist otobüslerinin giremediği masalsı sokaklar.",
+      "tags": [
+        "transport",
+        "budget",
+        "activity"
+      ]
+    },
+    {
+      "id": "col-yildiz-kampi",
+      "name": "Wadi Rum Çölünde Lüks Bedevi Kampı",
+      "emoji": "🐪",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Kızıl kumlar ve Samanyolu altında unutulmaz gece.",
+      "tags": [
+        "stay",
+        "nature",
+        "legend"
+      ]
+    },
+    {
+      "id": "seyahat-sigortasi",
+      "name": "Her Şeyi Kapsayan VIP Seyahat Sigortası",
+      "emoji": "🛡️",
+      "basePoints": 18,
+      "rarity": "common",
+      "difficulty": "hard",
+      "description": "Bavul kaybolsa bile yeni gardırop aldıran gizli kurtarıcı.",
+      "tags": [
+        "smart",
+        "comfort"
+      ]
+    }
+  ]
+}

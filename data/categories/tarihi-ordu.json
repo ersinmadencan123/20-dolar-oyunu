@@ -1,0 +1,566 @@
+{
+  "id": "tarihi-ordu",
+  "name": "Tarihi Ordu ve Medeniyet Kur",
+  "emoji": "⚔️",
+  "difficulty": "medium",
+  "color": "from-amber-600 to-yellow-700",
+  "tagline": "Cihan imparatorluğu mu kuracaksın, ilk kuşatmada mı düşeceksin?",
+  "judgePersona": "Tarih kitaplarını yutmuş, epik ama nükteli bir strateji profesörü ve başkomutan",
+  "items": [
+    {
+      "id": "sahi-topu",
+      "name": "Sur Yıkan Dev Şahi Topu",
+      "emoji": "💣",
+      "basePoints": 29,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Yıkılmaz denilen kaleleri tek atışta toza çevirir.",
+      "tags": [
+        "siege",
+        "firepower",
+        "legend"
+      ]
+    },
+    {
+      "id": "yeniceri",
+      "name": "Disiplinli Elit Yeniçeri Birliği",
+      "emoji": "💂",
+      "basePoints": 27,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Mehter eşliğinde yürüyünce düşmanın morali yarıya iner.",
+      "tags": [
+        "infantry",
+        "elite",
+        "legend"
+      ]
+    },
+    {
+      "id": "casus-agi",
+      "name": "Saray İçi Gizli Casus Ağı",
+      "emoji": "🕵️",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Düşman kralın kahvaltıda ne yediğini bile önceden bilirsin.",
+      "tags": [
+        "intel",
+        "smart",
+        "stealth"
+      ]
+    },
+    {
+      "id": "kale-surlari",
+      "name": "Üç Katmanlı Aşılmaz Kale Surları",
+      "emoji": "🏰",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Hendekli, burçlu, savunmanın başyapıtı.",
+      "tags": [
+        "defense",
+        "fortress"
+      ]
+    },
+    {
+      "id": "truva-ati",
+      "name": "İçi Asker Dolu Dev Truva Atı",
+      "emoji": "🐴",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Tarihin en eski ama hala işe yarayan hediye taktiği.",
+      "tags": [
+        "stealth",
+        "smart",
+        "siege"
+      ]
+    },
+    {
+      "id": "fil-birligi",
+      "name": "Zırhlı Savaş Filleri Birliği",
+      "emoji": "🐘",
+      "basePoints": 24,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Düşman süvarilerini paniğe sürükleyen antik çağ tankları.",
+      "tags": [
+        "cavalry",
+        "power",
+        "chaotic"
+      ]
+    },
+    {
+      "id": "sovalye",
+      "name": "Ağır Zırhlı Şövalye Müfrezesi",
+      "emoji": "🛡️",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Açık alanda durdurulamaz ama bataklıkta biraz zorlanır.",
+      "tags": [
+        "cavalry",
+        "elite"
+      ]
+    },
+    {
+      "id": "okcu-birligi",
+      "name": "Dört Nala Giderken Vuran Atlı Okçular",
+      "emoji": "🏹",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Turan taktiğinin vazgeçilmez hız ve isabet makinesi.",
+      "tags": [
+        "cavalry",
+        "ranged",
+        "legend"
+      ]
+    },
+    {
+      "id": "donanma",
+      "name": "Akdeniz'e Hükmeden Kadırga Donanması",
+      "emoji": "⛵",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Deniz ticaret yollarının ve kıyıların tartışmasız hakimi.",
+      "tags": [
+        "navy",
+        "power"
+      ]
+    },
+    {
+      "id": "mehter",
+      "name": "Moral Tavan Yaptıran Mehter Takımı",
+      "emoji": "🥁",
+      "basePoints": 19,
+      "rarity": "common",
+      "difficulty": "easy",
+      "description": "Tüm birliklere cesaret, düşmana anksiyete verir.",
+      "tags": [
+        "support",
+        "morale"
+      ]
+    },
+    {
+      "id": "veba-salgini",
+      "name": "Ordugahta Başlayan Gizemli Salgın",
+      "emoji": "☠️",
+      "basePoints": -8,
+      "rarity": "cursed",
+      "difficulty": "easy",
+      "description": "Savaşa girmeden ordunun yarısını yatağa düşürür.",
+      "tags": [
+        "cursed",
+        "disaster"
+      ]
+    },
+    {
+      "id": "ipek-yolu",
+      "name": "Altın Akan İpek Yolu Ticaret Kontrolü",
+      "emoji": "🪙",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Hazine dolunca paralı asker de top da kolay bulunur.",
+      "tags": [
+        "economy",
+        "smart"
+      ]
+    },
+    {
+      "id": "bilim-akademisi",
+      "name": "Mucitler ve Astronomlar Akademisi",
+      "emoji": "📜",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Rakipler kılıç bilerken sen barut ve harita geliştirirsin.",
+      "tags": [
+        "smart",
+        "economy"
+      ]
+    },
+    {
+      "id": "hain-vezir",
+      "name": "Gizlice Düşmanla Mektuplaşan Vezir",
+      "emoji": "🐍",
+      "basePoints": -7,
+      "rarity": "cursed",
+      "difficulty": "easy",
+      "description": "Tam zafer kazanacakken kale kapısını içeriden açabilir.",
+      "tags": [
+        "cursed",
+        "intel"
+      ]
+    },
+    {
+      "id": "mancinik",
+      "name": "Alevli Kaya Fırlatan Dev Mancınık",
+      "emoji": "☄️",
+      "basePoints": 20,
+      "rarity": "common",
+      "difficulty": "medium",
+      "description": "Kuşatmalarda gökyüzünü aydınlatan klasik mühendislik.",
+      "tags": [
+        "siege",
+        "firepower"
+      ]
+    },
+    {
+      "id": "erzak-konvoyu",
+      "name": "Sınırsız Lojistik ve Erzak Konvoyu",
+      "emoji": "🥖",
+      "basePoints": 21,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Ordu midesinin üstünde yürür; aç asker savaşamaz.",
+      "tags": [
+        "support",
+        "economy"
+      ]
+    },
+    {
+      "id": "sparta-falanksi",
+      "name": "Kalkan Duvarlı 300 Sparta Falanksı",
+      "emoji": "🏛️",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "Dar geçitte on bin kişilik orduyu günlerce durdurur.",
+      "tags": [
+        "infantry",
+        "defense",
+        "legend"
+      ]
+    },
+    {
+      "id": "viking-drakkar",
+      "name": "Nehirlerden Sızan Viking Uzun Gemileri",
+      "emoji": "🪓",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Hem denizde hem sığ nehirlerde yıldırım baskınları yapar.",
+      "tags": [
+        "navy",
+        "stealth"
+      ]
+    },
+    {
+      "id": "samuray-birligi",
+      "name": "Onuruna Sadık Katana Ustası Samuraylar",
+      "emoji": "⛩️",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "Geri çekilme kelimesi sözlüklerinde yoktur.",
+      "tags": [
+        "infantry",
+        "elite"
+      ]
+    },
+    {
+      "id": "roma-lejyonu",
+      "name": "Testudo Düzenli Roma Lejyonu",
+      "emoji": "🦅",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "Ok yağmurunda kalkanları kaplumbağa kabuğu gibi birleştirir.",
+      "tags": [
+        "infantry",
+        "defense",
+        "elite"
+      ]
+    },
+    {
+      "id": "rum-atesi",
+      "name": "Suda Bile Sönmeyen Gizli Rum Ateşi",
+      "emoji": "🔥",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Deniz savaşlarında düşman filosunu dakikalar içinde yakar.",
+      "tags": [
+        "navy",
+        "firepower",
+        "smart"
+      ]
+    },
+    {
+      "id": "akinji-birligi",
+      "name": "Düşman Gerisini Çökerten Akıncı Süvarileri",
+      "emoji": "🐎",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Ana ordu gelmeden düşmanın ikmal yollarını keser.",
+      "tags": [
+        "cavalry",
+        "stealth"
+      ]
+    },
+    {
+      "id": "lahimci-ocagi",
+      "name": "Sur Altından Tünel Kazan Lağımcılar",
+      "emoji": "⛏️",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "En kalın surları bile yerin altından sessizce çökertir.",
+      "tags": [
+        "siege",
+        "smart"
+      ]
+    },
+    {
+      "id": "iskenderiye-kutuphanesi",
+      "name": "Bilgelik Merkezi Büyük Kütüphane",
+      "emoji": "📚",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Medeniyetini çağının yüz yıl ötesine taşır.",
+      "tags": [
+        "smart",
+        "economy"
+      ]
+    },
+    {
+      "id": "su-kemerleri",
+      "name": "Şehre Temiz Su Taşıyan Roma Kemerleri",
+      "emoji": "🌉",
+      "basePoints": 21,
+      "rarity": "common",
+      "difficulty": "medium",
+      "description": "Nüfusu büyütür, salgınları önler, halkı mutlu eder.",
+      "tags": [
+        "economy",
+        "support"
+      ]
+    },
+    {
+      "id": "halic-zinciri",
+      "name": "Limanı Kilitleyen Dev Demir Zincir",
+      "emoji": "⛓️",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Karadan gemi yürüten dahi bir rakip yoksa liman güvende!",
+      "tags": [
+        "defense",
+        "navy"
+      ]
+    },
+    {
+      "id": "diplomat-elci",
+      "name": "Savaşı Masada Bitiren Usta Başelçi",
+      "emoji": "🕊️",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "İki düşman krallığı birbirine düşürüp hazineyi korur.",
+      "tags": [
+        "smart",
+        "intel"
+      ]
+    },
+    {
+      "id": "haritaci-piri",
+      "name": "Okyanusları Çizen Efsane Deniz Haritacısı",
+      "emoji": "🧭",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Bilinmeyen rotaları ve yeni kıtaları ilk sen keşfedersin.",
+      "tags": [
+        "navy",
+        "smart"
+      ]
+    },
+    {
+      "id": "sahra-hastanesi",
+      "name": "Seferde Asker Kurtaran Cerrahlar Birliği",
+      "emoji": "🩹",
+      "basePoints": 20,
+      "rarity": "common",
+      "difficulty": "medium",
+      "description": "Yaralı gazileri tekrar cepheye döndüren hayat sigortası.",
+      "tags": [
+        "support",
+        "morale"
+      ]
+    },
+    {
+      "id": "demirciler-loncasi",
+      "name": "Şam Çeliği Döven Usta Silahçılar",
+      "emoji": "⚒️",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Kırılmaz kılıçlar ve hafif zırhlarla orduya kalite katar.",
+      "tags": [
+        "economy",
+        "elite"
+      ]
+    },
+    {
+      "id": "posta-menzili",
+      "name": "At Değiştiren Hızlı İmparatorluk Postası",
+      "emoji": "📯",
+      "basePoints": 20,
+      "rarity": "common",
+      "difficulty": "medium",
+      "description": "Sınırdaki haberi başkente 2 günde ulaştırır.",
+      "tags": [
+        "intel",
+        "support"
+      ]
+    },
+    {
+      "id": "guvercin-haberci",
+      "name": "Kuşatmadan Mesaj Çıkaran Posta Güvercinleri",
+      "emoji": "🕊️",
+      "basePoints": 18,
+      "rarity": "common",
+      "difficulty": "medium",
+      "description": "Gökyüzünden gelen gizli şifreli emirler.",
+      "tags": [
+        "intel",
+        "stealth"
+      ]
+    },
+    {
+      "id": "altin-madenleri",
+      "name": "Tükenmeyen Kraliyet Altın Madeni",
+      "emoji": "⛏️",
+      "basePoints": 27,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Asker maaşı asla gecikmez, isyan çıkmaz.",
+      "tags": [
+        "economy",
+        "legend"
+      ]
+    },
+    {
+      "id": "korsan-ittifaki",
+      "name": "Düşman Ticaret Gemilerini Yağmalayan Korsanlar",
+      "emoji": "🏴‍☠️",
+      "basePoints": 21,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Kirli işleri resmi bayrak olmadan halleder.",
+      "tags": [
+        "navy",
+        "chaotic"
+      ]
+    },
+    {
+      "id": "taht-kavgasi",
+      "name": "İki Şehzade Arasında İç Savaş",
+      "emoji": "👑",
+      "basePoints": -9,
+      "rarity": "cursed",
+      "difficulty": "hard",
+      "description": "Düşman sınıra gelmeden ordu ikiye bölündü.",
+      "tags": [
+        "cursed",
+        "disaster"
+      ]
+    },
+    {
+      "id": "kis-firtinasi",
+      "name": "Sefer Ortası Bastıran Sibirya Ayazı",
+      "emoji": "❄️",
+      "basePoints": -6,
+      "rarity": "cursed",
+      "difficulty": "hard",
+      "description": "Napolyon'a sor, kışın sefer yapmak pek iyi fikir değil.",
+      "tags": [
+        "cursed",
+        "disaster"
+      ]
+    },
+    {
+      "id": "sahte-harita",
+      "name": "Orduyu Bataklığa Sokan Yanlış Kılavuz",
+      "emoji": "🗺️",
+      "basePoints": -5,
+      "rarity": "cursed",
+      "difficulty": "hard",
+      "description": "Ağır zırhlı şövalyeler dizine kadar çamura saplandı.",
+      "tags": [
+        "cursed",
+        "funny"
+      ]
+    },
+    {
+      "id": "kervansaray-agi",
+      "name": "Tüccarları Koruyan Kervansaray Zinciri",
+      "emoji": "🐪",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Üç gün ücretsiz konaklama sayesinde ticaret patlar.",
+      "tags": [
+        "economy",
+        "support"
+      ]
+    },
+    {
+      "id": "dev-kocbasi",
+      "name": "Çatı Korumalı Zırhlı Kale Koçbaşı",
+      "emoji": "🪵",
+      "basePoints": 19,
+      "rarity": "common",
+      "difficulty": "medium",
+      "description": "Ok yağmuru altında demir kapıları parçalayan klasik güç.",
+      "tags": [
+        "siege",
+        "infantry"
+      ]
+    },
+    {
+      "id": "gokyuzu-balonu-gozcu",
+      "name": "Düşman Dizilimini Gören Gözetleme Kulesi",
+      "emoji": "🗼",
+      "basePoints": 20,
+      "rarity": "common",
+      "difficulty": "hard",
+      "description": "Pusu kurmaya çalışan düşmanı kilometrelerce öteden yakalar.",
+      "tags": [
+        "intel",
+        "defense"
+      ]
+    },
+    {
+      "id": "adalet-kanunu",
+      "name": "Halkın Güvendiği Büyük Hukuk Kanunnamesi",
+      "emoji": "⚖️",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Vergi adaleti ve huzur, en güçlü ordudan daha uzun yaşar.",
+      "tags": [
+        "smart",
+        "morale"
+      ]
+    },
+    {
+      "id": "gizli-gecit",
+      "name": "Kaleden Ormana Çıkan Gizli Kaçış Tüneli",
+      "emoji": "🕳️",
+      "basePoints": 21,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Kuşatma sıkışınca sürpriz arka cephe saldırısı imkanı.",
+      "tags": [
+        "stealth",
+        "defense"
+      ]
+    }
+  ]
+}

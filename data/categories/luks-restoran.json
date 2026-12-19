@@ -1,0 +1,572 @@
+{
+  "id": "luks-restoran",
+  "name": "Lüks Restoran İşlet",
+  "emoji": "🍽️",
+  "difficulty": "medium",
+  "color": "from-amber-500 to-rose-600",
+  "tagline": "3 Michelin yıldızı mı alacaksın, yoksa zabıtadan mühür mü yiyeceksin?",
+  "judgePersona": "Gordon Ramsay sertliğinde ama kahkaha attıran bir Michelin müfettişi ve restoran danışmanı",
+  "items": [
+    {
+      "id": "michelin-sef",
+      "name": "3 Michelin Yıldızlı Dahi Baş Şef",
+      "emoji": "👨‍🍳",
+      "basePoints": 29,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Sıradan bir patatesi bile 500 dolarlık sanat eserine dönüştürür.",
+      "tags": [
+        "staff",
+        "quality",
+        "legend"
+      ]
+    },
+    {
+      "id": "kaba-garson",
+      "name": "Müşteriyi Azarlayan Kaba Şef Garson",
+      "emoji": "🤨",
+      "basePoints": -5,
+      "rarity": "cursed",
+      "difficulty": "easy",
+      "description": "Bahşiş bırakmayanların peşinden otoparka kadar koşar.",
+      "tags": [
+        "cursed",
+        "staff",
+        "funny"
+      ]
+    },
+    {
+      "id": "gurme-elestirmen",
+      "name": "Gizli Michelin Müfettişi Ziyareti",
+      "emoji": "🕵️",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Mutfağın iyiyse şöhret patlar, kötüyse kepenk indirirsin.",
+      "tags": [
+        "risk",
+        "prestige"
+      ]
+    },
+    {
+      "id": "bozuk-buzdolabi",
+      "name": "Gece Fişi Çekilmiş Bozuk Buzdolabı",
+      "emoji": "🧊",
+      "basePoints": -9,
+      "rarity": "cursed",
+      "difficulty": "easy",
+      "description": "Gıda zehirlenmesi davalarına hızlı bilet.",
+      "tags": [
+        "cursed",
+        "disaster"
+      ]
+    },
+    {
+      "id": "altin-steak",
+      "name": "24 Ayar Altın Tozlu Tomahawk Steak",
+      "emoji": "🥩",
+      "basePoints": 24,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Tadı normal et ama zenginler fotoğraf çekmek için 1000$ öder.",
+      "tags": [
+        "menu",
+        "luxury",
+        "money"
+      ]
+    },
+    {
+      "id": "canli-muzik",
+      "name": "Akustik Caz Orkestrası ve Piyanist",
+      "emoji": "🎷",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Romantik akşam yemeklerinin ve evlilik tekliflerinin adresi.",
+      "tags": [
+        "ambiance",
+        "luxury"
+      ]
+    },
+    {
+      "id": "bogaz-manzara",
+      "name": "Denize Sıfır Panoramik Teras Lokasyonu",
+      "emoji": "🌊",
+      "basePoints": 27,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Yemek gelmeden bile manzara hesabı haklı çıkarır.",
+      "tags": [
+        "ambiance",
+        "prestige",
+        "legend"
+      ]
+    },
+    {
+      "id": "sommelier",
+      "name": "Dünya Şampiyonu İçecek Uzmanı",
+      "emoji": "🍷",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Her tabağa kusursuz eşleşme önerir, hesap ortalamasını ikiye katlar.",
+      "tags": [
+        "staff",
+        "luxury"
+      ]
+    },
+    {
+      "id": "gizli-sos",
+      "name": "100 Yıllık Gizli Aile Sosu Tarifi",
+      "emoji": "🥣",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Müşteriler bu sos için başka şehirden uçakla gelir.",
+      "tags": [
+        "menu",
+        "quality"
+      ]
+    },
+    {
+      "id": "mikro-porsiyon",
+      "name": "Büyüteçle Aranan Moleküler Mikro Porsiyon",
+      "emoji": "🔬",
+      "basePoints": 15,
+      "rarity": "common",
+      "difficulty": "easy",
+      "description": "Müşteri 300$ öder, çıkınca köşedeki dönerciye gider.",
+      "tags": [
+        "menu",
+        "funny",
+        "luxury"
+      ]
+    },
+    {
+      "id": "influencer-ordusu",
+      "name": "Bedava Yemek İsteyen 20 Influencer",
+      "emoji": "🤳",
+      "basePoints": 14,
+      "rarity": "common",
+      "difficulty": "easy",
+      "description": "Hesap ödemezler ama ertesi gün kapıda kuyruk oluşur.",
+      "tags": [
+        "marketing",
+        "chaotic",
+        "funny"
+      ]
+    },
+    {
+      "id": "organik-ciftlik",
+      "name": "Restorana Özel Organik Tarla ve Sera",
+      "emoji": "🥬",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Dalından tabağa tazelik. Eleştirmenler buna bayılır.",
+      "tags": [
+        "quality",
+        "menu"
+      ]
+    },
+    {
+      "id": "hizli-bulasikci",
+      "name": "Işık Hızında Çalışan Kahraman Bulaşıkçı",
+      "emoji": "🫧",
+      "basePoints": 21,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Yoğun cuma akşamında mutfağı ayakta tutan gerçek MVP.",
+      "tags": [
+        "staff",
+        "reliable"
+      ]
+    },
+    {
+      "id": "viral-tatli",
+      "name": "Masada Alevli Şovla Sunulan İmza Tatlı",
+      "emoji": "🍮",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Bir masaya gidince tüm restoran telefonunu çıkarıp sipariş verir.",
+      "tags": [
+        "menu",
+        "marketing"
+      ]
+    },
+    {
+      "id": "fare-mutfak",
+      "name": "Mutfakta Aşçılık Yapmaya Çalışan Fare",
+      "emoji": "🐀",
+      "basePoints": -7,
+      "rarity": "cursed",
+      "difficulty": "medium",
+      "description": "Animasyon filmi değilse zabıta pek romantik karşılamaz.",
+      "tags": [
+        "cursed",
+        "disaster",
+        "funny"
+      ]
+    },
+    {
+      "id": "vip-rezervasyon",
+      "name": "6 Ay Önceden Dolu VIP Bekleme Listesi",
+      "emoji": "📋",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "İçeri girmek zorlaştıkça herkes daha çok gelmek ister.",
+      "tags": [
+        "prestige",
+        "money"
+      ]
+    },
+    {
+      "id": "acik-mutfak",
+      "name": "Cam Duvarlı Şovlu Açık Mutfak Tasarımı",
+      "emoji": "🔥",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Müşteriler yemeğini beklerken şeflerin dansını izler.",
+      "tags": [
+        "ambiance",
+        "quality"
+      ]
+    },
+    {
+      "id": "truf-avcisi",
+      "name": "İtalya'dan Taze Beyaz Trüf Tedarikçisi",
+      "emoji": "🍄",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Üç gram rendeyle tabağın fiyatına bir sıfır ekler.",
+      "tags": [
+        "menu",
+        "luxury",
+        "money"
+      ]
+    },
+    {
+      "id": "ekmek-firini",
+      "name": "Ekşi Mayalı Özel Taş Ekmek Fırını",
+      "emoji": "🥖",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Daha ana yemek gelmeden kokusuyla müşteriyi mest eder.",
+      "tags": [
+        "quality",
+        "menu"
+      ]
+    },
+    {
+      "id": "vale-ekibi",
+      "name": "Kırmızı Halılı Kusursuz VIP Vale Hizmeti",
+      "emoji": "🚗",
+      "basePoints": 20,
+      "rarity": "common",
+      "difficulty": "medium",
+      "description": "İlk izlenimi 10 üzerinden 10 yapan güleryüzlü karşılama.",
+      "tags": [
+        "staff",
+        "luxury"
+      ]
+    },
+    {
+      "id": "pasta-sefi",
+      "name": "Paris Eğitimli Heykeltıraş Pasta Şefi",
+      "emoji": "🎂",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "Tatlıları yemeye kıyamayıp 15 dakika fotoğraf çekerler.",
+      "tags": [
+        "staff",
+        "menu",
+        "quality"
+      ]
+    },
+    {
+      "id": "taze-balik-tekne",
+      "name": "Her Sabah Kendi Teknesinden Gelen Günlük Balık",
+      "emoji": "🐟",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "Denizden tabağa 4 saatte ulaşan eşsiz tazelik.",
+      "tags": [
+        "quality",
+        "menu"
+      ]
+    },
+    {
+      "id": "dry-aged-dolap",
+      "name": "Himalaya Tuzlu 60 Günlük Et Dinlendirme Dolabı",
+      "emoji": "🥩",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Et severlerin kapıdan girer girmez fotoğraf çektiği vitrin.",
+      "tags": [
+        "quality",
+        "luxury"
+      ]
+    },
+    {
+      "id": "el-yapimi-tabak",
+      "name": "Ünlü Seramikçinin Özel Tasarım Yemek Takımı",
+      "emoji": "🏺",
+      "basePoints": 19,
+      "rarity": "common",
+      "difficulty": "medium",
+      "description": "Sunumu sanat galerisine çeviren el yapımı porselenler.",
+      "tags": [
+        "ambiance",
+        "prestige"
+      ]
+    },
+    {
+      "id": "degustasyon-menu",
+      "name": "9 Aşamalı Hikayeli Şef Tadım Menüsü",
+      "emoji": "📜",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Her tabağın 3 dakikalık felsefi hikayesi var, fiyatlar zirvede.",
+      "tags": [
+        "menu",
+        "prestige",
+        "luxury"
+      ]
+    },
+    {
+      "id": "sifir-atik-mutfak",
+      "name": "Ödüllü Sürdürülebilir Sıfır Atık Mutfağı",
+      "emoji": "♻️",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Hem maliyet düşer hem Yeşil Michelin Yıldızı gelir.",
+      "tags": [
+        "quality",
+        "prestige"
+      ]
+    },
+    {
+      "id": "ozel-sef-masasi",
+      "name": "Mutfağın İçinde 6 Kişilik VIP Şef Masası",
+      "emoji": "👑",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Geceliği bir araba taksidi ama 1 yıl boyunca dolu.",
+      "tags": [
+        "luxury",
+        "money",
+        "ambiance"
+      ]
+    },
+    {
+      "id": "kahve-kavurma",
+      "name": "Kendi Nitelikli Kahvesini Kavuran Barista",
+      "emoji": "☕",
+      "basePoints": 21,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Yemeğin finalini unutulmaz bir espresso ile mühürler.",
+      "tags": [
+        "staff",
+        "quality"
+      ]
+    },
+    {
+      "id": "akilli-rezervasyon",
+      "name": "No-Show Önleyen Depozitolu Rezervasyon Sistemi",
+      "emoji": "📱",
+      "basePoints": 20,
+      "rarity": "common",
+      "difficulty": "hard",
+      "description": "Son dakika iptal edip boş masa bırakanlara son.",
+      "tags": [
+        "money",
+        "reliable"
+      ]
+    },
+    {
+      "id": "yanlis-siparis",
+      "name": "Masaların Siparişini Sürekli Karıştıran POS",
+      "emoji": "💻",
+      "basePoints": -5,
+      "rarity": "cursed",
+      "difficulty": "medium",
+      "description": "Vegan müşteriye kuzu incik, etçile roka salatası gitti.",
+      "tags": [
+        "cursed",
+        "chaotic",
+        "funny"
+      ]
+    },
+    {
+      "id": "elektrik-kesintisi",
+      "name": "Cumartesi Akşamı 2 Saatlik Elektrik Kesintisi",
+      "emoji": "🕯️",
+      "basePoints": -6,
+      "rarity": "cursed",
+      "difficulty": "hard",
+      "description": "Romantik mum ışığı konsepti diye kurtarmaya çalışıyorsun.",
+      "tags": [
+        "cursed",
+        "disaster",
+        "funny"
+      ]
+    },
+    {
+      "id": "sahte-yorum",
+      "name": "Rakip Restoranın Yolladığı 1 Yıldız Bot Saldırısı",
+      "emoji": "⭐",
+      "basePoints": -4,
+      "rarity": "cursed",
+      "difficulty": "hard",
+      "description": "Haritada puanın bir gecede 4.9'dan 3.2'ye düştü.",
+      "tags": [
+        "cursed",
+        "marketing"
+      ]
+    },
+    {
+      "id": "yuksek-kira",
+      "name": "Dolar Endeksli Dudak Uçuklatan Dükkan Kirası",
+      "emoji": "💸",
+      "basePoints": -7,
+      "rarity": "cursed",
+      "difficulty": "hard",
+      "description": "Salon her gece dolu ama kazanç ev sahibine gidiyor.",
+      "tags": [
+        "cursed",
+        "money"
+      ]
+    },
+    {
+      "id": "bahce-isiticisi",
+      "name": "Dört Mevsim Kullanılan Camekanlı Kış Bahçesi",
+      "emoji": "🌿",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Yağmur yağarken bile masa kapasitesini %100 korur.",
+      "tags": [
+        "ambiance",
+        "money"
+      ]
+    },
+    {
+      "id": "gizli-kapi",
+      "name": "Parolayla Girilen Gizli Speakeasy Girişi",
+      "emoji": "🔐",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Gizem faktörü sayesinde herkes içeride ne olduğunu merak eder.",
+      "tags": [
+        "ambiance",
+        "marketing"
+      ]
+    },
+    {
+      "id": "dunya-basini",
+      "name": "New York Times Seyahat Listesine Giriş",
+      "emoji": "📰",
+      "basePoints": 28,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Ertesi sabah dünyanın her yerinden rezervasyon telefonu yağar.",
+      "tags": [
+        "prestige",
+        "marketing",
+        "legend"
+      ]
+    },
+    {
+      "id": "ozel-kokteyl-bar",
+      "name": "Ödüllü Miksolog ve İmza İçecek Barı",
+      "emoji": "🍸",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Kuru buzlu dumanlı sunumlarla bar cirosunu uçurur.",
+      "tags": [
+        "menu",
+        "ambiance"
+      ]
+    },
+    {
+      "id": "cocuk-oyun-odasi",
+      "name": "Bakıcılı Sessiz Çocuk Oyun Odası",
+      "emoji": "🧸",
+      "basePoints": 19,
+      "rarity": "common",
+      "difficulty": "medium",
+      "description": "Aileler huzurla yemeğini yer, diğer masalar da teşekkür eder.",
+      "tags": [
+        "ambiance",
+        "reliable"
+      ]
+    },
+    {
+      "id": "hijyen-sertifikasi",
+      "name": "Ameliyathane Temizliğinde 100 Puanlı Mutfak",
+      "emoji": "🧼",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Zabıta denetime gelip yemek yiyip tebrik ederek çıkar.",
+      "tags": [
+        "quality",
+        "reliable"
+      ]
+    },
+    {
+      "id": "yemek-kitabi",
+      "name": "Restoranın Çok Satan İmzalı Yemek Kitabı",
+      "emoji": "📚",
+      "basePoints": 21,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Marka değerini uluslararası seviyeye taşır.",
+      "tags": [
+        "prestige",
+        "money"
+      ]
+    },
+    {
+      "id": "sadik-ekip",
+      "name": "5 Yıldır Hiç Ayrılmayan Aile Gibi Mutfak Ekibi",
+      "emoji": "🤝",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Göz temasıyla anlaşan, kriz anında paniklemeyen rüya kadro.",
+      "tags": [
+        "staff",
+        "reliable",
+        "legend"
+      ]
+    },
+    {
+      "id": "peynir-arabasi",
+      "name": "Masaya Gelen 30 Çeşit Yöresel Peynir Arabası",
+      "emoji": "🧀",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Anadolu ve Avrupa'nın en seçkin peynirleriyle gurme final.",
+      "tags": [
+        "menu",
+        "luxury"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,565 @@
+{
+  "id": "insan-vucudu",
+  "name": "İnsan Vücudu & Biyolojik Süper Güçler",
+  "emoji": "🧬",
+  "difficulty": "hard",
+  "color": "from-rose-500 to-red-700",
+  "tagline": "Mükemmel insan biyolojisini tasarla, süper beden mi yoksa arıza mı?",
+  "judgePersona": "Anatomi atlasını ezbere bilen, organları kişileştirerek anlatan komik bir tıp profesörü",
+  "items": [
+    {
+      "id": "insan-beyni",
+      "name": "86 Milyar Nöronlu Süper İşlemci Beyin",
+      "emoji": "🧠",
+      "basePoints": 29,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Sadece 20 watt enerjiyle evrenin en karmaşık bilgisayarı.",
+      "tags": [
+        "nervous",
+        "vital",
+        "legend"
+      ]
+    },
+    {
+      "id": "kalp-motoru",
+      "name": "Ömür Boyu 3 Milyar Kez Atan Kalp",
+      "emoji": "❤️",
+      "basePoints": 29,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Tatil yapmayan, hiç durmayan biyolojik pompa harikası.",
+      "tags": [
+        "cardio",
+        "vital",
+        "legend"
+      ]
+    },
+    {
+      "id": "akcigerler",
+      "name": "Tenis Kortu Yüzeyli Çift Akciğer",
+      "emoji": "🫁",
+      "basePoints": 27,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Her gün 20.000 nefesle tüm hücrelere oksijen dağıtır.",
+      "tags": [
+        "vital",
+        "endurance"
+      ]
+    },
+    {
+      "id": "kartal-gozu",
+      "name": "10 Milyon Rengi Ayırt Eden İnsan Gözü",
+      "emoji": "👁️",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "576 megapiksel eşdeğeri anlık otomatik odaklama mucizesi.",
+      "tags": [
+        "sense",
+        "nervous"
+      ]
+    },
+    {
+      "id": "bagisiklik-ordusu",
+      "name": "Virüs Avcısı Elit Bağışıklık Sistemi",
+      "emoji": "🛡️",
+      "basePoints": 28,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Seni 7/24 milyonlarca mikroptan sessizce koruyan ordu.",
+      "tags": [
+        "defense",
+        "vital",
+        "legend"
+      ]
+    },
+    {
+      "id": "karaciger",
+      "name": "Kendini Yenileyebilen Kimya Fabrikası Karaciğer",
+      "emoji": "⚗️",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "500'den fazla hayati görevi tek başına yürüten kahraman.",
+      "tags": [
+        "vital",
+        "regen"
+      ]
+    },
+    {
+      "id": "omurga-sutunu",
+      "name": "Esnek ve Çelik Gibi 33 Omurlu Omurga",
+      "emoji": "🦴",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Tüm vücudu dik tutar, sinir otoyolunu zırh gibi korur.",
+      "tags": [
+        "skeleton",
+        "reliable"
+      ]
+    },
+    {
+      "id": "adrenalin-patlamasi",
+      "name": "Acil Durum Turbo Modu Adrenalin",
+      "emoji": "⚡",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Tehlike anında refleksleri ve kas gücünü anında ikiye katlar.",
+      "tags": [
+        "hormone",
+        "power"
+      ]
+    },
+    {
+      "id": "deri-kalkani",
+      "name": "Su Geçirmez ve Kendini Onaran Deri",
+      "emoji": "🧤",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Vücudun en büyük organı; ısıyı dengeler, dış dünyaya kalkan olur.",
+      "tags": [
+        "defense",
+        "regen"
+      ]
+    },
+    {
+      "id": "kulak-denge",
+      "name": "Hem İşitme Hem Denge Jiroskopu İç Kulak",
+      "emoji": "👂",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Fısıltıyı duyar, gözün kapalıyken bile dik durmanı sağlar.",
+      "tags": [
+        "sense",
+        "nervous"
+      ]
+    },
+    {
+      "id": "el-basparmagi",
+      "name": "Alet Kullanmayı Sağlayan Karşıt Başparmak",
+      "emoji": "👍",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Medeniyeti, piyanoyu ve telefon mesajlaşmasını mümkün kılan detay.",
+      "tags": [
+        "skeleton",
+        "smart"
+      ]
+    },
+    {
+      "id": "dna-sarmali",
+      "name": "2 Metre Uzunluğunda Genetik Kod DNA",
+      "emoji": "🧬",
+      "basePoints": 28,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Her hücrenin içine sığdırılmış 3 milyar harflik yaşam kitabı.",
+      "tags": [
+        "vital",
+        "legend"
+      ]
+    },
+    {
+      "id": "yirmilik-dis",
+      "name": "Tam Sınav Haftası Çıkan Gömülü Yirmilik Diş",
+      "emoji": "🦷",
+      "basePoints": -7,
+      "rarity": "cursed",
+      "difficulty": "easy",
+      "description": "Evrimin bize bıraktığı en gereksiz ve ağrılı sürpriz.",
+      "tags": [
+        "cursed",
+        "funny"
+      ]
+    },
+    {
+      "id": "dirsek-siniri",
+      "name": "Masaya Çarpınca Elektrik Çarpan Dirsek Siniri",
+      "emoji": "💥",
+      "basePoints": -5,
+      "rarity": "cursed",
+      "difficulty": "easy",
+      "description": "İki saniyeliğine ruhun bedenden ayrılıp geri döner.",
+      "tags": [
+        "cursed",
+        "nervous",
+        "funny"
+      ]
+    },
+    {
+      "id": "bobrek-filtresi",
+      "name": "Günde 180 Litre Kan Süzen Çift Böbrek",
+      "emoji": "💧",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "Vücudun su ve mineral dengesini milimetrik koruyan arıtma tesisi.",
+      "tags": [
+        "vital",
+        "reliable"
+      ]
+    },
+    {
+      "id": "dopamin-odul",
+      "name": "Motivasyon ve Mutluluk Yakıtı Dopamin",
+      "emoji": "✨",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Bir hedefi başardığında beynin sana verdiği kimyasal alkış.",
+      "tags": [
+        "hormone",
+        "nervous"
+      ]
+    },
+    {
+      "id": "melatonin-uyku",
+      "name": "Derin ve Dinlendirici Uyku Hormonu Melatonin",
+      "emoji": "🌙",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Gece telefona bakmazsan seni bebek gibi uyutur.",
+      "tags": [
+        "hormone",
+        "regen"
+      ]
+    },
+    {
+      "id": "kas-hafizasi",
+      "name": "Bisiklet Sürmeyi Asla Unutturmayan Kas Hafızası",
+      "emoji": "💪",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Yıllar geçse de öğrendiğin beceriyi anında geri çağırır.",
+      "tags": [
+        "nervous",
+        "power"
+      ]
+    },
+    {
+      "id": "mide-asidi",
+      "name": "Demiri Bile Eritebilen Güçlü Mide Asidi",
+      "emoji": "🔥",
+      "basePoints": 21,
+      "rarity": "common",
+      "difficulty": "medium",
+      "description": "Kendi mukus kalkanı sayesinde kendini yakmadan her şeyi sindirir.",
+      "tags": [
+        "vital",
+        "defense"
+      ]
+    },
+    {
+      "id": "kemik-iligi",
+      "name": "Saniyede 2 Milyon Kan Hücresi Üreten İlik",
+      "emoji": "🏭",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "Vücudun durmaksızın çalışan gizli hücre fabrikası.",
+      "tags": [
+        "cardio",
+        "regen"
+      ]
+    },
+    {
+      "id": "koku-hafizasi",
+      "name": "Bir Kokuyla 20 Yıl Öncesine Götüren Burun",
+      "emoji": "🌸",
+      "basePoints": 20,
+      "rarity": "common",
+      "difficulty": "medium",
+      "description": "Bir trilyon farklı kokuyu ayırt edebilen nostalji radarı.",
+      "tags": [
+        "sense",
+        "nervous"
+      ]
+    },
+    {
+      "id": "ses-telleri",
+      "name": "Hem Fısıltı Hem Opera Çıkaran Ses Telleri",
+      "emoji": "🎤",
+      "basePoints": 21,
+      "rarity": "common",
+      "difficulty": "medium",
+      "description": "İnsan iletişiminin ve müziğin canlı enstrümanı.",
+      "tags": [
+        "sense",
+        "reliable"
+      ]
+    },
+    {
+      "id": "refleks-yayi",
+      "name": "Beyne Sormadan Eli Çeken Omurilik Refleksi",
+      "emoji": "⚡",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Sıcak tavaya dokunduğunda milisaniyede devreye giren koruma.",
+      "tags": [
+        "nervous",
+        "defense"
+      ]
+    },
+    {
+      "id": "serotonin-denge",
+      "name": "Huzur ve Ruh Hali Düzenleyici Serotonin",
+      "emoji": "☀️",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Güneş ışığı ve yürüyüşle coşan içsel neşe kaynağı.",
+      "tags": [
+        "hormone",
+        "vital"
+      ]
+    },
+    {
+      "id": "goz-yasi-savunma",
+      "name": "Gözü Mikroplardan Temizleyen Doğal Gözyaşı",
+      "emoji": "💧",
+      "basePoints": 19,
+      "rarity": "common",
+      "difficulty": "medium",
+      "description": "Hem duygusal rahatlama hem antibakteriyel yıkama.",
+      "tags": [
+        "defense",
+        "sense"
+      ]
+    },
+    {
+      "id": "kan-pihtilasma",
+      "name": "Yarayı Dakikalar İçinde Kapatan Trombositler",
+      "emoji": "🩹",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Vücudun acil tamir ekibi; sızıntıyı anında mühürler.",
+      "tags": [
+        "cardio",
+        "regen"
+      ]
+    },
+    {
+      "id": "durmayan-hickirik",
+      "name": "Önemli Sunumda Başlayan 2 Saatlik Hıçkırık",
+      "emoji": "🫧",
+      "basePoints": -5,
+      "rarity": "cursed",
+      "difficulty": "medium",
+      "description": "Su içtin, nefes tuttun, yine de her cümlede hık diyorsun.",
+      "tags": [
+        "cursed",
+        "funny"
+      ]
+    },
+    {
+      "id": "uyusmus-bacak",
+      "name": "Ayağa Kalkınca İğnelenen Uyuşmuş Bacak",
+      "emoji": "🦵",
+      "basePoints": -4,
+      "rarity": "cursed",
+      "difficulty": "medium",
+      "description": "İlk üç adımda yeni yürümeye başlayan penguen gibisin.",
+      "tags": [
+        "cursed",
+        "nervous",
+        "funny"
+      ]
+    },
+    {
+      "id": "mitokondri",
+      "name": "Hücrenin Enerji Santrali Mitokondri",
+      "emoji": "🔋",
+      "basePoints": 27,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Biyoloji derslerinden herkesin hatırladığı tek gerçek güç merkezi.",
+      "tags": [
+        "vital",
+        "power",
+        "legend"
+      ]
+    },
+    {
+      "id": "hipokampus",
+      "name": "Kısa Süreli Anıyı Kalıcı Yapan Hipokampus",
+      "emoji": "📚",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Öğrendiğin her dilin ve anının baş arşivcisi.",
+      "tags": [
+        "nervous",
+        "smart"
+      ]
+    },
+    {
+      "id": "mikrobiyom",
+      "name": "Bağırsaktaki 39 Trilyon Dost Bakteri Ordusu",
+      "emoji": "🦠",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "İkinci beyin olarak bilinen gizli sağlık ortakların.",
+      "tags": [
+        "defense",
+        "vital"
+      ]
+    },
+    {
+      "id": "noron-plastisite",
+      "name": "Her Yaşta Yeni Bağ Kuran Nöroplastisite",
+      "emoji": "🕸️",
+      "basePoints": 27,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Beynin ömür boyu öğrenme ve kendini yenileme süper gücü.",
+      "tags": [
+        "nervous",
+        "regen",
+        "legend"
+      ]
+    },
+    {
+      "id": "epifiz-saati",
+      "name": "Vücudun Biyolojik Saati Sirkadiyen Ritim",
+      "emoji": "🕰️",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Ne zaman uyanıp ne zaman yemek yiyeceğini ayarlayan iç saat.",
+      "tags": [
+        "hormone",
+        "reliable"
+      ]
+    },
+    {
+      "id": "kirmizi-kan-filosu",
+      "name": "25 Trilyon Oksijen Kuryesi Alyuvar",
+      "emoji": "🔴",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "100.000 kilometrelik damar ağında durmaksızın teslimat yapar.",
+      "tags": [
+        "cardio",
+        "endurance"
+      ]
+    },
+    {
+      "id": "endorfin-kalkan",
+      "name": "Doğal Ağrı Kesici ve Koşucu Neşesi Endorfin",
+      "emoji": "🏃",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Zorlu egzersiz sonrası vücudun kendi ürettiği ödül.",
+      "tags": [
+        "hormone",
+        "endurance"
+      ]
+    },
+    {
+      "id": "vagus-siniri",
+      "name": "Stresi Düşürüp Kalbi Sakinleştiren Vagus Siniri",
+      "emoji": "🧘",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Derin nefes aldığında tüm bedene huzur sinyali yollar.",
+      "tags": [
+        "nervous",
+        "cardio"
+      ]
+    },
+    {
+      "id": "telomer-kapagi",
+      "name": "Gençliği Koruyan Uzun Kromozom Telomerleri",
+      "emoji": "⏳",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Hücre yaşlanmasını yavaşlatan biyolojik koruyucu uçlar.",
+      "tags": [
+        "regen",
+        "legend"
+      ]
+    },
+    {
+      "id": "beyincik-denge",
+      "name": "İnce Hareketlerin Orkestra Şefi Beyincik",
+      "emoji": "🎯",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "İğneden iplik geçirmeyi ve dans etmeyi sağlayan hassasiyet.",
+      "tags": [
+        "nervous",
+        "sense"
+      ]
+    },
+    {
+      "id": "gece-krampi",
+      "name": "Gece 04:00'te Baldırı Kilitleyen Ani Kramp",
+      "emoji": "⚡",
+      "basePoints": -6,
+      "rarity": "cursed",
+      "difficulty": "hard",
+      "description": "Mışıl mışıl uyurken seni tek hamlede yataktan fırlatır.",
+      "tags": [
+        "cursed",
+        "power"
+      ]
+    },
+    {
+      "id": "bahar-alerjisi",
+      "name": "Polen Görünce 40 Kez Hapşırtan Alerji",
+      "emoji": "🤧",
+      "basePoints": -5,
+      "rarity": "cursed",
+      "difficulty": "hard",
+      "description": "Bağışıklık sistemi masum bir papatyaya savaş ilan etti.",
+      "tags": [
+        "cursed",
+        "defense",
+        "funny"
+      ]
+    },
+    {
+      "id": "serebral-korteks",
+      "name": "Sanat, Mizah ve Hayal Gücü Merkezi Korteks",
+      "emoji": "🎨",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "İnsanı insan yapan yaratıcılığın ve bilincin sarayı.",
+      "tags": [
+        "nervous",
+        "smart"
+      ]
+    },
+    {
+      "id": "ter-sogutma",
+      "name": "Vücudu Aşırı Isınmadan Koruyan Doğal Klima",
+      "emoji": "💦",
+      "basePoints": 20,
+      "rarity": "common",
+      "difficulty": "hard",
+      "description": "İnsanları doğanın en iyi uzun mesafe koşucusu yapan gizli silah.",
+      "tags": [
+        "endurance",
+        "reliable"
+      ]
+    }
+  ]
+}

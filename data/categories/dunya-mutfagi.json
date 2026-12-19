@@ -1,0 +1,581 @@
+{
+  "id": "dunya-mutfagi",
+  "name": "Dünya Mutfağı & Sokak Lezzetleri",
+  "emoji": "🍜",
+  "difficulty": "easy",
+  "color": "from-yellow-500 to-orange-600",
+  "tagline": "Tokyo'dan Napoli'ye dünyanın en iyi sofrasını sen kur!",
+  "judgePersona": "50 ülke gezmiş, Michelin yıldızından sokak arabasına her tadı bilen neşeli bir dünya gurmesi",
+  "items": [
+    {
+      "id": "napoli-pizza",
+      "name": "Odun Fırınında İtalyan Napoli Pizzası",
+      "emoji": "🍕",
+      "basePoints": 27,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Kenarı kabarık, ortası incecik, fesleğen kokulu başyapıt.",
+      "tags": [
+        "italian",
+        "carb",
+        "legend"
+      ]
+    },
+    {
+      "id": "tokyo-ramen",
+      "name": "18 Saat Kaynamış Japon Tonkotsu Ramen",
+      "emoji": "🍜",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Kafadan duman çıkaran umami dolu dev kase.",
+      "tags": [
+        "asian",
+        "soup",
+        "legend"
+      ]
+    },
+    {
+      "id": "meksika-taco",
+      "name": "Lime ve Kişnişli Sokak Takosu",
+      "emoji": "🌮",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Üç tane söyleyip dokuz tane yemeden masadan kalkılmaz.",
+      "tags": [
+        "mexican",
+        "street",
+        "spicy"
+      ]
+    },
+    {
+      "id": "paris-kruvasan",
+      "name": "Tereyağı Katmanlı Sıcak Fransız Kruvasanı",
+      "emoji": "🥐",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Isırınca çıtırtısı sokak başından duyulur.",
+      "tags": [
+        "french",
+        "bakery",
+        "sweet"
+      ]
+    },
+    {
+      "id": "sushi-omakase",
+      "name": "Usta Şeften Taze Omakase Suşi Tabağı",
+      "emoji": "🍣",
+      "basePoints": 27,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Ağızda eriyen taze somon ve ton balığı sanatı.",
+      "tags": [
+        "asian",
+        "seafood",
+        "luxury"
+      ]
+    },
+    {
+      "id": "belcika-waffle",
+      "name": "Sıcak Çikolatalı Brüksel Waffle",
+      "emoji": "🧇",
+      "basePoints": 21,
+      "rarity": "common",
+      "difficulty": "easy",
+      "description": "Üstünde çilek ve kremayla anında mutluluk hormonu.",
+      "tags": [
+        "sweet",
+        "street",
+        "european"
+      ]
+    },
+    {
+      "id": "amerikan-burger",
+      "name": "Çift Katlı Karamelize Soğanlı Smash Burger",
+      "emoji": "🍔",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Çıtır kenarlı köfte ve erimiş çedar şöleni.",
+      "tags": [
+        "american",
+        "meat",
+        "street"
+      ]
+    },
+    {
+      "id": "tiramisu",
+      "name": "Espresso Islatmalı İtalyan Tiramisu",
+      "emoji": "🍰",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Mascarpone kremasıyla akşamın en zarif finali.",
+      "tags": [
+        "italian",
+        "sweet"
+      ]
+    },
+    {
+      "id": "pad-thai",
+      "name": "Fıstıklı ve Karidesli Bangkok Pad Thai",
+      "emoji": "🥢",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Tatlı, ekşi ve acının wok tavadaki kusursuz dengesi.",
+      "tags": [
+        "asian",
+        "street"
+      ]
+    },
+    {
+      "id": "ispanyol-paella",
+      "name": "Safranlı Deniz Mahsullü Valensiya Paella",
+      "emoji": "🥘",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Dev tavada paylaşılan güneşli İspanya sofrası.",
+      "tags": [
+        "european",
+        "seafood"
+      ]
+    },
+    {
+      "id": "hint-butter-chicken",
+      "name": "Sarımsaklı Naan ile Hint Butter Chicken",
+      "emoji": "🍛",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Baharat şöleni, ekmeği sosa banmadan duramazsın.",
+      "tags": [
+        "indian",
+        "spicy",
+        "meat"
+      ]
+    },
+    {
+      "id": "gelato",
+      "name": "Fıstıklı ve Limonlu Roma Gelato'su",
+      "emoji": "🍨",
+      "basePoints": 20,
+      "rarity": "common",
+      "difficulty": "easy",
+      "description": "Sıradan dondurma değil, ipek gibi yoğun İtalyan rüyası.",
+      "tags": [
+        "italian",
+        "sweet"
+      ]
+    },
+    {
+      "id": "falafel-durum",
+      "name": "Tahin Soslu Çıtır Ortadoğu Falafel",
+      "emoji": "🧆",
+      "basePoints": 19,
+      "rarity": "common",
+      "difficulty": "easy",
+      "description": "Dışı çıtır içi yumuşacık nohut mucizesi.",
+      "tags": [
+        "street",
+        "vegan"
+      ]
+    },
+    {
+      "id": "churros",
+      "name": "Sıcak Çikolataya Banılan İspanyol Churros",
+      "emoji": "🍩",
+      "basePoints": 20,
+      "rarity": "common",
+      "difficulty": "easy",
+      "description": "Tarçınlı şekere bulanmış çıtır sokak tatlısı.",
+      "tags": [
+        "european",
+        "sweet",
+        "street"
+      ]
+    },
+    {
+      "id": "kore-bbq",
+      "name": "Masada Kendi Pişirdiğin Seul Kore BBQ",
+      "emoji": "🥩",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "Kimçi ve 12 çeşit meze eşliğinde dumanlı et ziyafeti.",
+      "tags": [
+        "asian",
+        "meat",
+        "legend"
+      ]
+    },
+    {
+      "id": "vietnam-pho",
+      "name": "Taze Otlu ve Aromatik Vietnam Pho",
+      "emoji": "🍲",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Yıldız anason ve zencefille ruhu ısıtan kase.",
+      "tags": [
+        "asian",
+        "soup"
+      ]
+    },
+    {
+      "id": "fransiz-macaron",
+      "name": "Renkli Paris Makaron Kutusu",
+      "emoji": "🍬",
+      "basePoints": 20,
+      "rarity": "common",
+      "difficulty": "medium",
+      "description": "Zarafet seviyesi yüksek, tek lokmada biten sanat.",
+      "tags": [
+        "french",
+        "sweet",
+        "luxury"
+      ]
+    },
+    {
+      "id": "yunan-moussaka",
+      "name": "Beşamel Soslu Patlıcanlı Musakka",
+      "emoji": "🍆",
+      "basePoints": 21,
+      "rarity": "common",
+      "difficulty": "medium",
+      "description": "Ege kıyılarının doyurucu fırın klasiği.",
+      "tags": [
+        "european",
+        "home"
+      ]
+    },
+    {
+      "id": "guacamole-nachos",
+      "name": "Taze Avokadolu Guacamole ve Nachos",
+      "emoji": "🥑",
+      "basePoints": 19,
+      "rarity": "common",
+      "difficulty": "medium",
+      "description": "Film gecelerinin ve partilerin vazgeçilmez başlangıcı.",
+      "tags": [
+        "mexican",
+        "street"
+      ]
+    },
+    {
+      "id": "wagyu-steak",
+      "name": "A5 Mermerleşmiş Japon Kobe Wagyu",
+      "emoji": "🏆",
+      "basePoints": 29,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "Bıçak değil çatalın kenarıyla bile kesilen efsane et.",
+      "tags": [
+        "asian",
+        "meat",
+        "luxury",
+        "legend"
+      ]
+    },
+    {
+      "id": "pekin-ordegi",
+      "name": "Çıtır Derili İmparatorluk Pekin Ördeği",
+      "emoji": "🦆",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "İncecik krep ve erik sosuyla sarılan asırlık tarif.",
+      "tags": [
+        "asian",
+        "meat",
+        "luxury"
+      ]
+    },
+    {
+      "id": "isvicre-fondu",
+      "name": "Erimiş Alpler Peynir Fondüsü",
+      "emoji": "🧀",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Ekmeği tencereye düşüren hesabı öder kuralı geçerli!",
+      "tags": [
+        "european",
+        "funny"
+      ]
+    },
+    {
+      "id": "arjantin-asado",
+      "name": "Chimichurri Soslu Arjantin Asado Izgara",
+      "emoji": "🔥",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "Altı saat ağır ateşte pişen Güney Amerika şöleni.",
+      "tags": [
+        "meat",
+        "legend"
+      ]
+    },
+    {
+      "id": "avusturya-schnitzel",
+      "name": "Tabaktan Taşan Viyana Şnitzel",
+      "emoji": "🍋",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Altın sarısı çıtır kaplama ve patates salatasıyla klasik.",
+      "tags": [
+        "european",
+        "meat"
+      ]
+    },
+    {
+      "id": "fas-tajin",
+      "name": "Kuru Kayısılı ve Baharatlı Fas Tajini",
+      "emoji": "🏺",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Toprak kapta buharıyla pişen aromatik Kuzey Afrika lezzeti.",
+      "tags": [
+        "spicy",
+        "meat"
+      ]
+    },
+    {
+      "id": "kanada-poutine",
+      "name": "Sıcak Et Soslu ve Peynirli Poutine",
+      "emoji": "🍟",
+      "basePoints": 18,
+      "rarity": "common",
+      "difficulty": "medium",
+      "description": "Patates kızartmasının kışlık ağır zırhlı versiyonu.",
+      "tags": [
+        "american",
+        "street",
+        "carb"
+      ]
+    },
+    {
+      "id": "gurcu-hacapuri",
+      "name": "Ortası Yumurtalı ve Tereyağlı Haçapuri",
+      "emoji": "🥖",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Tekne şeklindeki peynirli ekmeği kenarından koparıp batır.",
+      "tags": [
+        "carb",
+        "bakery"
+      ]
+    },
+    {
+      "id": "peru-ceviche",
+      "name": "Limon Suyunda Marine Peru Ceviche",
+      "emoji": "🐟",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Ateş değmeden narenciye ile pişen ferah deniz başyapıtı.",
+      "tags": [
+        "seafood",
+        "spicy"
+      ]
+    },
+    {
+      "id": "macar-gulas",
+      "name": "Kırmızı Biberli Budapeşte Gulaşı",
+      "emoji": "🥣",
+      "basePoints": 21,
+      "rarity": "common",
+      "difficulty": "hard",
+      "description": "Soğuk Tuna rüzgarına karşı en iyi zırh.",
+      "tags": [
+        "european",
+        "soup"
+      ]
+    },
+    {
+      "id": "brezilya-feijoada",
+      "name": "Siyah Fasulyeli Brezilya Feijoada",
+      "emoji": "🫘",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Rio sokaklarının doyurucu cumartesi geleneği.",
+      "tags": [
+        "meat",
+        "home"
+      ]
+    },
+    {
+      "id": "japon-matcha",
+      "name": "Tören Usulü Kyoto Matcha Çayı",
+      "emoji": "🍵",
+      "basePoints": 19,
+      "rarity": "common",
+      "difficulty": "hard",
+      "description": "Bambu çırpıcıyla köpürtülen yeşil dinginlik.",
+      "tags": [
+        "asian",
+        "drink"
+      ]
+    },
+    {
+      "id": "portekiz-pastel",
+      "name": "Tarçınlı Lizbon Pastel de Nata",
+      "emoji": "🥧",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Çıtır milföy içinde karamelize vanilyalı krema.",
+      "tags": [
+        "european",
+        "sweet",
+        "bakery"
+      ]
+    },
+    {
+      "id": "etiyopya-injera",
+      "name": "Elle Yenilen Baharatlı Etiyopya Injera",
+      "emoji": "🫓",
+      "basePoints": 21,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Çatal bıçak yok, süngerimsi ekmekle renkli sosları paylaş.",
+      "tags": [
+        "spicy",
+        "vegan"
+      ]
+    },
+    {
+      "id": "fransiz-bouillabaisse",
+      "name": "Marsilya Deniz Ürünleri Çorbası",
+      "emoji": "🦞",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Akdeniz'in tüm hazinelerini tek tencerede toplar.",
+      "tags": [
+        "french",
+        "seafood",
+        "luxury"
+      ]
+    },
+    {
+      "id": "ozbek-pilavi",
+      "name": "Havuçlu ve Kuzu Etli Kazan Özbek Pilavı",
+      "emoji": "🍚",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Dev bakır kazanda pişen Orta Asya ziyafeti.",
+      "tags": [
+        "carb",
+        "meat",
+        "legend"
+      ]
+    },
+    {
+      "id": "kore-kimchi-jjigae",
+      "name": "Acılı Fermente Kore Kimçi Güveci",
+      "emoji": "🌶️",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Probiyotik deposu, acısıyla alnından ter akıtır.",
+      "tags": [
+        "asian",
+        "soup",
+        "spicy"
+      ]
+    },
+    {
+      "id": "isvec-surstromming",
+      "name": "Konservesi Açılınca Binayı Boşaltan Balık",
+      "emoji": "🤢",
+      "basePoints": -9,
+      "rarity": "cursed",
+      "difficulty": "hard",
+      "description": "Açık havada bile açılması yasaklanan ünlü fermente macera.",
+      "tags": [
+        "cursed",
+        "seafood",
+        "funny"
+      ]
+    },
+    {
+      "id": "ananasli-pizza-kavgasi",
+      "name": "İtalyan Şefi Ağlatan Ananaslı Pizza",
+      "emoji": "🍍",
+      "basePoints": -4,
+      "rarity": "cursed",
+      "difficulty": "medium",
+      "description": "Masada 45 dakikalık gastronomi iç savaşı başlatır.",
+      "tags": [
+        "cursed",
+        "italian",
+        "funny"
+      ]
+    },
+    {
+      "id": "fazla-wasabi",
+      "name": "Avokado Sanılıp Kaşıklanan Dev Wasabi",
+      "emoji": "🟢",
+      "basePoints": -6,
+      "rarity": "cursed",
+      "difficulty": "medium",
+      "description": "Sinüslerin 2035 yılına kadar tamamen açıldı!",
+      "tags": [
+        "cursed",
+        "asian",
+        "spicy"
+      ]
+    },
+    {
+      "id": "soguk-patates",
+      "name": "Lastik Gibi Olmuş 3 Saatlik Patates",
+      "emoji": "🍟",
+      "basePoints": -5,
+      "rarity": "cursed",
+      "difficulty": "hard",
+      "description": "Ne kadar ketçap sıksan da artık geri dönüşü yok.",
+      "tags": [
+        "cursed",
+        "street"
+      ]
+    },
+    {
+      "id": "tayvan-bubble-tea",
+      "name": "Tapyoka İncili Tayvan Bubble Tea",
+      "emoji": "🧋",
+      "basePoints": 19,
+      "rarity": "common",
+      "difficulty": "hard",
+      "description": "Hem içecek hem çiğnenebilir atıştırmalık bir arada.",
+      "tags": [
+        "asian",
+        "drink",
+        "sweet"
+      ]
+    },
+    {
+      "id": "ingiliz-fish-chips",
+      "name": "Sirkeli ve Bezelye Püreli Londra Fish & Chips",
+      "emoji": "🐟",
+      "basePoints": 20,
+      "rarity": "common",
+      "difficulty": "hard",
+      "description": "Yağmurlu Londra akşamlarının sıcak ve çıtır klasiği.",
+      "tags": [
+        "european",
+        "seafood",
+        "street"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,570 @@
+{
+  "id": "olimpiyat-sporlari",
+  "name": "Spor Dalları & Olimpiyat Arenası",
+  "emoji": "🏅",
+  "difficulty": "easy",
+  "color": "from-blue-600 to-indigo-700",
+  "tagline": "Altın madalya koleksiyonunu kur, olimpiyat tarihine geç!",
+  "judgePersona": "Altın madalya heyecanını hiç kaybetmemiş, esprili ve enerjik bir olimpiyat spikeri",
+  "items": [
+    {
+      "id": "yuz-metre-sprint",
+      "name": "100 Metre Dünya Rekoru Sprinter",
+      "emoji": "🏃",
+      "basePoints": 28,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Göz açıp kapayıncaya kadar bitiş çizgisinde; 9.58 saniye!",
+      "tags": [
+        "track",
+        "speed",
+        "legend"
+      ]
+    },
+    {
+      "id": "basketbol-smac",
+      "name": "Son Saniye Üçlüklü Süper Basketbolcu",
+      "emoji": "🏀",
+      "basePoints": 27,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Buzzer beater ile tüm salonu ayağa kaldıran soğukkanlı yıldız.",
+      "tags": [
+        "team",
+        "clutch",
+        "legend"
+      ]
+    },
+    {
+      "id": "voleybol-smac",
+      "name": "110 km/s Smaç Vuran Filenin Sultanı",
+      "emoji": "🏐",
+      "basePoints": 27,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Blok üstünden çivi gibi top çakan milli gurur.",
+      "tags": [
+        "team",
+        "power",
+        "legend"
+      ]
+    },
+    {
+      "id": "yuzme-kelebek",
+      "name": "8 Altın Madalyalı Kelebek Yüzücü",
+      "emoji": "🏊",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Suda insan değil resmen torpido gibi kayar.",
+      "tags": [
+        "water",
+        "speed"
+      ]
+    },
+    {
+      "id": "tenis-grand-slam",
+      "name": "20 Grand Slam'li Tenis Efsanesi",
+      "emoji": "🎾",
+      "basePoints": 27,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "5 saatlik finalde bile servis hızından ödün vermez.",
+      "tags": [
+        "racket",
+        "endurance",
+        "legend"
+      ]
+    },
+    {
+      "id": "okculuk-tam-isabet",
+      "name": "70 Metreden 10'dan Vuran Olimpiyat Okçusu",
+      "emoji": "🏹",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Rüzgarı okur, kalp atışları arasında oku bırakır.",
+      "tags": [
+        "precision",
+        "clutch"
+      ]
+    },
+    {
+      "id": "boks-nakavt",
+      "name": "Kelebek Gibi Uçan Ağır Sıklet Boksör",
+      "emoji": "🥊",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Ringde hem dans hem yıkıcı sağ kroşe.",
+      "tags": [
+        "combat",
+        "power"
+      ]
+    },
+    {
+      "id": "jimnastik-takla",
+      "name": "Kusursuz 10.0 Puanlı Artistik Jimnastikçi",
+      "emoji": "🤸",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Yerçekimi kanunlarını kibarca reddeden esneklik.",
+      "tags": [
+        "agility",
+        "precision"
+      ]
+    },
+    {
+      "id": "halter-rekor",
+      "name": "Kendi Ağırlığının 3 Katını Kaldıran Halterci",
+      "emoji": "🏋️",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Cep Herkülü ruhuyla podyumu titreten saf güç.",
+      "tags": [
+        "power",
+        "legend"
+      ]
+    },
+    {
+      "id": "gures-tuş",
+      "name": "Sırtı Yere Gelmeyen Serbest Güreş Şampiyonu",
+      "emoji": "🤼",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Minderde taktik, güç ve ata sporu geleneği.",
+      "tags": [
+        "combat",
+        "power"
+      ]
+    },
+    {
+      "id": "maraton-kosucu",
+      "name": "42 Kilometreyi Gülümseyerek Bitiren Maratoncu",
+      "emoji": "🏅",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Bitmeyen akciğer kapasitesi ve çelik irade.",
+      "tags": [
+        "track",
+        "endurance"
+      ]
+    },
+    {
+      "id": "masa-tenisi",
+      "name": "Refleksleri Işık Hızında Masa Tenisçi",
+      "emoji": "🏓",
+      "basePoints": 21,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Topu gözle takip etmek için yavaş çekim gerekir.",
+      "tags": [
+        "racket",
+        "speed"
+      ]
+    },
+    {
+      "id": "kayak-slalom",
+      "name": "Karlı Pistlerin Rüzgarı Alp Disiplini Kayakçı",
+      "emoji": "⛷️",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "130 km/s hızla kapılar arasından milimetrik geçiş.",
+      "tags": [
+        "winter",
+        "speed"
+      ]
+    },
+    {
+      "id": "buz-pateni",
+      "name": "Dörtlü Atlayış Yapan Artistik Patenci",
+      "emoji": "⛸️",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Buz üstünde müzikle bütünleşen zarif şov.",
+      "tags": [
+        "winter",
+        "agility"
+      ]
+    },
+    {
+      "id": "bisiklet-turu",
+      "name": "Alpleri Tırmanan Sarı Mayo Bisikletçi",
+      "emoji": "🚴",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Üç hafta boyunca 3500 kilometre pedal çeviren dayanıklılık.",
+      "tags": [
+        "endurance",
+        "speed"
+      ]
+    },
+    {
+      "id": "eskrim-flore",
+      "name": "Milisaniyede Tuş Alan Eskrim Ustası",
+      "emoji": "🤺",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Satranç zekasıyla oynanan fiziksel düello.",
+      "tags": [
+        "combat",
+        "precision"
+      ]
+    },
+    {
+      "id": "tekvando-doner",
+      "name": "Havada Döner Tekmeli Tekvando Yıldızı",
+      "emoji": "🥋",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Kafaya gelen tek tekme skoru anında çevirir.",
+      "tags": [
+        "combat",
+        "agility"
+      ]
+    },
+    {
+      "id": "formula-1-pilot",
+      "name": "Yağmurda Bile Hata Yapmayan F1 Pilotu",
+      "emoji": "🏎️",
+      "basePoints": 28,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "5G kuvvete dayanıp 340 km/s ile viraj alır.",
+      "tags": [
+        "speed",
+        "precision",
+        "legend"
+      ]
+    },
+    {
+      "id": "sirikla-atlama",
+      "name": "6.25 Metreyi Aşan Sırıkla Atlama Rekortmeni",
+      "emoji": "🚀",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "İki katlı evin çatısından kolayca atlar.",
+      "tags": [
+        "track",
+        "agility"
+      ]
+    },
+    {
+      "id": "sorf-dalga",
+      "name": "Dev Okyanus Dalgasının İçinde Süzülen Sörfçü",
+      "emoji": "🏄",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Doğa ile dans eden kusursuz denge.",
+      "tags": [
+        "water",
+        "agility"
+      ]
+    },
+    {
+      "id": "kaya-tirmanisi",
+      "name": "Parmak Ucuyla Düz Duvara Tırmanan Dağcı",
+      "emoji": "🧗",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "15 metrelik duvarı 5 saniyede bitiren örümcek refleksi.",
+      "tags": [
+        "agility",
+        "power"
+      ]
+    },
+    {
+      "id": "kaykay-park",
+      "name": "Havada 900 Derece Dönen Kaykay Yıldızı",
+      "emoji": "🛹",
+      "basePoints": 21,
+      "rarity": "common",
+      "difficulty": "medium",
+      "description": "Sokak kültürünü olimpiyat podyumuna taşıyan stil.",
+      "tags": [
+        "agility",
+        "funny"
+      ]
+    },
+    {
+      "id": "kurek-takimi",
+      "name": "Sekizli Senkronize Kürek Ekibi",
+      "emoji": "🚣",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Sekiz sporcu tek bir makine gibi nehirde süzülür.",
+      "tags": [
+        "water",
+        "team",
+        "endurance"
+      ]
+    },
+    {
+      "id": "triatlon-demir",
+      "name": "Yüz + Bisiklet + Koşu Demir Adam Triatlet",
+      "emoji": "🦾",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "Yorulma kelimesini biyolojisinden silmiş süper insan.",
+      "tags": [
+        "endurance",
+        "water",
+        "track"
+      ]
+    },
+    {
+      "id": "atis-havali-tabanca",
+      "name": "Eli Cebinde Madalya Alan Rahat Atıcı",
+      "emoji": "🎯",
+      "basePoints": 27,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "Özel gözlüksüz, sıfır stresle dünyayı kendine hayran bıraktı.",
+      "tags": [
+        "precision",
+        "clutch",
+        "legend"
+      ]
+    },
+    {
+      "id": "badminton-smac",
+      "name": "490 km/s Tüytop Smaçı Vuran Badmintoncu",
+      "emoji": "🏸",
+      "basePoints": 21,
+      "rarity": "common",
+      "difficulty": "medium",
+      "description": "Göründüğünden on kat daha hızlı ve yorucu raket sporu.",
+      "tags": [
+        "racket",
+        "speed"
+      ]
+    },
+    {
+      "id": "buz-hokeyi",
+      "name": "Buz Üstünde Sert Savunmalı Hokey Takımı",
+      "emoji": "🏒",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Hız, sertlik ve keskin dönüşlerin adrenalin kokteyli.",
+      "tags": [
+        "winter",
+        "team"
+      ]
+    },
+    {
+      "id": "yanlis-cikis-diskalifiye",
+      "name": "100 Metre Finalinde Erken Çıkış Diskalifiyesi",
+      "emoji": "🚫",
+      "basePoints": -7,
+      "rarity": "cursed",
+      "difficulty": "medium",
+      "description": "4 yıl hazırlandın, 0.02 saniye erken bastığın için elendin.",
+      "tags": [
+        "cursed",
+        "track"
+      ]
+    },
+    {
+      "id": "curling-supurge",
+      "name": "Buzda Taş Süpüren Strateji Dehası Curlingci",
+      "emoji": "🥌",
+      "basePoints": 20,
+      "rarity": "common",
+      "difficulty": "hard",
+      "description": "Buz üstünde satranç; süpürme ritmi hipnotize eder.",
+      "tags": [
+        "winter",
+        "precision",
+        "funny"
+      ]
+    },
+    {
+      "id": "biatlon-nisanci",
+      "name": "Kayakla 20 km Gidip Hedef Vuran Biatlet",
+      "emoji": "🎿",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Nabzı 180'deyken nefesini tutup 5'te 5 vurur.",
+      "tags": [
+        "winter",
+        "endurance",
+        "precision"
+      ]
+    },
+    {
+      "id": "dekatlon-krali",
+      "name": "10 Farklı Branşta Yarışan Dekatlon Şampiyonu",
+      "emoji": "👑",
+      "basePoints": 27,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Koşar, atlar, fırlatır; atletizmin en eksiksiz sporcusu.",
+      "tags": [
+        "track",
+        "endurance",
+        "legend"
+      ]
+    },
+    {
+      "id": "senkronize-atlama",
+      "name": "10 Metreden Sıfır Sıçramayla Dalan İkili",
+      "emoji": "💦",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Suya girerken tek damla bile sıçratmayan ikiz uyum.",
+      "tags": [
+        "water",
+        "precision"
+      ]
+    },
+    {
+      "id": "ragbi-takimi",
+      "name": "Haka Dansıyla Rakibi Titreten Ragbi Ekibi",
+      "emoji": "🏉",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Daha maç başlamadan psikolojik üstünlüğü alır.",
+      "tags": [
+        "team",
+        "power"
+      ]
+    },
+    {
+      "id": "yelken-kaptani",
+      "name": "Fırtınalı Denizde Rüzgarı Okuyan Yelkenci",
+      "emoji": "⛵",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Doğanın gücünü fizik bilgisiyle hıza dönüştürür.",
+      "tags": [
+        "water",
+        "precision"
+      ]
+    },
+    {
+      "id": "modern-pentatlon",
+      "name": "At Binip Eskrim Yapan Pentatlon Ustası",
+      "emoji": "🐎",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Beş tamamen farklı sporu tek günde bitiren çok yönlü kahraman.",
+      "tags": [
+        "endurance",
+        "combat"
+      ]
+    },
+    {
+      "id": "golf-delik-bir",
+      "name": "Tek Vuruşta Deliğe Giren Hole-in-One Golfçü",
+      "emoji": "⛳",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "200 metreden mucizevi isabet ve sessiz alkış.",
+      "tags": [
+        "precision",
+        "clutch"
+      ]
+    },
+    {
+      "id": "kayakla-atlama",
+      "name": "140 Metre Havada Uçan Kayakla Atlamacı",
+      "emoji": "🦅",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Kanatsız uçmaya en yakın kış sporu cesareti.",
+      "tags": [
+        "winter",
+        "agility"
+      ]
+    },
+    {
+      "id": "su-topu",
+      "name": "Ayakları Yere Değmeden Maç Yapan Sutopçu",
+      "emoji": "🤽",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "4 periyot boyunca havuzda güreşip gol atar.",
+      "tags": [
+        "water",
+        "team",
+        "endurance"
+      ]
+    },
+    {
+      "id": "bayrak-dusurme",
+      "name": "4x100 Bayrak Yarışında Çubuğu Düşüren Koşucu",
+      "emoji": "🤦",
+      "basePoints": -6,
+      "rarity": "cursed",
+      "difficulty": "hard",
+      "description": "Birinci giderken bayrak pistin dışına yuvarlandı.",
+      "tags": [
+        "cursed",
+        "track",
+        "funny"
+      ]
+    },
+    {
+      "id": "krampli-final",
+      "name": "Finalin 2. Dakikasında Kramp Giren Yıldız",
+      "emoji": "🦵",
+      "basePoints": -5,
+      "rarity": "cursed",
+      "difficulty": "hard",
+      "description": "Isınmayı atlayıp doğrudan podyuma göz dikince böyle olur.",
+      "tags": [
+        "cursed",
+        "funny"
+      ]
+    },
+    {
+      "id": "tarafli-hakem",
+      "name": "Gözlüğü Unutmuş Tartışmalı Skor Hakemi",
+      "emoji": "📋",
+      "basePoints": -5,
+      "rarity": "cursed",
+      "difficulty": "hard",
+      "description": "Kusursuz harekete 4.5 puan verip tüm salonu ıslıklattı.",
+      "tags": [
+        "cursed",
+        "chaotic"
+      ]
+    },
+    {
+      "id": "breakdance-olimpik",
+      "name": "Kafasının Üstünde Dönen Breakdance Yıldızı",
+      "emoji": "🕺",
+      "basePoints": 20,
+      "rarity": "common",
+      "difficulty": "hard",
+      "description": "Ritim, denge ve akrobasiyle sahneyi ateşe verir.",
+      "tags": [
+        "agility",
+        "funny"
+      ]
+    }
+  ]
+}

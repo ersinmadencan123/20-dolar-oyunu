@@ -1,0 +1,563 @@
+{
+  "id": "ev-esyalari",
+  "name": "Ev Eşyaları & Akıllı Dekorasyon",
+  "emoji": "🛋️",
+  "difficulty": "easy",
+  "color": "from-amber-500 to-orange-600",
+  "tagline": "Evini konfor sarayına mı çevireceksin, yoksa arızalı cihaz müzesine mi?",
+  "judgePersona": "Minimalizmle konfor arasında kalmış, ev eşyalarına aşık esprili bir dekorasyon uzmanı",
+  "items": [
+    {
+      "id": "masajli-koltuk",
+      "name": "Sıfır Yerçekimli Tam Vücut Masaj Koltuğu",
+      "emoji": "🛋️",
+      "basePoints": 27,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Bir kez oturanın akşam yemeğine bile kalkmak istemediği taht.",
+      "tags": [
+        "comfort",
+        "luxury",
+        "legend"
+      ]
+    },
+    {
+      "id": "robot-supurge",
+      "name": "Kendi Kendini Boşaltan Lazerli Robot Süpürge",
+      "emoji": "🤖",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Sen işteyken evi pırıl pırıl yapar, kedinin özel taksisidir.",
+      "tags": [
+        "smart",
+        "clean"
+      ]
+    },
+    {
+      "id": "espresso-makinesi",
+      "name": "Çekirdek Öğüten İtalyan Espresso Makinesi",
+      "emoji": "☕",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Sabahları mutfağı Milano kafesine çeviren koku makinesi.",
+      "tags": [
+        "kitchen",
+        "comfort"
+      ]
+    },
+    {
+      "id": "oled-tv",
+      "name": "85 İnç Duvar Kağıdı İnceliğinde OLED TV",
+      "emoji": "📺",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Siyahları gerçek siyah, film gecelerinin tartışmasız kralı.",
+      "tags": [
+        "entertainment",
+        "luxury"
+      ]
+    },
+    {
+      "id": "akilli-buzdolabi",
+      "name": "İçindekileri Ekranda Gösteren Akıllı Buzdolabı",
+      "emoji": "🧊",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Kapıyı açıp 3 dakika boş boş bakma devrini bitirir.",
+      "tags": [
+        "kitchen",
+        "smart"
+      ]
+    },
+    {
+      "id": "airfryer-pro",
+      "name": "Çift Hazneli Süper Hızlı Airfryer",
+      "emoji": "🍟",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "10 dakikada çıtır patates ve sıfır yağ kokusu.",
+      "tags": [
+        "kitchen",
+        "reliable"
+      ]
+    },
+    {
+      "id": "ortopedik-yatak",
+      "name": "Bulut Gibi Hafızalı Sünger Kral Yatak",
+      "emoji": "🛏️",
+      "basePoints": 27,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Sabah alarmını 7 kez erteleten aşırı rahat uyku tuzağı.",
+      "tags": [
+        "comfort",
+        "legend"
+      ]
+    },
+    {
+      "id": "bulasik-makinesi",
+      "name": "Fısıltı Sessizliğinde A+++ Bulaşık Makinesi",
+      "emoji": "🍽️",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Ev içi tartışmaların %70'ini tek başına çözen kahraman.",
+      "tags": [
+        "kitchen",
+        "clean"
+      ]
+    },
+    {
+      "id": "kurutmali-camasir",
+      "name": "Yıkayıp Kuru Çıkaran Akıllı Çamaşır Makinesi",
+      "emoji": "🧺",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Balkona çamaşır asma ve yağmurda koşma derdine son.",
+      "tags": [
+        "clean",
+        "smart"
+      ]
+    },
+    {
+      "id": "ses-sistemi",
+      "name": "Odayı Saran Kablosuz Surround Ses Sistemi",
+      "emoji": "🔊",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Konser salonunu oturma odana getiren kristal akustik.",
+      "tags": [
+        "entertainment",
+        "luxury"
+      ]
+    },
+    {
+      "id": "sessiz-klima",
+      "name": "Telefonla Açılan Inverter Sessiz Klima",
+      "emoji": "❄️",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Eve girmeden 10 dakika önce odanı kutup serinliğine getirir.",
+      "tags": [
+        "comfort",
+        "smart"
+      ]
+    },
+    {
+      "id": "ergonomik-sandalye",
+      "name": "Bel Destekli Profesyonel Çalışma Koltuğu",
+      "emoji": "🪑",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "8 saat otursan bile sırtını koruyan en iyi yatırım.",
+      "tags": [
+        "comfort",
+        "reliable"
+      ]
+    },
+    {
+      "id": "gıcırtılı-kapi",
+      "name": "Gece Su İçmeye Kalkınca Çığlık Atan Kapı",
+      "emoji": "🚪",
+      "basePoints": -5,
+      "rarity": "cursed",
+      "difficulty": "easy",
+      "description": "Tüm evi uyandıran korku filmi efektli menteşe.",
+      "tags": [
+        "cursed",
+        "funny"
+      ]
+    },
+    {
+      "id": "eksik-vidali-dolap",
+      "name": "Kılavuzu Kayıp ve 3 Vidası Artan Kitaplık",
+      "emoji": "🪚",
+      "basePoints": -6,
+      "rarity": "cursed",
+      "difficulty": "easy",
+      "description": "Hafifçe sağa yatık duruyor, üst rafa ağır kitap koyma.",
+      "tags": [
+        "cursed",
+        "funny"
+      ]
+    },
+    {
+      "id": "akilli-aydinlatma",
+      "name": "16 Milyon Renkli Sesle Çalışan Akıllı Ampuller",
+      "emoji": "💡",
+      "basePoints": 21,
+      "rarity": "common",
+      "difficulty": "medium",
+      "description": "Tek kelimeyle odayı sinema, çalışma ya da parti moduna al.",
+      "tags": [
+        "smart",
+        "decor"
+      ]
+    },
+    {
+      "id": "hava-temizleyici",
+      "name": "HEPA Filtreli Akıllı Hava Temizleyici",
+      "emoji": "🌬️",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Tozu, poleni ve yemek kokusunu dakikalar içinde yok eder.",
+      "tags": [
+        "clean",
+        "comfort"
+      ]
+    },
+    {
+      "id": "elektrikli-somine",
+      "name": "Su Buharlı Gerçekçi 3D Dekoratif Şömine",
+      "emoji": "🔥",
+      "basePoints": 21,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Duman yok, odun taşıma yok, sadece huzurlu alev dansı.",
+      "tags": [
+        "decor",
+        "comfort"
+      ]
+    },
+    {
+      "id": "yukseklik-ayarli-masa",
+      "name": "Motorlu Ayakta Çalışma Masası",
+      "emoji": "🖥️",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Tek tuşla oturma ve ayakta çalışma moduna geçer.",
+      "tags": [
+        "smart",
+        "comfort"
+      ]
+    },
+    {
+      "id": "projeksiyon-lazer",
+      "name": "Duvarı 150 İnç Sinemaya Çeviren Lazer Projektör",
+      "emoji": "📽️",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "Tavana yansıtıp uzanarak dizi izleme ayrıcalığı.",
+      "tags": [
+        "entertainment",
+        "luxury"
+      ]
+    },
+    {
+      "id": "el-dokuma-hali",
+      "name": "Anadolu Motifli Orijinal El Dokuma Halı",
+      "emoji": "🧶",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Odaya anında sıcaklık ve asırlık karakter katar.",
+      "tags": [
+        "decor",
+        "luxury"
+      ]
+    },
+    {
+      "id": "akilli-perde",
+      "name": "Güneş Doğunca Kendisi Açılan Motorlu Perde",
+      "emoji": "🪟",
+      "basePoints": 21,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Yataktan kalkmadan tek tuşla karanlık sinema modu.",
+      "tags": [
+        "smart",
+        "comfort"
+      ]
+    },
+    {
+      "id": "dikey-sarjli-supurge",
+      "name": "Lazer Toz Göstericili Kablosuz Süpürge",
+      "emoji": "🧹",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Kablo takılma derdi olmadan 5 dakikada dip köşe temizlik.",
+      "tags": [
+        "clean",
+        "reliable"
+      ]
+    },
+    {
+      "id": "ekmek-yapma",
+      "name": "Sabaha Sıcak Ekmek Pişiren Zamanlayıcılı Makine",
+      "emoji": "🍞",
+      "basePoints": 20,
+      "rarity": "common",
+      "difficulty": "medium",
+      "description": "Taze fırın kokusuyla uyanmak için en tatlı alarm.",
+      "tags": [
+        "kitchen",
+        "comfort"
+      ]
+    },
+    {
+      "id": "dev-monstera",
+      "name": "Salonu Tropikal Cennete Çeviren Dev Salon Bitkisi",
+      "emoji": "🪴",
+      "basePoints": 19,
+      "rarity": "common",
+      "difficulty": "medium",
+      "description": "Evin havasını ve fotoğraf estetiğini bir anda yükseltir.",
+      "tags": [
+        "decor",
+        "comfort"
+      ]
+    },
+    {
+      "id": "buharli-utu-istasyon",
+      "name": "Askıda 10 Saniyede Kırışık Açan Buharlı Ütü",
+      "emoji": "👔",
+      "basePoints": 20,
+      "rarity": "common",
+      "difficulty": "medium",
+      "description": "Sabah geç kaldığında gömleğini rekor sürede kurtarır.",
+      "tags": [
+        "clean",
+        "reliable"
+      ]
+    },
+    {
+      "id": "plak-calici",
+      "name": "Ahşap Kasalı Nostaljik Pikap ve Plak Köşesi",
+      "emoji": "🎵",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Hafif cızırtılı analog sıcaklıkla ruhu dinlendirir.",
+      "tags": [
+        "decor",
+        "entertainment"
+      ]
+    },
+    {
+      "id": "serce-parmak-sehpa",
+      "name": "Keskin Köşeli Serçe Parmak Avcısı Sehpa",
+      "emoji": "🦶",
+      "basePoints": -7,
+      "rarity": "cursed",
+      "difficulty": "medium",
+      "description": "Karanlıkta her geçişte ayak parmağını milimetrik bulur.",
+      "tags": [
+        "cursed",
+        "decor",
+        "funny"
+      ]
+    },
+    {
+      "id": "damlayan-musluk",
+      "name": "Saniyede Bir Şıp Eden Durdurulamaz Musluk",
+      "emoji": "🚰",
+      "basePoints": -6,
+      "rarity": "cursed",
+      "difficulty": "medium",
+      "description": "Gece 3'te su damlası sesiyle meditasyon yerine çıldırma.",
+      "tags": [
+        "cursed",
+        "funny"
+      ]
+    },
+    {
+      "id": "akilli-ayna",
+      "name": "Hava Durumu ve Haber Gösteren Banyo Aynası",
+      "emoji": "🪞",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Diş fırçalarken günün takvimini ve trafiğini gör.",
+      "tags": [
+        "smart",
+        "decor"
+      ]
+    },
+    {
+      "id": "su-aritma-musluk",
+      "name": "Kaynar ve Sodalı Su Veren 4'ü 1 Arada Musluk",
+      "emoji": "💧",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Kettle ve damacana devrini tek hamlede bitirir.",
+      "tags": [
+        "kitchen",
+        "smart",
+        "luxury"
+      ]
+    },
+    {
+      "id": "induksiyon-ocak",
+      "name": "Suyu 45 Saniyede Kaynatan Akıllı İndüksiyon Ocak",
+      "emoji": "🍳",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Sadece tencereyi ısıtır, yüzeyi dokunulacak kadar güvenli.",
+      "tags": [
+        "kitchen",
+        "smart"
+      ]
+    },
+    {
+      "id": "akilli-kapi-kilidi",
+      "name": "Parmak İzli ve Şifreli Akıllı Çelik Kapı Kilidi",
+      "emoji": "🔐",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Anahtarı evde unutup çilingir bekleme travmasına son.",
+      "tags": [
+        "smart",
+        "reliable"
+      ]
+    },
+    {
+      "id": "gizli-yatak-duvar",
+      "name": "Gündüz Kitaplık Gece Çift Kişilik Yatak Olan Sistem",
+      "emoji": "📚",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Küçük odayı sihir gibi iki kat genişleten mühendislik.",
+      "tags": [
+        "decor",
+        "smart"
+      ]
+    },
+    {
+      "id": "sarap-sogutucu",
+      "name": "Çift Bölgeli Sessiz İçecek ve Atıştırmalık Dolabı",
+      "emoji": "🍾",
+      "basePoints": 21,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Oyun veya film molasında mutfağa gitme zahmetini sıfırlar.",
+      "tags": [
+        "luxury",
+        "kitchen"
+      ]
+    },
+    {
+      "id": "tavan-hoparlor",
+      "name": "Tüm Odalara Senkronize Gömme Tavan Ses Ağı",
+      "emoji": "🎶",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Banyodan mutfağa geçerken şarkın seninle birlikte akar.",
+      "tags": [
+        "entertainment",
+        "smart"
+      ]
+    },
+    {
+      "id": "otomatik-cicek-sulama",
+      "name": "Tatile Gidince Bitkileri Sulayan Akıllı Saksı",
+      "emoji": "🌱",
+      "basePoints": 20,
+      "rarity": "common",
+      "difficulty": "hard",
+      "description": "Evdeki tüm çiçekleri kurutmaktan kurtaran teknoloji.",
+      "tags": [
+        "smart",
+        "decor"
+      ]
+    },
+    {
+      "id": "akustik-duvar-panel",
+      "name": "Ceviz Ahşap Ses Yalıtımlı Akustik Duvar",
+      "emoji": "🪵",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Hem şık mimari görünüm hem yankısız huzurlu salon.",
+      "tags": [
+        "decor",
+        "comfort"
+      ]
+    },
+    {
+      "id": "termostat-akilli",
+      "name": "Faturayı %30 Düşüren Öğrenen Akıllı Termostat",
+      "emoji": "🌡️",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Eve geliş saatini öğrenir, sıcaklığı tam kararında tutar.",
+      "tags": [
+        "smart",
+        "reliable"
+      ]
+    },
+    {
+      "id": "wifi-olu-bolge",
+      "name": "Sadece Yatak Odasında Çekmeyen İnatçı Modem",
+      "emoji": "📶",
+      "basePoints": -7,
+      "rarity": "cursed",
+      "difficulty": "hard",
+      "description": "Yatağa uzandığın an 1 diş kalır, video donar.",
+      "tags": [
+        "cursed",
+        "smart",
+        "funny"
+      ]
+    },
+    {
+      "id": "sallanan-masa",
+      "name": "Altına Kağıt Katlanmadan Durmayan Yemek Masası",
+      "emoji": "⚖️",
+      "basePoints": -4,
+      "rarity": "cursed",
+      "difficulty": "hard",
+      "description": "Çorba içerken gemideymişsin gibi dalgalanır.",
+      "tags": [
+        "cursed",
+        "funny"
+      ]
+    },
+    {
+      "id": "mutfak-robotu-sef",
+      "name": "Doğrayan, Yoğuran ve Pişiren Süper Mutfak Robotu",
+      "emoji": "🥣",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Tarifi ekrandan adım adım söyleyip yemeği kendisi hazırlar.",
+      "tags": [
+        "kitchen",
+        "smart",
+        "legend"
+      ]
+    },
+    {
+      "id": "camasir-katlama-robot",
+      "name": "Kıyafetleri Jilet Gibi Katlayan Gelecek Robotu",
+      "emoji": "🤖",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Ev işlerinin en sevimsiz kısmını tarihe gömen mucize.",
+      "tags": [
+        "clean",
+        "smart",
+        "luxury"
+      ]
+    }
+  ]
+}

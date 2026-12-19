@@ -1,0 +1,569 @@
+{
+  "id": "film-studyosu",
+  "name": "Film Stüdyosu ve Gişe Rekoru",
+  "emoji": "🎬",
+  "difficulty": "medium",
+  "color": "from-rose-500 to-pink-700",
+  "tagline": "Oscar töreni mi, yoksa IMDb 2.1 puanlık kült facia mı?",
+  "judgePersona": "Sivri dilli, sinema tarihini ezbere bilen, hem sanat filmi hem gişe delisi bir film eleştirmeni",
+  "items": [
+    {
+      "id": "oscar-basrol",
+      "name": "3 Oscar'lı Efsane Başrol Oyuncusu",
+      "emoji": "🏆",
+      "basePoints": 28,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Sadece fragmanda 2 saniye görünse bile salonlar dolar.",
+      "tags": [
+        "cast",
+        "prestige",
+        "legend"
+      ]
+    },
+    {
+      "id": "kotu-cgi",
+      "name": "2003 Oyun Grafiği Gibi Kötü CGI Efekti",
+      "emoji": "🦖",
+      "basePoints": -6,
+      "rarity": "cursed",
+      "difficulty": "easy",
+      "description": "İzleyiciler korku sahnesinde kahkahadan yerlere yatar.",
+      "tags": [
+        "cursed",
+        "vfx",
+        "funny"
+      ]
+    },
+    {
+      "id": "efsane-muzik",
+      "name": "Tüyleri Diken Diken Eden Orkestra Müziği",
+      "emoji": "🎻",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Sıradan bir yürüyüş sahnesini bile destana dönüştürür.",
+      "tags": [
+        "audio",
+        "prestige",
+        "legend"
+      ]
+    },
+    {
+      "id": "senaryo-krizi",
+      "name": "Çekim Ortası Senarist Grevi ve Doğaçlama Son",
+      "emoji": "📝",
+      "basePoints": -7,
+      "rarity": "cursed",
+      "difficulty": "easy",
+      "description": "Filmin sonunda her şeyin rüya olduğu ortaya çıkar.",
+      "tags": [
+        "cursed",
+        "script"
+      ]
+    },
+    {
+      "id": "misir-sponsoru",
+      "name": "Dev Patlamış Mısır ve İçecek Sponsorluğu",
+      "emoji": "🍿",
+      "basePoints": 19,
+      "rarity": "common",
+      "difficulty": "easy",
+      "description": "Film bütçesinin yarısını reklamdan çıkardın bile.",
+      "tags": [
+        "money",
+        "marketing"
+      ]
+    },
+    {
+      "id": "romkom-yonetmen",
+      "name": "Gişe Garantili Romantik Komedi Yönetmeni",
+      "emoji": "💘",
+      "basePoints": 21,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Havaalanında koşma sahnesi mutlaka var, izleyici bayılıyor.",
+      "tags": [
+        "director",
+        "boxoffice"
+      ]
+    },
+    {
+      "id": "dahi-senaryo",
+      "name": "Ağızları Açık Bırakan Ters Köşe Senaryo",
+      "emoji": "🤯",
+      "basePoints": 27,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "İzleyiciler çıkınca 3 saat boyunca teoriler tartışır.",
+      "tags": [
+        "script",
+        "prestige",
+        "smart"
+      ]
+    },
+    {
+      "id": "dublor-ekibi",
+      "name": "Gerçek Patlamalı Aksiyon Dublör Ekibi",
+      "emoji": "💥",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Yeşil ekran yok, gerçek araba taklası var!",
+      "tags": [
+        "action",
+        "vfx"
+      ]
+    },
+    {
+      "id": "viral-fragman",
+      "name": "50 Milyon İzlenen Efsane Fragman",
+      "emoji": "📣",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "İlk hafta sonu biletleri 10 dakikada tükenir.",
+      "tags": [
+        "marketing",
+        "boxoffice"
+      ]
+    },
+    {
+      "id": "kaprisli-yildiz",
+      "name": "Sete 4 Saat Geç Gelen Kaprisli Yıldız",
+      "emoji": "🕶️",
+      "basePoints": 8,
+      "rarity": "cursed",
+      "difficulty": "easy",
+      "description": "Magazin gündeminden düşmezsin ama yönetmen istifa etmek üzere.",
+      "tags": [
+        "cast",
+        "chaotic",
+        "funny"
+      ]
+    },
+    {
+      "id": "imax-kamera",
+      "name": "70mm IMAX Sinematografi Ekibi",
+      "emoji": "🎥",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Her kare masaüstü duvar kağıdı gibi görünür.",
+      "tags": [
+        "vfx",
+        "prestige"
+      ]
+    },
+    {
+      "id": "gizli-cameo",
+      "name": "Sürpriz Süper Star Cameo Sahnesi",
+      "emoji": "⭐",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Sinema salonunda alkış kıyamet kopartan 30 saniye.",
+      "tags": [
+        "cast",
+        "boxoffice"
+      ]
+    },
+    {
+      "id": "devam-filmi",
+      "name": "Sinematik Evren ve 5 Film Anlaşması",
+      "emoji": "🌌",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Jenerik sonrası sahneyle 10 yıllık gişeyi garantile.",
+      "tags": [
+        "money",
+        "boxoffice"
+      ]
+    },
+    {
+      "id": "kostum-tasarim",
+      "name": "Muhteşem Dönem Kostüm ve Dekor Ekibi",
+      "emoji": "👑",
+      "basePoints": 20,
+      "rarity": "common",
+      "difficulty": "easy",
+      "description": "En kötü ihtimalle En İyi Kostüm ödülü cepte.",
+      "tags": [
+        "prestige",
+        "design"
+      ]
+    },
+    {
+      "id": "spoiler-oyuncu",
+      "name": "Röportajda Filmin Sonunu Söyleyen Oyuncu",
+      "emoji": "🙊",
+      "basePoints": -5,
+      "rarity": "cursed",
+      "difficulty": "medium",
+      "description": "PR ekibinin saçlarını beyazlatan o canlı yayın.",
+      "tags": [
+        "cursed",
+        "marketing",
+        "funny"
+      ]
+    },
+    {
+      "id": "vizyoner-yonetmen",
+      "name": "Kült Yönetmen (Bütçe Aşımı Garantili)",
+      "emoji": "🎞️",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "Filmi 3.5 saat yapar ama sinema tarihine geçer.",
+      "tags": [
+        "director",
+        "prestige",
+        "legend"
+      ]
+    },
+    {
+      "id": "efsane-kotu-adam",
+      "name": "Kahramandan Daha Çok Sevilen Kötü Karakter",
+      "emoji": "🃏",
+      "basePoints": 27,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "Replikleri yıllarca tişörtlere basılır.",
+      "tags": [
+        "cast",
+        "script",
+        "legend"
+      ]
+    },
+    {
+      "id": "tek-plan-sahne",
+      "name": "12 Dakikalık Kesintisiz Tek Plan Aksiyon",
+      "emoji": "📹",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "Sinema okullarında 30 yıl ders diye okutulur.",
+      "tags": [
+        "action",
+        "prestige"
+      ]
+    },
+    {
+      "id": "cannes-prömiyer",
+      "name": "Cannes'da 14 Dakika Ayakta Alkışlanan Gala",
+      "emoji": "🌴",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Eleştirmenler gözyaşları içinde tam puan verir.",
+      "tags": [
+        "prestige",
+        "marketing"
+      ]
+    },
+    {
+      "id": "dijital-platform-satis",
+      "name": "150 Milyon Dolarlık Küresel Yayın Anlaşması",
+      "emoji": "📺",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "Film vizyona girmeden kâr rekoru kırar.",
+      "tags": [
+        "money",
+        "boxoffice"
+      ]
+    },
+    {
+      "id": "makyaj-ustasi",
+      "name": "Oyuncuyu Tanınmaz Yapan Protez Makyaj Ustası",
+      "emoji": "🎭",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Bilgisayar efektine gerek kalmadan tüyler ürpertir.",
+      "tags": [
+        "design",
+        "vfx"
+      ]
+    },
+    {
+      "id": "kurgu-sihirbazi",
+      "name": "Dağınık Çekimi Başyapıta Çeviren Kurgucu",
+      "emoji": "✂️",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Asıl yönetmenin gizli kahramanı; ritmi kusursuz kurar.",
+      "tags": [
+        "smart",
+        "prestige"
+      ]
+    },
+    {
+      "id": "cocuk-yildiz",
+      "name": "Herkesi Ağlatan Doğal Yetenek Çocuk Oyuncu",
+      "emoji": "🧒",
+      "basePoints": 21,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Bütün salonun peçete tüketimini üç katına çıkarır.",
+      "tags": [
+        "cast",
+        "boxoffice"
+      ]
+    },
+    {
+      "id": "animasyon-ekibi",
+      "name": "Pixar Kalitesinde 3D Animasyon Stüdyosu",
+      "emoji": "🎨",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "Hem çocuklar hem yetişkinler salondan mest çıkar.",
+      "tags": [
+        "vfx",
+        "boxoffice",
+        "design"
+      ]
+    },
+    {
+      "id": "ses-tasarimi",
+      "name": "Dolby Atmos Titreten Ses Tasarım Ekibi",
+      "emoji": "🔊",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Patlamalarda koltuk titrer, fısıltılarda nefes kesilir.",
+      "tags": [
+        "audio",
+        "prestige"
+      ]
+    },
+    {
+      "id": "bestseller-uyarlama",
+      "name": "20 Milyon Satan Romanın Film Hakları",
+      "emoji": "📖",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Hazır hayran kitlesi vizyon gününü iple çeker.",
+      "tags": [
+        "script",
+        "boxoffice"
+      ]
+    },
+    {
+      "id": "egzotik-mekan",
+      "name": "İzlanda ve Yeni Zelanda'da Gerçek Dış Çekim",
+      "emoji": "🏔️",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Doğal ışık ve nefes kesen manzaralarla büyüleyici atmosfer.",
+      "tags": [
+        "design",
+        "prestige"
+      ]
+    },
+    {
+      "id": "ikonic-replik",
+      "name": "Dillere Pelesecek Unutulmaz Film Repliği",
+      "emoji": "💬",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Yıllar sonra bile herkesin gündelik hayatta kullandığı cümle.",
+      "tags": [
+        "script",
+        "marketing"
+      ]
+    },
+    {
+      "id": "oyuncak-lisansi",
+      "name": "Figür, Tişört ve Oyun Lisans Gelirleri",
+      "emoji": "🧸",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Bilet satışından daha çok yan ürün geliri bırakır.",
+      "tags": [
+        "money",
+        "boxoffice"
+      ]
+    },
+    {
+      "id": "metot-oyuncu",
+      "name": "Rolü İçin 6 Ay Ormanda Yaşayan Metot Oyuncu",
+      "emoji": "🐻",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Sette kendi adıyla çağrılınca cevap vermiyor ama oyunculuğu muazzam.",
+      "tags": [
+        "cast",
+        "prestige",
+        "funny"
+      ]
+    },
+    {
+      "id": "dublaj-kadrosu",
+      "name": "Türkiye'nin En Efsane Seslendirme Kadrosu",
+      "emoji": "🎙️",
+      "basePoints": 21,
+      "rarity": "common",
+      "difficulty": "medium",
+      "description": "Orijinalinden bile daha komik ve akılda kalıcı yerel versiyon.",
+      "tags": [
+        "audio",
+        "boxoffice"
+      ]
+    },
+    {
+      "id": "sizan-kopya",
+      "name": "Vizyondan 2 Hafta Önce İnternete Sızan Kopya",
+      "emoji": "🏴‍☠️",
+      "basePoints": -8,
+      "rarity": "cursed",
+      "difficulty": "hard",
+      "description": "Gişe gelirlerinin yarısını bir gecede buharlaştırır.",
+      "tags": [
+        "cursed",
+        "money"
+      ]
+    },
+    {
+      "id": "urun-yerlestirme",
+      "name": "Her Sahnede Gözümüze Sokulan Reklam",
+      "emoji": "🥤",
+      "basePoints": -4,
+      "rarity": "cursed",
+      "difficulty": "medium",
+      "description": "Orta Çağ savaşında şövalyenin elinde enerji içeceği görünür.",
+      "tags": [
+        "cursed",
+        "funny",
+        "money"
+      ]
+    },
+    {
+      "id": "yanlis-afis",
+      "name": "Filmin Türünü Yanlış Anlatan Kötü Afiş",
+      "emoji": "🖼️",
+      "basePoints": -5,
+      "rarity": "cursed",
+      "difficulty": "hard",
+      "description": "Ağır dram filmini komedi sanıp gelen izleyiciler şokta.",
+      "tags": [
+        "cursed",
+        "marketing"
+      ]
+    },
+    {
+      "id": "test-gosterimi",
+      "name": "Hataları Önceden Yakalayan Test Gösterimi",
+      "emoji": "📋",
+      "basePoints": 19,
+      "rarity": "common",
+      "difficulty": "hard",
+      "description": "İzleyicinin sıkıldığı 20 dakikayı vizyondan önce kurtarır.",
+      "tags": [
+        "smart",
+        "boxoffice"
+      ]
+    },
+    {
+      "id": "belgesel-gercekcilik",
+      "name": "Gerçek Hayat Hikayesinden Etkileyici Uyarlama",
+      "emoji": "📰",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Jenerikte gerçek fotoğraflar çıkınca tüm salon duygulanır.",
+      "tags": [
+        "script",
+        "prestige"
+      ]
+    },
+    {
+      "id": "koreografi-ustasi",
+      "name": "Dövüş ve Dans Koreografisi Efsanesi",
+      "emoji": "🥋",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Her aksiyon sahnesi bale gibi akıcı ve unutulmaz.",
+      "tags": [
+        "action",
+        "design"
+      ]
+    },
+    {
+      "id": "butce-tasarrufu",
+      "name": "Düşük Bütçeyle Dev Gişe Yapan Bağımsız Yapımcı",
+      "emoji": "💡",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "5 milyon harcayıp 200 milyon kazandıran yaratıcılık harikası.",
+      "tags": [
+        "money",
+        "smart"
+      ]
+    },
+    {
+      "id": "kirmizi-hali",
+      "name": "Dünya Basınının Akın Ettiği Görkemli Gala",
+      "emoji": "✨",
+      "basePoints": 20,
+      "rarity": "common",
+      "difficulty": "hard",
+      "description": "Üç gün boyunca tüm sosyal medya sadece senin filmini konuşur.",
+      "tags": [
+        "marketing",
+        "prestige"
+      ]
+    },
+    {
+      "id": "jenerik-sonrasi",
+      "name": "Salonu Yerinden Zıplatan Gizli Final Sahnesi",
+      "emoji": "⚡",
+      "basePoints": 21,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Işıklar yanana kadar kimse koltuğundan kalkmaz.",
+      "tags": [
+        "script",
+        "boxoffice"
+      ]
+    },
+    {
+      "id": "ses-senkron-hatasi",
+      "name": "İlk Gösterimde Sesin 2 Saniye Kayık Çıkması",
+      "emoji": "🔇",
+      "basePoints": -6,
+      "rarity": "cursed",
+      "difficulty": "hard",
+      "description": "Oyuncu ağzını kapatınca konuşma başlıyor; tam bir kabus.",
+      "tags": [
+        "cursed",
+        "audio"
+      ]
+    },
+    {
+      "id": "klasik-nostalji",
+      "name": "90'lar Efsane Kadrosunun Yeniden Buluşması",
+      "emoji": "📼",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Nostalji rüzgarıyla üç kuşağı aynı salonda toplar.",
+      "tags": [
+        "cast",
+        "boxoffice",
+        "legend"
+      ]
+    }
+  ]
+}

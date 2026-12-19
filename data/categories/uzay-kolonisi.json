@@ -1,0 +1,567 @@
+{
+  "id": "uzay-kolonisi",
+  "name": "Uzay Kolonisi İnşa Et",
+  "emoji": "🚀",
+  "difficulty": "hard",
+  "color": "from-slate-700 to-indigo-900",
+  "tagline": "Mars'ın yeni hükümdarı mı, yoksa vakumda kaybolan ekip mi?",
+  "judgePersona": "Hem NASA mühendisi hem bilimkurgu fanatiği, soğukkanlı ama esprili bir uzay komutanı",
+  "items": [
+    {
+      "id": "oksijen-jenerator",
+      "name": "Sınırsız Oksijen ve Su Dönüştürücü",
+      "emoji": "🫧",
+      "basePoints": 29,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Nefes almak lüks değil, ilk şart. Koloninin kalbi.",
+      "tags": [
+        "vital",
+        "tech",
+        "legend"
+      ]
+    },
+    {
+      "id": "uzayli-evcil",
+      "name": "Işık Saçan Sevimli Uzaylı Evcil Hayvan",
+      "emoji": "👽",
+      "basePoints": 20,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Çok tatlı ama bazen kabloları kemirip lazer geğiriyor.",
+      "tags": [
+        "alien",
+        "chaotic",
+        "funny"
+      ]
+    },
+    {
+      "id": "gunes-tarlasi",
+      "name": "Dev Yörünge Güneş Paneli Tarlası",
+      "emoji": "☀️",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Koloniye kesintisiz temiz enerji sağlar.",
+      "tags": [
+        "energy",
+        "vital"
+      ]
+    },
+    {
+      "id": "meteor-kalkani",
+      "name": "Plazma Meteor Yağmuru Kalkanı",
+      "emoji": "🛡️",
+      "basePoints": 27,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Göktaşlarını havada buharlaştıran görünmez kubbe.",
+      "tags": [
+        "defense",
+        "tech",
+        "legend"
+      ]
+    },
+    {
+      "id": "isinlanma-odasi",
+      "name": "Deneysel Kuantum Işınlanma Odası",
+      "emoji": "🌀",
+      "basePoints": 24,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Dünya'ya 2 saniyede gidiş! Bazen çorapların Mars'ta kalabilir.",
+      "tags": [
+        "tech",
+        "transport",
+        "risk"
+      ]
+    },
+    {
+      "id": "yapay-yercekimi",
+      "name": "Yapay Yerçekimi Halkası",
+      "emoji": "🪐",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Kahveni fincandan dökmeden içebilmenin konforu.",
+      "tags": [
+        "comfort",
+        "tech"
+      ]
+    },
+    {
+      "id": "hidroponik-sera",
+      "name": "Hidroponik Mars Patates Serası",
+      "emoji": "🥔",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Bilim onaylı tarım kubbesi; koloni asla aç kalmaz.",
+      "tags": [
+        "food",
+        "vital"
+      ]
+    },
+    {
+      "id": "asi-ai",
+      "name": "Hafif Paranoyak Yapay Zeka Bilgisayarı",
+      "emoji": "🔴",
+      "basePoints": 12,
+      "rarity": "cursed",
+      "difficulty": "easy",
+      "description": "Her şeyi mükemmel yönetir ama bazen kapıyı açmayı reddeder.",
+      "tags": [
+        "tech",
+        "cursed",
+        "chaotic"
+      ]
+    },
+    {
+      "id": "uzay-madenciligi",
+      "name": "Asteroit Altın Madenciliği Dronları",
+      "emoji": "⛏️",
+      "basePoints": 25,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Koloniyi bir yılda galaksinin en zengin üssüne çevirir.",
+      "tags": [
+        "economy",
+        "tech"
+      ]
+    },
+    {
+      "id": "kacak-kubbe",
+      "name": "Bantla Yamalanmış Çatlak Cam Kubbe",
+      "emoji": "🩹",
+      "basePoints": -8,
+      "rarity": "cursed",
+      "difficulty": "easy",
+      "description": "İnce bir tıslama sesi duyuyorsan pek iyiye işaret değil.",
+      "tags": [
+        "cursed",
+        "disaster"
+      ]
+    },
+    {
+      "id": "rover-filosu",
+      "name": "6 Tekerlekli Zırhlı Keşif Rover Filosu",
+      "emoji": "🚙",
+      "basePoints": 21,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Kraterlerde drift atmak ve yeni maden keşfetmek için ideal.",
+      "tags": [
+        "transport",
+        "explore"
+      ]
+    },
+    {
+      "id": "uzay-otel",
+      "name": "Yörünge Manzaralı Uzay Turizmi Oteli",
+      "emoji": "🏨",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Milyarder turistler geceliğine 1 milyon dolar öder.",
+      "tags": [
+        "economy",
+        "comfort"
+      ]
+    },
+    {
+      "id": "lazer-iletisim",
+      "name": "Gecikmesiz Kuantum Dünya İnterneti",
+      "emoji": "📡",
+      "basePoints": 20,
+      "rarity": "common",
+      "difficulty": "easy",
+      "description": "Mars'tan ping olmadan oyun oynama ve dizi izleme keyfi.",
+      "tags": [
+        "comfort",
+        "tech"
+      ]
+    },
+    {
+      "id": "kriyo-uyku",
+      "name": "Kriyojenik Uyku Kapsülleri",
+      "emoji": "🧊",
+      "basePoints": 19,
+      "rarity": "common",
+      "difficulty": "easy",
+      "description": "Sıkılırsan 50 yıl uyu, koloni büyüyünce uyan.",
+      "tags": [
+        "vital",
+        "explore"
+      ]
+    },
+    {
+      "id": "uzay-korsani",
+      "name": "Yakın Yörüngedeki Uzay Korsanı Komşular",
+      "emoji": "🏴‍☠️",
+      "basePoints": -6,
+      "rarity": "cursed",
+      "difficulty": "medium",
+      "description": "Kargo gemilerini biraz fazla seviyorlar.",
+      "tags": [
+        "cursed",
+        "chaotic"
+      ]
+    },
+    {
+      "id": "fuzyon-reaktoru",
+      "name": "Mini Soğuk Füzyon Reaktörü",
+      "emoji": "⚛️",
+      "basePoints": 28,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "Küçük bir çanta boyutunda, tüm şehre yetecek sonsuz güç.",
+      "tags": [
+        "energy",
+        "legend"
+      ]
+    },
+    {
+      "id": "3d-bina-yazici",
+      "name": "Mars Toprağından Bina Basan 3D Yazıcı",
+      "emoji": "🏗️",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "Dünya'dan tuğla taşımadan 48 saatte yeni mahalle kurar.",
+      "tags": [
+        "tech",
+        "economy"
+      ]
+    },
+    {
+      "id": "radyasyon-zirhi",
+      "name": "Kozmik Radyasyon Engelleyici Manyetik Alan",
+      "emoji": "🧲",
+      "basePoints": 27,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "Güneş patlamalarını koloniye ulaşmadan saptırır.",
+      "tags": [
+        "defense",
+        "vital"
+      ]
+    },
+    {
+      "id": "uzay-asansoru",
+      "name": "Yörüngeye Çıkan Karbon Nanotüp Asansör",
+      "emoji": "🛗",
+      "basePoints": 28,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Roket yakıtı harcamadan kargo taşımanın devrimci yolu.",
+      "tags": [
+        "transport",
+        "economy",
+        "legend"
+      ]
+    },
+    {
+      "id": "yeralti-buz-madeni",
+      "name": "Kutup Altında Dev Buzul Su Rezervi",
+      "emoji": "💧",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "Hem içme suyu hem roket yakıtı için sonsuz kaynak.",
+      "tags": [
+        "vital",
+        "energy"
+      ]
+    },
+    {
+      "id": "otonom-tamir-robot",
+      "name": "Dış Yüzeyi Gece Onaran Örümcek Robotlar",
+      "emoji": "🤖",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Astronot dışarı çıkmadan çatlakları saniyede kapatır.",
+      "tags": [
+        "tech",
+        "defense"
+      ]
+    },
+    {
+      "id": "hologram-park",
+      "name": "Dünya Ormanı Simülasyonlu Hologram Park",
+      "emoji": "🌲",
+      "basePoints": 21,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Kızıl kumlara bakmaktan bunalan ekibe moral terapisi.",
+      "tags": [
+        "comfort",
+        "vital"
+      ]
+    },
+    {
+      "id": "biyomedikal-kapsul",
+      "name": "Otomatik Ameliyat Yapan Tıbbi Kapsül",
+      "emoji": "🩺",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "En yakın hastane 225 milyon km uzaktayken şart.",
+      "tags": [
+        "vital",
+        "tech"
+      ]
+    },
+    {
+      "id": "yercekimsiz-spor",
+      "name": "Sıfır Yerçekimli Uzay Basketbol Arenası",
+      "emoji": "🏀",
+      "basePoints": 19,
+      "rarity": "common",
+      "difficulty": "medium",
+      "description": "Üç yüz altmış derece takla atarak smaç basma keyfi.",
+      "tags": [
+        "comfort",
+        "funny"
+      ]
+    },
+    {
+      "id": "uzayli-diplomasi",
+      "name": "Barışçıl Galaktik Ticaret Anlaşması",
+      "emoji": "🤝",
+      "basePoints": 27,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Komşu yıldız sisteminden üstün teknoloji ithal edersin.",
+      "tags": [
+        "alien",
+        "economy",
+        "legend"
+      ]
+    },
+    {
+      "id": "isik-yelkeni",
+      "name": "Güneş Rüzgarıyla Giden Işık Yelkenli Gemi",
+      "emoji": "⛵",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Yakıtsız derin uzay keşiflerinin zarif yıldızı.",
+      "tags": [
+        "transport",
+        "explore"
+      ]
+    },
+    {
+      "id": "alg-bioreaktor",
+      "name": "Protein ve Oksijen Üreten Mikro Alg Tankı",
+      "emoji": "🧫",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Tadı biraz yosun gibi ama tüm koloniyi doyurur.",
+      "tags": [
+        "food",
+        "vital"
+      ]
+    },
+    {
+      "id": "toz-firtinasi",
+      "name": "Güneş Panellerini Örten 3 Aylık Kum Fırtınası",
+      "emoji": "🌪️",
+      "basePoints": -7,
+      "rarity": "cursed",
+      "difficulty": "medium",
+      "description": "Enerji %4'e düştü, herkes battaniyeye sarılıp bekliyor.",
+      "tags": [
+        "cursed",
+        "disaster"
+      ]
+    },
+    {
+      "id": "yercekimi-arizasi",
+      "name": "Aniden Kapanan Yerçekimi Jeneratörü",
+      "emoji": "🎈",
+      "basePoints": -5,
+      "rarity": "cursed",
+      "difficulty": "medium",
+      "description": "Çorba tavanda yüzüyor, kimse yatağında duramıyor.",
+      "tags": [
+        "cursed",
+        "funny"
+      ]
+    },
+    {
+      "id": "uzay-copu",
+      "name": "Yörüngeyi Saran Eski Uydu Hurdası Bulutu",
+      "emoji": "🛰️",
+      "basePoints": -6,
+      "rarity": "cursed",
+      "difficulty": "hard",
+      "description": "Kalkış yaparken slalom yapmak zorunda kalıyorsun.",
+      "tags": [
+        "cursed",
+        "risk"
+      ]
+    },
+    {
+      "id": "terraforming-kule",
+      "name": "Atmosfer Kalınlaştıran Gezegen Dönüştürücü",
+      "emoji": "🌍",
+      "basePoints": 29,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Yüz yıl sonra Mars'ta uzay giysisiz yürümek için ilk adım.",
+      "tags": [
+        "tech",
+        "legend",
+        "vital"
+      ]
+    },
+    {
+      "id": "derin-uzay-teleskop",
+      "name": "Yeni Yaşanabilir Gezegen Bulan Teleskop",
+      "emoji": "🔭",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Bilim dünyasının gözü hep senin gözlemevinde.",
+      "tags": [
+        "explore",
+        "tech"
+      ]
+    },
+    {
+      "id": "karantina-laboratuvari",
+      "name": "Biyolojik Güvenlikli Uzaylı Örnek Labı",
+      "emoji": "🔬",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Bilinmeyen mikropları koloniye yayılmadan inceler.",
+      "tags": [
+        "defense",
+        "explore"
+      ]
+    },
+    {
+      "id": "otomatik-yemek-sent",
+      "name": "Moleküler 3D Yemek Sentezleyici",
+      "emoji": "🍽️",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Tek tuşla sıcak pizza ya da mantı basan mutfak harikası.",
+      "tags": [
+        "food",
+        "comfort"
+      ]
+    },
+    {
+      "id": "kargo-meksik",
+      "name": "Dünya ile Düzenli Kargo Mekiği Hattı",
+      "emoji": "📦",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Yedek parça ve çikolata ikmali asla kesilmez.",
+      "tags": [
+        "transport",
+        "economy"
+      ]
+    },
+    {
+      "id": "yeralti-lav-tuneli",
+      "name": "Doğal Korumalı Dev Lav Tüneli Şehri",
+      "emoji": "🌋",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Hem meteor hem radyasyona karşı doğal kaya kalkanı.",
+      "tags": [
+        "defense",
+        "vital"
+      ]
+    },
+    {
+      "id": "astronot-psikolog",
+      "name": "Ekip İçi Gerilimi Çözen Uzay Psikoloğu",
+      "emoji": "🧠",
+      "basePoints": 21,
+      "rarity": "common",
+      "difficulty": "hard",
+      "description": "Aynı odada 2 yıl kalan 6 kişinin birbirini yemesini engeller.",
+      "tags": [
+        "comfort",
+        "vital"
+      ]
+    },
+    {
+      "id": "plazma-motor",
+      "name": "Mars-Jüpiter Arasını 2 Haftaya İndiren Motor",
+      "emoji": "🔥",
+      "basePoints": 27,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Güneş sistemini mahalle içi mesafeye çevirir.",
+      "tags": [
+        "transport",
+        "tech",
+        "legend"
+      ]
+    },
+    {
+      "id": "geri-donusum-tesisi",
+      "name": "%99.9 Verimli Sıfır Atık Dönüşüm Ünitesi",
+      "emoji": "♻️",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Uzayda tek bir vida bile çöpe gitmez.",
+      "tags": [
+        "vital",
+        "economy"
+      ]
+    },
+    {
+      "id": "uydu-kalkan-agi",
+      "name": "Gezegen Çapında GPS ve Hava Uydu Ağı",
+      "emoji": "📡",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Hiçbir keşif ekibi kraterlerde kaybolmaz.",
+      "tags": [
+        "explore",
+        "tech"
+      ]
+    },
+    {
+      "id": "bozuk-hava-kilidi",
+      "name": "Bazen Sıkışan Paslı Hava Kilidi Kapısı",
+      "emoji": "🚪",
+      "basePoints": -5,
+      "rarity": "cursed",
+      "difficulty": "hard",
+      "description": "İçeri girmek için kapıya iki kez tekme atman gerekiyor.",
+      "tags": [
+        "cursed",
+        "risk",
+        "funny"
+      ]
+    },
+    {
+      "id": "yildiz-tozu-sanat",
+      "name": "Galaksinin İlk Uzay Müzesi ve Konser Salonu",
+      "emoji": "🎼",
+      "basePoints": 20,
+      "rarity": "common",
+      "difficulty": "medium",
+      "description": "Sadece hayatta kalmak yetmez, medeniyet sanatla büyür.",
+      "tags": [
+        "comfort",
+        "economy"
+      ]
+    }
+  ]
+}

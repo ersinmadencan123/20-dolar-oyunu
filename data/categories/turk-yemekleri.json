@@ -1,0 +1,590 @@
+{
+  "id": "turk-yemekleri",
+  "name": "Türk Yemekleri Ziyafeti",
+  "emoji": "🥙",
+  "difficulty": "easy",
+  "color": "from-orange-500 to-red-600",
+  "tagline": "Mide fesadı mı, gurme şöleni mi? Cüzdanını konuştur!",
+  "judgePersona": "Sivri dilli ama damak tadına düşkün bir Türk gurme ve gastronomi eleştirmeni",
+  "items": [
+    {
+      "id": "iskender",
+      "name": "Cızırdayan Bursa İskenderi",
+      "emoji": "🥩",
+      "basePoints": 28,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Tereyağı dökülürken tüm masayı susturan ağır top.",
+      "tags": [
+        "heavy",
+        "meat",
+        "legend"
+      ]
+    },
+    {
+      "id": "manti",
+      "name": "Kayseri Ev Mantısı",
+      "emoji": "🥟",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Bir kaşığa 40 tane sığmazsa sayılmaz. Sarımsaklı yoğurt zorunlu.",
+      "tags": [
+        "heavy",
+        "carb",
+        "classic"
+      ]
+    },
+    {
+      "id": "kokorec",
+      "name": "Gece 03:00 Yarım Kokoreç",
+      "emoji": "🥖",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Bol kimyonlu, pul biberli; ertesi sabah pişmanlık garantili.",
+      "tags": [
+        "street",
+        "heavy",
+        "night"
+      ]
+    },
+    {
+      "id": "kuru-fasulye",
+      "name": "Güveçte Kuru Fasulye",
+      "emoji": "🍲",
+      "basePoints": 18,
+      "rarity": "common",
+      "difficulty": "easy",
+      "description": "Yanında soğan kırılmazsa ruhu eksik kalır.",
+      "tags": [
+        "classic",
+        "legume",
+        "home"
+      ]
+    },
+    {
+      "id": "pilav",
+      "name": "Tereyağlı Nohutlu Pilav",
+      "emoji": "🍚",
+      "basePoints": 16,
+      "rarity": "common",
+      "difficulty": "easy",
+      "description": "Tane tane dökülen, her yemeğin sadık yoldaşı.",
+      "tags": [
+        "carb",
+        "classic",
+        "combo_kuru"
+      ]
+    },
+    {
+      "id": "baklava",
+      "name": "Fıstıklı Gaziantep Baklavası",
+      "emoji": "🍯",
+      "basePoints": 27,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Çatalı batırınca hışırdayan gerçek mutluluk.",
+      "tags": [
+        "dessert",
+        "sweet",
+        "legend"
+      ]
+    },
+    {
+      "id": "lahmacun",
+      "name": "Çıtır Taş Fırın Lahmacun",
+      "emoji": "🫓",
+      "basePoints": 21,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Maydanoz ve limon sıkıp dürüm yapınca durdurulamaz.",
+      "tags": [
+        "carb",
+        "meat",
+        "street"
+      ]
+    },
+    {
+      "id": "salgam",
+      "name": "Acılı Adana Şalgamı",
+      "emoji": "🍷",
+      "basePoints": 14,
+      "rarity": "common",
+      "difficulty": "easy",
+      "description": "Mideyi resetleyen mor iksir. Acısız içenler şüpheli.",
+      "tags": [
+        "drink",
+        "spicy",
+        "street"
+      ]
+    },
+    {
+      "id": "diyet-kola",
+      "name": "Buz Gibi Diyet Kola",
+      "emoji": "🥤",
+      "basePoints": 5,
+      "rarity": "cursed",
+      "difficulty": "easy",
+      "description": "3000 kalorilik sofranın yanına vicdan rahatlatma sıvısı.",
+      "tags": [
+        "drink",
+        "diet",
+        "irony"
+      ]
+    },
+    {
+      "id": "cig-kofte",
+      "name": "Bol Nar Ekşili Çiğ Köfte",
+      "emoji": "🌶️",
+      "basePoints": 19,
+      "rarity": "common",
+      "difficulty": "easy",
+      "description": "Marulun içinde acı gözyaşları döktüren efsane.",
+      "tags": [
+        "spicy",
+        "street",
+        "vegan"
+      ]
+    },
+    {
+      "id": "cay",
+      "name": "İnce Belli Tavşan Kanı Çay",
+      "emoji": "🫖",
+      "basePoints": 17,
+      "rarity": "common",
+      "difficulty": "easy",
+      "description": "Harareti alır, sohbeti uzatır, tatlıyı taçlandırır.",
+      "tags": [
+        "drink",
+        "classic",
+        "tea"
+      ]
+    },
+    {
+      "id": "kunefe",
+      "name": "Uzayan Hatay Künefesi",
+      "emoji": "🧀",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Peyniri tavana kadar uzamıyorsa iade et.",
+      "tags": [
+        "dessert",
+        "sweet",
+        "heavy"
+      ]
+    },
+    {
+      "id": "adana-kebap",
+      "name": "Zırh Kıyması Adana Kebap",
+      "emoji": "🍢",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Közlenmiş biber ve soğan salatasıyla bir sanat eseri.",
+      "tags": [
+        "meat",
+        "spicy",
+        "legend"
+      ]
+    },
+    {
+      "id": "ayran",
+      "name": "Bol Köpüklü Bakır Tas Ayran",
+      "emoji": "🥛",
+      "basePoints": 15,
+      "rarity": "common",
+      "difficulty": "easy",
+      "description": "Et yemeklerinin resmi güvenlik görevlisi.",
+      "tags": [
+        "drink",
+        "classic"
+      ]
+    },
+    {
+      "id": "bayat-simit",
+      "name": "Dünden Kalma Taş Gibi Simit",
+      "emoji": "🥨",
+      "basePoints": -4,
+      "rarity": "cursed",
+      "difficulty": "easy",
+      "description": "Diş hekimlerinin sponsorluğunda. Çayla yumuşatmayı dene.",
+      "tags": [
+        "cursed",
+        "carb",
+        "cheap"
+      ]
+    },
+    {
+      "id": "midye",
+      "name": "50 Adet Midye Dolma",
+      "emoji": "🦪",
+      "basePoints": 20,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "İlk 10 taneden sonra saymayı bıraktığın deniz hazinesi.",
+      "tags": [
+        "street",
+        "night",
+        "heavy"
+      ]
+    },
+    {
+      "id": "hunkar-begendi",
+      "name": "Saray Usulü Hünkar Beğendi",
+      "emoji": "👑",
+      "basePoints": 27,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "Köz patlıcan püresi üzerinde lokum gibi kuzu eti.",
+      "tags": [
+        "meat",
+        "classic",
+        "legend"
+      ]
+    },
+    {
+      "id": "ali-nazik",
+      "name": "Gaziantep Ali Nazik",
+      "emoji": "🍆",
+      "basePoints": 25,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Sarımsaklı yoğurt ve köz patlıcanın en soylu buluşması.",
+      "tags": [
+        "meat",
+        "classic"
+      ]
+    },
+    {
+      "id": "beyran",
+      "name": "Sabah 06:00 Gaziantep Beyranı",
+      "emoji": "🔥",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Harlı ateşte pişen, kışın gribi tek kaşıkta kovan şifa çorbası.",
+      "tags": [
+        "soup",
+        "spicy",
+        "meat"
+      ]
+    },
+    {
+      "id": "icli-kofte",
+      "name": "İncecik Bulgurlu İçli Köfte",
+      "emoji": "🍋",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Kabuğu ne kadar inceyse ustası o kadar efsanedir.",
+      "tags": [
+        "classic",
+        "meat",
+        "home"
+      ]
+    },
+    {
+      "id": "sarma",
+      "name": "Zeytinyağlı Kalem Yaprak Sarma",
+      "emoji": "🌿",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Anne eli değmişse tencerenin dibi 10 dakikada görünür.",
+      "tags": [
+        "vegan",
+        "home",
+        "classic"
+      ]
+    },
+    {
+      "id": "su-boregi",
+      "name": "El Açması Peynirli Su Böreği",
+      "emoji": "🥧",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "On iki kat yufkanın arasına saklanmış tereyağı mucizesi.",
+      "tags": [
+        "carb",
+        "home",
+        "classic"
+      ]
+    },
+    {
+      "id": "cağ-kebabi",
+      "name": "Erzurum Yatık Cağ Kebabı",
+      "emoji": "🍖",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Odun ateşinde ağır ağır dönen, şiş üstüne şiş yediren lezzet.",
+      "tags": [
+        "meat",
+        "legend"
+      ]
+    },
+    {
+      "id": "tantuni",
+      "name": "Mersin Pamuk Lavaşlı Tantuni",
+      "emoji": "🌯",
+      "basePoints": 21,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Sumaklı soğan ve acı biber turşusuyla ışık hızında biter.",
+      "tags": [
+        "street",
+        "meat",
+        "spicy"
+      ]
+    },
+    {
+      "id": "kumpir",
+      "name": "Ortaköy Dolup Taşan Kumpir",
+      "emoji": "🥔",
+      "basePoints": 19,
+      "rarity": "common",
+      "difficulty": "medium",
+      "description": "İçine 14 farklı malzeme koydurup yine de kaşık aramak.",
+      "tags": [
+        "street",
+        "carb",
+        "heavy"
+      ]
+    },
+    {
+      "id": "islak-hamburger",
+      "name": "Taksim Gece Islak Hamburgeri",
+      "emoji": "🍔",
+      "basePoints": 18,
+      "rarity": "common",
+      "difficulty": "medium",
+      "description": "Buhar dolabından çıkan sarımsaklı soslu gece kurtarıcısı.",
+      "tags": [
+        "street",
+        "night"
+      ]
+    },
+    {
+      "id": "boyoz",
+      "name": "İzmir Boyozu ve Haşlanmış Yumurta",
+      "emoji": "🥐",
+      "basePoints": 18,
+      "rarity": "common",
+      "difficulty": "medium",
+      "description": "Kordon'da deniz havasıyla birleşince kahvaltı zirveye çıkar.",
+      "tags": [
+        "carb",
+        "street",
+        "breakfast"
+      ]
+    },
+    {
+      "id": "menemen",
+      "name": "Bakır Sahanda Soğanlı Menemen",
+      "emoji": "🍳",
+      "basePoints": 20,
+      "rarity": "common",
+      "difficulty": "medium",
+      "description": "Soğanlı mı soğansız mı tartışmasını yeniden alevlendirir.",
+      "tags": [
+        "breakfast",
+        "classic",
+        "home"
+      ]
+    },
+    {
+      "id": "kuymak",
+      "name": "Karadeniz Uzayan Mıhlama",
+      "emoji": "🫕",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Mısır unu ve kolot peyniriyle ekmeği elden bırakmayan şölen.",
+      "tags": [
+        "breakfast",
+        "heavy",
+        "classic"
+      ]
+    },
+    {
+      "id": "kazandibi",
+      "name": "Yanık Karamelize Tavukgöğsü Kazandibi",
+      "emoji": "🍮",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Hafif yanık kokusuyla sütlü tatlıların tartışmasız lideri.",
+      "tags": [
+        "dessert",
+        "sweet"
+      ]
+    },
+    {
+      "id": "sutlac",
+      "name": "Hamsiköy Fırın Sütlaç",
+      "emoji": "🥣",
+      "basePoints": 20,
+      "rarity": "common",
+      "difficulty": "medium",
+      "description": "Üstü nar gibi kızarmış, bol fındıklı Karadeniz klasiği.",
+      "tags": [
+        "dessert",
+        "sweet",
+        "classic"
+      ]
+    },
+    {
+      "id": "katmer",
+      "name": "Kaymaklı Gaziantep Katmeri",
+      "emoji": "💚",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Sabah kahvaltısında fıstık ve kaymak patlaması.",
+      "tags": [
+        "dessert",
+        "sweet",
+        "breakfast"
+      ]
+    },
+    {
+      "id": "turk-kahvesi",
+      "name": "Közde Bol Köpüklü Türk Kahvesi",
+      "emoji": "☕",
+      "basePoints": 21,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Kırk yıllık hatır, yanında lokum ve fal garantisi.",
+      "tags": [
+        "drink",
+        "classic"
+      ]
+    },
+    {
+      "id": "boza",
+      "name": "Tarçınlı ve Leblebili Kış Bozası",
+      "emoji": "🏺",
+      "basePoints": 17,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Soğuk kış akşamlarının asırlık koyu kıvamlı mirası.",
+      "tags": [
+        "drink",
+        "classic",
+        "winter"
+      ]
+    },
+    {
+      "id": "tarhana",
+      "name": "Kuru Naneli Ev Tarhanası",
+      "emoji": "🍵",
+      "basePoints": 19,
+      "rarity": "common",
+      "difficulty": "hard",
+      "description": "Kış soğuğunda vücudu anında fabrika ayarlarına döndürür.",
+      "tags": [
+        "soup",
+        "home",
+        "classic"
+      ]
+    },
+    {
+      "id": "kelle-paca",
+      "name": "Bol Sarımsak Sirkeli Kelle Paça",
+      "emoji": "🧄",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Seveni aşık, sevmeyeni masadan kaçıran cesur gece çorbası.",
+      "tags": [
+        "soup",
+        "night",
+        "heavy"
+      ]
+    },
+    {
+      "id": "testi-kebabi",
+      "name": "Kapadokya Alevli Testi Kebabı",
+      "emoji": "🔥",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Masada çekiçle kırılan testiden çıkan buharlı et ziyafeti.",
+      "tags": [
+        "meat",
+        "classic"
+      ]
+    },
+    {
+      "id": "perde-pilavi",
+      "name": "Siirt Bademli Perde Pilavı",
+      "emoji": "🥧",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Hamur zırhının içine gizlenmiş baharatlı düğün hazinesi.",
+      "tags": [
+        "carb",
+        "classic",
+        "home"
+      ]
+    },
+    {
+      "id": "keskek",
+      "name": "Düğün Kazanı Dövme Keşkek",
+      "emoji": "🪵",
+      "basePoints": 21,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Saatlerce tahta tokmakla dövülen UNESCO tescilli lezzet.",
+      "tags": [
+        "classic",
+        "home",
+        "heavy"
+      ]
+    },
+    {
+      "id": "hamsi-tava",
+      "name": "Mısır Unlu Çıtır Hamsi Tava",
+      "emoji": "🐟",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Halka gibi dizilmiş, limon sıkınca parmakları yediren kış rüyası.",
+      "tags": [
+        "seafood",
+        "classic"
+      ]
+    },
+    {
+      "id": "tuzsuz-corba",
+      "name": "Tuzu Unutulmuş Ilık Mercimek",
+      "emoji": "😐",
+      "basePoints": -5,
+      "rarity": "cursed",
+      "difficulty": "hard",
+      "description": "Limon da yok, pul biber de yok; sadece hüzün var.",
+      "tags": [
+        "cursed",
+        "soup",
+        "cheap"
+      ]
+    },
+    {
+      "id": "yanik-pide",
+      "name": "Altı Kömür Olmuş Kuşbaşılı Pide",
+      "emoji": "🖤",
+      "basePoints": -6,
+      "rarity": "cursed",
+      "difficulty": "hard",
+      "description": "Fırıncı telefonla konuşurken unutmuş, kıtırlığı biraz abartılı.",
+      "tags": [
+        "cursed",
+        "carb"
+      ]
+    }
+  ]
+}

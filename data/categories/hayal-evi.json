@@ -1,0 +1,587 @@
+{
+  "id": "hayal-evi",
+  "name": "Hayalindeki Evi Tasarla",
+  "emoji": "🏰",
+  "difficulty": "easy",
+  "color": "from-violet-500 to-fuchsia-600",
+  "tagline": "Mimar Sinan mı olacaksın, yoksa müteahhit kurbanı mı?",
+  "judgePersona": "Hem estetik takıntılı bir iç mimar hem de emlak piyasasından bıkmış komik bir emlakçı",
+  "items": [
+    {
+      "id": "jakuzili-teras",
+      "name": "Jakuzili Panoramik Teras",
+      "emoji": "🛁",
+      "basePoints": 28,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Boğaz manzarasında baloncuk keyfi. Komşular kıskançlıktan çatlar.",
+      "tags": [
+        "luxury",
+        "outdoor",
+        "water"
+      ]
+    },
+    {
+      "id": "sinema-odasi",
+      "name": "IMAX Dev Sinema Odası",
+      "emoji": "🎬",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Patlamış mısır makinesi dahil, 12 koltuklu özel salon.",
+      "tags": [
+        "entertainment",
+        "luxury",
+        "indoor"
+      ]
+    },
+    {
+      "id": "akilli-mutfak",
+      "name": "Yapay Zekalı Akıllı Mutfak",
+      "emoji": "🍳",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Sen uyurken kahveni yapar, buzdolabı bitince sipariş verir.",
+      "tags": [
+        "tech",
+        "comfort",
+        "indoor"
+      ]
+    },
+    {
+      "id": "gizli-kutuphane",
+      "name": "Dönen Kitaplıklı Gizli Kütüphane",
+      "emoji": "📚",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Bir kitabı çekince gizli çalışma odası açılır.",
+      "tags": [
+        "mystery",
+        "classy",
+        "indoor"
+      ]
+    },
+    {
+      "id": "kuflu-bodrum",
+      "name": "Rutubetli Küflü Bodrum Katı",
+      "emoji": "🕸️",
+      "basePoints": -6,
+      "rarity": "cursed",
+      "difficulty": "easy",
+      "description": "Korku filmi çekmek için ideal, yaşamak için pek değil.",
+      "tags": [
+        "cursed",
+        "cheap",
+        "horror"
+      ]
+    },
+    {
+      "id": "altin-klozet",
+      "name": "24 Ayar Altın Kaplama Klozet",
+      "emoji": "🚽",
+      "basePoints": 18,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Görgüsüzlüğün zirvesi ama kışın oturunca biraz soğuk.",
+      "tags": [
+        "luxury",
+        "tacky",
+        "funny"
+      ]
+    },
+    {
+      "id": "turk-hamami",
+      "name": "Mermerli Özel Türk Hamamı",
+      "emoji": "🧖",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Göbek taşı her zaman 42 derece. Kese dahil değil.",
+      "tags": [
+        "luxury",
+        "water",
+        "comfort"
+      ]
+    },
+    {
+      "id": "sonsuzluk-havuzu",
+      "name": "Uçurum Kenarı Sonsuzluk Havuzu",
+      "emoji": "🏊",
+      "basePoints": 27,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Instagram fotoğrafı başına 5000 beğeni garantili.",
+      "tags": [
+        "luxury",
+        "outdoor",
+        "water"
+      ]
+    },
+    {
+      "id": "oyun-odasi",
+      "name": "RGB Neon Gaming Odası",
+      "emoji": "🎮",
+      "basePoints": 21,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Ses yalıtımlı, 4 monitörlü, güneş ışığı girmeyen sığınak.",
+      "tags": [
+        "entertainment",
+        "tech",
+        "indoor"
+      ]
+    },
+    {
+      "id": "somineli-salon",
+      "name": "Şömineli Dağ Evi Salonu",
+      "emoji": "🔥",
+      "basePoints": 20,
+      "rarity": "common",
+      "difficulty": "easy",
+      "description": "Kış akşamlarında sıcak çikolata ve çıtırtı garantisi.",
+      "tags": [
+        "comfort",
+        "classy"
+      ]
+    },
+    {
+      "id": "catisiz-banyo",
+      "name": "Tavanı Akan Açık Hava Banyosu",
+      "emoji": "🌧️",
+      "basePoints": -3,
+      "rarity": "cursed",
+      "difficulty": "easy",
+      "description": "Yağmur yağdığında ücretsiz duş deneyimi.",
+      "tags": [
+        "cursed",
+        "water",
+        "cheap"
+      ]
+    },
+    {
+      "id": "gizli-siginak",
+      "name": "Nükleer Korumalı Yeraltı Sığınağı",
+      "emoji": "🚪",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Komşu gürültüsünden ve kıyametten kaçış noktası.",
+      "tags": [
+        "mystery",
+        "tech",
+        "safe"
+      ]
+    },
+    {
+      "id": "helikopter-pisti",
+      "name": "Çatıda Özel Helikopter Pisti",
+      "emoji": "🚁",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "Trafik derdine son! Helikopter ayrıca satılır.",
+      "tags": [
+        "luxury",
+        "outdoor",
+        "tacky"
+      ]
+    },
+    {
+      "id": "kislik-bahce",
+      "name": "Cam Tavanlı Botanik Kış Bahçesi",
+      "emoji": "🌿",
+      "basePoints": 19,
+      "rarity": "common",
+      "difficulty": "easy",
+      "description": "Evin içinde tropikal orman ve huzur köşesi.",
+      "tags": [
+        "outdoor",
+        "comfort",
+        "classy"
+      ]
+    },
+    {
+      "id": "gurultulu-komsu",
+      "name": "Gece 2'de Matkap Çalan Komşu",
+      "emoji": "🔊",
+      "basePoints": -8,
+      "rarity": "cursed",
+      "difficulty": "easy",
+      "description": "Evin fiyatını yarıya düşüren ama aksiyon katan detay.",
+      "tags": [
+        "cursed",
+        "funny"
+      ]
+    },
+    {
+      "id": "sarap-mahzeni",
+      "name": "500 Şişelik Gizli Mahzen",
+      "emoji": "🍾",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Misafirlere hava atmak için 1 numaralı durak.",
+      "tags": [
+        "classy",
+        "luxury",
+        "mystery"
+      ]
+    },
+    {
+      "id": "akvaryum-duvar",
+      "name": "Salonu Çevreleyen Köpekbalığı Akvaryumu",
+      "emoji": "🦈",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "Televizyon izlemeye gerek bırakmayan sualtı duvarı.",
+      "tags": [
+        "luxury",
+        "water",
+        "wow"
+      ]
+    },
+    {
+      "id": "bowling-salonu",
+      "name": "Bodrumda 2 Hatlı Bowling Salonu",
+      "emoji": "🎳",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Ev partilerinin hiç bitmemesini sağlayan eğlence merkezi.",
+      "tags": [
+        "entertainment",
+        "indoor"
+      ]
+    },
+    {
+      "id": "gozlemevi-kubbe",
+      "name": "Çatıda Teleskoplu Astronomi Kubbesi",
+      "emoji": "🔭",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Yıldızları ve Satürn'ün halkalarını pijamayla izleme keyfi.",
+      "tags": [
+        "classy",
+        "outdoor",
+        "tech"
+      ]
+    },
+    {
+      "id": "kaydirakli-merdiven",
+      "name": "İkinci Kattan Salona İnen Spiral Kaydırak",
+      "emoji": "🛝",
+      "basePoints": 20,
+      "rarity": "common",
+      "difficulty": "easy",
+      "description": "Merdiven inmek sıkıcı diyen yetişkinlerin gizli hayali.",
+      "tags": [
+        "funny",
+        "entertainment",
+        "indoor"
+      ]
+    },
+    {
+      "id": "ses-kayit-studyosu",
+      "name": "Akustik Yalıtımlı Müzik Stüdyosu",
+      "emoji": "🎙️",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Gece 3'te davul çalsan bile dışarıya tek desibel sızmaz.",
+      "tags": [
+        "entertainment",
+        "indoor",
+        "tech"
+      ]
+    },
+    {
+      "id": "cam-zemin",
+      "name": "Uçurum Üzerinde Şeffaf Cam Zemin",
+      "emoji": "🪟",
+      "basePoints": 21,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Yükseklik korkusu olan misafirleri kapıdan geri döndürür.",
+      "tags": [
+        "wow",
+        "luxury",
+        "funny"
+      ]
+    },
+    {
+      "id": "asansorlu-garaj",
+      "name": "Otomobilini Salona Çıkaran Asansör",
+      "emoji": "🏎️",
+      "basePoints": 27,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Arabana koltukta kahve içerken bakma lüksü.",
+      "tags": [
+        "luxury",
+        "tech",
+        "tacky"
+      ]
+    },
+    {
+      "id": "agac-ev",
+      "name": "Bahçede Çift Katlı Lüks Ağaç Ev",
+      "emoji": "🌳",
+      "basePoints": 19,
+      "rarity": "common",
+      "difficulty": "medium",
+      "description": "Çocukluk rüyasının Wi-Fi ve klimalı modern versiyonu.",
+      "tags": [
+        "outdoor",
+        "comfort"
+      ]
+    },
+    {
+      "id": "sauna-kar-odasi",
+      "name": "Fin Saunası ve Yapay Kar Odası",
+      "emoji": "❄️",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "90 derece sıcaklıktan çıkıp 2 saniyede kar banyosuna atla.",
+      "tags": [
+        "luxury",
+        "comfort",
+        "water"
+      ]
+    },
+    {
+      "id": "giyinme-odasi",
+      "name": "Butik Mağaza Büyüklüğünde Giyinme Odası",
+      "emoji": "👗",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Ayakkabı rafları için merdiven gereken dev gardırop.",
+      "tags": [
+        "luxury",
+        "indoor"
+      ]
+    },
+    {
+      "id": "barbeku-avlu",
+      "name": "Taş Fırınlı Akdeniz Barbekü Avlusu",
+      "emoji": "🍖",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Kendi lahmacununu ve pizzanı pişirebileceğin yazlık cennet.",
+      "tags": [
+        "outdoor",
+        "comfort"
+      ]
+    },
+    {
+      "id": "ev-spor-salonu",
+      "name": "Panoramik Özel Spor ve Pilates Salonu",
+      "emoji": "🏋️",
+      "basePoints": 21,
+      "rarity": "common",
+      "difficulty": "medium",
+      "description": "Üyelik iptali derdi yok ama koşu bandı askılığa dönüşebilir.",
+      "tags": [
+        "indoor",
+        "comfort"
+      ]
+    },
+    {
+      "id": "gunes-catisi",
+      "name": "Sıfır Faturalı Güneş Enerjili Çatı",
+      "emoji": "☀️",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Elektrik faturası yerine devlete enerji satan akıllı ev.",
+      "tags": [
+        "tech",
+        "safe",
+        "outdoor"
+      ]
+    },
+    {
+      "id": "kedi-otoyolu",
+      "name": "Tavan Boyunca Uzanan Kedi Köprüleri",
+      "emoji": "🐈",
+      "basePoints": 18,
+      "rarity": "common",
+      "difficulty": "medium",
+      "description": "Evin gerçek sahiplerinin yukarıdan seni izlediği VIP yol.",
+      "tags": [
+        "funny",
+        "indoor",
+        "comfort"
+      ]
+    },
+    {
+      "id": "koy-veranda",
+      "name": "Hamaklı ve Salıncaklı Geniş Veranda",
+      "emoji": "🏡",
+      "basePoints": 19,
+      "rarity": "common",
+      "difficulty": "medium",
+      "description": "İkindi rüzgarında kitap okurken uyuyakalma garantili.",
+      "tags": [
+        "outdoor",
+        "comfort",
+        "classy"
+      ]
+    },
+    {
+      "id": "gizli-kasa",
+      "name": "Tablo Arkasında Biyometrik Çelik Kasa",
+      "emoji": "🔐",
+      "basePoints": 20,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "İçinde sadece eski okul karneleri olsa bile çok havalı.",
+      "tags": [
+        "mystery",
+        "safe",
+        "tech"
+      ]
+    },
+    {
+      "id": "yapay-selale",
+      "name": "Bahçeye Dökülen Doğal Taş Şelale",
+      "emoji": "🏞️",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Su sesiyle tüm şehrin gürültüsünü bastıran huzur makinesi.",
+      "tags": [
+        "outdoor",
+        "water",
+        "classy"
+      ]
+    },
+    {
+      "id": "mini-golf",
+      "name": "Arka Bahçede 9 Delikli Mini Golf",
+      "emoji": "⛳",
+      "basePoints": 20,
+      "rarity": "common",
+      "difficulty": "medium",
+      "description": "Pazar kahvaltısı sonrası turnuva başlatan çim saha.",
+      "tags": [
+        "outdoor",
+        "entertainment"
+      ]
+    },
+    {
+      "id": "kuru-temizleme-dolabi",
+      "name": "Kıyafetleri Kendisi Ütüleyen Buharlı Dolap",
+      "emoji": "👔",
+      "basePoints": 21,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Ütü masasını tarihe gömen gelecek teknolojisi.",
+      "tags": [
+        "tech",
+        "comfort"
+      ]
+    },
+    {
+      "id": "cift-mutfak-adasi",
+      "name": "Mermer Şelale Adalı Şef Mutfağı",
+      "emoji": "🔪",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Yemek programı çeksen kimse stüdyo olmadığını anlamaz.",
+      "tags": [
+        "classy",
+        "luxury",
+        "indoor"
+      ]
+    },
+    {
+      "id": "tenis-kortu",
+      "name": "Aydınlatmalı Özel Toprak Tenis Kortu",
+      "emoji": "🎾",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Gece maçı yapıp komşulara Wimbledon havası atarsın.",
+      "tags": [
+        "outdoor",
+        "luxury",
+        "entertainment"
+      ]
+    },
+    {
+      "id": "bozuk-asansor",
+      "name": "Her Hafta Katta Kalan Cam Asansör",
+      "emoji": "🛗",
+      "basePoints": -5,
+      "rarity": "cursed",
+      "difficulty": "hard",
+      "description": "Kardiyo yapmaya zorlayan ama manzaralı küçük bir sürpriz.",
+      "tags": [
+        "cursed",
+        "tech"
+      ]
+    },
+    {
+      "id": "prizsiz-oda",
+      "name": "Tek Bir Prizi Bile Olmayan Yatak Odası",
+      "emoji": "🔌",
+      "basePoints": -6,
+      "rarity": "cursed",
+      "difficulty": "medium",
+      "description": "Telefonu şarj etmek için koridorda kamp kurman gerekir.",
+      "tags": [
+        "cursed",
+        "funny"
+      ]
+    },
+    {
+      "id": "sabit-kalorifer",
+      "name": "Sadece Temmuzda Yanan Merkezi Isıtma",
+      "emoji": "🌡️",
+      "basePoints": -7,
+      "rarity": "cursed",
+      "difficulty": "hard",
+      "description": "Kışın montla, yazın saunada yaşama ayrıcalığı.",
+      "tags": [
+        "cursed",
+        "cheap"
+      ]
+    },
+    {
+      "id": "havuzlu-cati-kati",
+      "name": "Teleskopik Açılır Cam Tavanlı Çatı Katı",
+      "emoji": "✨",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Tek tuşla tavan açılır, yatağından gökyüzünü izlersin.",
+      "tags": [
+        "luxury",
+        "tech",
+        "wow"
+      ]
+    },
+    {
+      "id": "cay-kahve-bari",
+      "name": "Profesyonel Ev Barista ve Tatlı Köşesi",
+      "emoji": "☕",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Dışarıda kahveye servet ödeme devrini kapatan tasarım.",
+      "tags": [
+        "comfort",
+        "classy",
+        "indoor"
+      ]
+    }
+  ]
+}

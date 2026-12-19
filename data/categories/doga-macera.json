@@ -1,0 +1,574 @@
+{
+  "id": "doga-macera",
+  "name": "Doğa Harikaları & Ekstrem Macera",
+  "emoji": "🏔️",
+  "difficulty": "medium",
+  "color": "from-green-600 to-teal-700",
+  "tagline": "Gezegenin en nefes kesici harikalarını ve maceralarını topla!",
+  "judgePersona": "Everest'e tırmanmış, okyanusları geçmiş ama kamp ateşinde şaka yapmayı seven bir kaşif",
+  "items": [
+    {
+      "id": "everest-zirve",
+      "name": "8848 Metre Everest Zirve Tırmanışı",
+      "emoji": "🏔️",
+      "basePoints": 29,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Dünyanın çatısından bulutlara yukarıdan bakma anı.",
+      "tags": [
+        "mountain",
+        "extreme",
+        "legend"
+      ]
+    },
+    {
+      "id": "amazon-ormani",
+      "name": "Dünyanın Akciğeri Amazon Yağmur Ormanı",
+      "emoji": "🌴",
+      "basePoints": 27,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Her ağacın altında keşfedilmemiş bir canlı türü saklı.",
+      "tags": [
+        "forest",
+        "wild",
+        "legend"
+      ]
+    },
+    {
+      "id": "niagara-selalesi",
+      "name": "Gök Gürültüsü Gibi Niagara Şelalesi",
+      "emoji": "🌊",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Saniyede milyonlarca litre suyun büyüleyici şovu.",
+      "tags": [
+        "water",
+        "wonder"
+      ]
+    },
+    {
+      "id": "buyuk-kanyon",
+      "name": "Kızıl Kayalıklar Büyük Kanyon",
+      "emoji": "🏜️",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Milyonlarca yıllık doğa heykelinin görkemi.",
+      "tags": [
+        "desert",
+        "wonder"
+      ]
+    },
+    {
+      "id": "mercan-resifi",
+      "name": "Renk Cümbüşü Büyük Set Resifi",
+      "emoji": "🪸",
+      "basePoints": 27,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Uzaydan bile görülebilen canlı sualtı cenneti.",
+      "tags": [
+        "water",
+        "wonder",
+        "legend"
+      ]
+    },
+    {
+      "id": "sahra-colu",
+      "name": "Altın Kum Tepeleri Sahra Çölü",
+      "emoji": "🐪",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Gündüz kavurucu güneş, gece milyonlarca yıldız.",
+      "tags": [
+        "desert",
+        "wild"
+      ]
+    },
+    {
+      "id": "pamukkale",
+      "name": "Bembeyaz Pamukkale Travertenleri",
+      "emoji": "♨️",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Pamuktan kaleler ve şifalı sıcak termal sular.",
+      "tags": [
+        "water",
+        "wonder",
+        "local"
+      ]
+    },
+    {
+      "id": "aurora-borealis",
+      "name": "Gökyüzünde Dans Eden Kuzey Işıkları",
+      "emoji": "🌌",
+      "basePoints": 28,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Güneş rüzgarlarının geceye çizdiği yeşil ve mor senfoni.",
+      "tags": [
+        "sky",
+        "wonder",
+        "legend"
+      ]
+    },
+    {
+      "id": "rafting-azgin",
+      "name": "Çoruh Nehri'nde Ekstrem Rafting",
+      "emoji": "🛶",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Köpüren dalgalar arasında tam ekip adrenalin.",
+      "tags": [
+        "water",
+        "extreme"
+      ]
+    },
+    {
+      "id": "volkan-patlamasi",
+      "name": "Güvenli Mesafeden Lav Nehri İzleme",
+      "emoji": "🌋",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Dünyanın kalp atışını canlı olarak görmek.",
+      "tags": [
+        "mountain",
+        "extreme"
+      ]
+    },
+    {
+      "id": "sekoya-ormani",
+      "name": "100 Metrelik Dev Sekoya Ağaçları",
+      "emoji": "🌲",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "2000 yıllık ağaçların gölgesinde kendini karınca gibi hissedersin.",
+      "tags": [
+        "forest",
+        "wonder"
+      ]
+    },
+    {
+      "id": "buzul-yuruyusu",
+      "name": "Masmavi Buzul Mağarası Keşfi",
+      "emoji": "🧊",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Kristal buz duvarlarının arasında masalsı yürüyüş.",
+      "tags": [
+        "cold",
+        "wonder"
+      ]
+    },
+    {
+      "id": "bungee-jumping",
+      "name": "200 Metre Köprüden Bungee Jumping",
+      "emoji": "🪢",
+      "basePoints": 21,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Atlamadan önceki 3 saniye ömrünün en uzun anıdır.",
+      "tags": [
+        "extreme",
+        "sky"
+      ]
+    },
+    {
+      "id": "isiran-kene",
+      "name": "Kampın İlk Saatinde Çıkan Sürpriz Böcek Sürüsü",
+      "emoji": "🦟",
+      "basePoints": -6,
+      "rarity": "cursed",
+      "difficulty": "easy",
+      "description": "Sinek kovucuyu evde unuttun, kaşıntı maratonu başladı.",
+      "tags": [
+        "cursed",
+        "forest",
+        "funny"
+      ]
+    },
+    {
+      "id": "salar-de-uyuni",
+      "name": "Gökyüzü Aynası Uyuni Tuz Çölü",
+      "emoji": "🪞",
+      "basePoints": 28,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "Yağmur sonrası yer ile gök birleşir, bulutlarda yürürsün.",
+      "tags": [
+        "desert",
+        "wonder",
+        "legend"
+      ]
+    },
+    {
+      "id": "iguazu-selalesi",
+      "name": "275 Koldan Dökülen Iguazu Şelaleleri",
+      "emoji": "💧",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "Yağmur ormanının kalbinde gökkuşağı fabrikası.",
+      "tags": [
+        "water",
+        "forest",
+        "wonder"
+      ]
+    },
+    {
+      "id": "galapagos-adalari",
+      "name": "Dev Kaplumbağalar Diyarı Galapagos",
+      "emoji": "🐢",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "İnsanlardan korkmayan eşsiz canlıların doğal cenneti.",
+      "tags": [
+        "wild",
+        "water"
+      ]
+    },
+    {
+      "id": "patagonya-trekking",
+      "name": "Rüzgarlı Granit Kuleler Patagonya",
+      "emoji": "⛰️",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "Dünyanın ucunda nefes kesici yürüyüş rotaları.",
+      "tags": [
+        "mountain",
+        "cold"
+      ]
+    },
+    {
+      "id": "skydiving-atlayis",
+      "name": "4000 Metreden Serbest Düşüş Paraşüt",
+      "emoji": "🪂",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Saatte 200 km ile rüzgarı yüzünde hisset.",
+      "tags": [
+        "extreme",
+        "sky"
+      ]
+    },
+    {
+      "id": "biyoluminisans-koy",
+      "name": "Karanlıkta Mavi Parlayan Plankton Koyu",
+      "emoji": "✨",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "Suya elini soktuğunda etrafın yıldız tozu gibi parlar.",
+      "tags": [
+        "water",
+        "wonder"
+      ]
+    },
+    {
+      "id": "gayzer-yellowstone",
+      "name": "Dakikası Şaşmayan Dev Sıcak Su Gayzeri",
+      "emoji": "💨",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Yerin altından 40 metre göğe fışkıran doğa gösterisi.",
+      "tags": [
+        "wonder",
+        "wild"
+      ]
+    },
+    {
+      "id": "likya-yolu",
+      "name": "540 Kilometrelik Antik Likya Yürüyüş Yolu",
+      "emoji": "🥾",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Çam kokusu, antik kalıntılar ve turkuaz koylar bir arada.",
+      "tags": [
+        "local",
+        "forest",
+        "water"
+      ]
+    },
+    {
+      "id": "sualti-magara",
+      "name": "Meksika Kristal Berraklığında Cenote Dalışı",
+      "emoji": "🤿",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Orman ortasında gökyüzüne açılan turkuaz yeraltı havuzu.",
+      "tags": [
+        "water",
+        "extreme"
+      ]
+    },
+    {
+      "id": "meteor-yagmuru",
+      "name": "Işık Kirliliğinden Uzak Perseid Meteor Yağmuru",
+      "emoji": "🌠",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Saatte 100 kayan yıldız, dilek listesi yetmiyor.",
+      "tags": [
+        "sky",
+        "wonder"
+      ]
+    },
+    {
+      "id": "kopekli-kizak",
+      "name": "Lapland Ormanlarında Husky Kızak Turu",
+      "emoji": "🛷",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Bembeyaz çamların arasında neşeli köpeklerle süzül.",
+      "tags": [
+        "cold",
+        "wild"
+      ]
+    },
+    {
+      "id": "zipline-kanyon",
+      "name": "2 Kilometrelik Vadi Üstü Ekstrem Zipline",
+      "emoji": "⚡",
+      "basePoints": 21,
+      "rarity": "common",
+      "difficulty": "medium",
+      "description": "Uçurumun üstünden kartal gibi kayıp geç.",
+      "tags": [
+        "extreme",
+        "sky"
+      ]
+    },
+    {
+      "id": "kaybolan-pusula",
+      "name": "Şarjı %1 Kalmış Telefon ve Yanlış Patika",
+      "emoji": "🧭",
+      "basePoints": -7,
+      "rarity": "cursed",
+      "difficulty": "medium",
+      "description": "Haritayı çevrimdışı indirmeyi unuttun, sincaplara yol soruyorsun.",
+      "tags": [
+        "cursed",
+        "forest",
+        "funny"
+      ]
+    },
+    {
+      "id": "yirtik-cadir",
+      "name": "Gece Yarısı Su Alan Çürük Kamp Çadırı",
+      "emoji": "⛺",
+      "basePoints": -6,
+      "rarity": "cursed",
+      "difficulty": "medium",
+      "description": "Uyku tulumu artık yüzme havuzu kıvamında.",
+      "tags": [
+        "cursed",
+        "water"
+      ]
+    },
+    {
+      "id": "socotra-adasi",
+      "name": "Ejderha Kanı Ağaçları Socotra Adası",
+      "emoji": "🌳",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Bilimkurgu gezegeninden kopup gelmiş şemsiye ağaçlar.",
+      "tags": [
+        "forest",
+        "wonder",
+        "wild"
+      ]
+    },
+    {
+      "id": "zhangjiajie",
+      "name": "Sisler İçinde Yüzen Kaya Sütunları",
+      "emoji": "🌫️",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Fantastik filmlere ilham veren bulutlar üstü dik kayalar.",
+      "tags": [
+        "mountain",
+        "wonder"
+      ]
+    },
+    {
+      "id": "danakil-cukuru",
+      "name": "Neon Sarı Asit Gölleri Danakil Çukuru",
+      "emoji": "🟡",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Dünyanın en sıcak ve en uzaylı görünümlü noktası.",
+      "tags": [
+        "desert",
+        "extreme"
+      ]
+    },
+    {
+      "id": "son-doong-magarasi",
+      "name": "İçinde Kendi Ormanı Olan Dev Mağara",
+      "emoji": "🕳️",
+      "basePoints": 28,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "İçine 40 katlı gökdelen sığan yeraltı dünyası.",
+      "tags": [
+        "wonder",
+        "extreme",
+        "legend"
+      ]
+    },
+    {
+      "id": "angel-selalesi",
+      "name": "979 Metre Yüksekten Düşen Angel Şelalesi",
+      "emoji": "🌈",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Su yere ulaşmadan rüzgarda sise dönüşür.",
+      "tags": [
+        "water",
+        "wonder"
+      ]
+    },
+    {
+      "id": "kackar-yaylalari",
+      "name": "Bulut Denizinin Üstünde Kaçkar Yaylaları",
+      "emoji": "☁️",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Sabah uyanınca ayaklarının altında bembeyaz bulut halısı.",
+      "tags": [
+        "local",
+        "mountain"
+      ]
+    },
+    {
+      "id": "buzul-yuzusu",
+      "name": "Sıfır Derece Fiyort Suyunda Kısa Yüzme",
+      "emoji": "🥶",
+      "basePoints": 20,
+      "rarity": "common",
+      "difficulty": "hard",
+      "description": "3 saniyede tüm dertlerini ve adını unutturan şok.",
+      "tags": [
+        "cold",
+        "extreme",
+        "funny"
+      ]
+    },
+    {
+      "id": "kum-sorfu",
+      "name": "Dev Çöl Tepelerinden Kum Sörfü İnişi",
+      "emoji": "🏂",
+      "basePoints": 21,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Kar yerine sıcak altın kumlarda hız keyfi.",
+      "tags": [
+        "desert",
+        "extreme"
+      ]
+    },
+    {
+      "id": "kano-fiyort",
+      "name": "Balinaların Yanında Deniz Kanosu Turu",
+      "emoji": "🐳",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Sessiz kürek çekişi ve yanında su püskürten dev dostlar.",
+      "tags": [
+        "water",
+        "wild"
+      ]
+    },
+    {
+      "id": "salda-golu",
+      "name": "Mars Benzeri Beyaz Kumsallı Salda Gölü",
+      "emoji": "💎",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "NASA'nın bile incelediği turkuaz Anadolu incisi.",
+      "tags": [
+        "local",
+        "water",
+        "wonder"
+      ]
+    },
+    {
+      "id": "ayidan-kacis",
+      "name": "Kamp Yemeğine Göz Diken Meraklı Boz Ayı",
+      "emoji": "🐻",
+      "basePoints": -5,
+      "rarity": "cursed",
+      "difficulty": "hard",
+      "description": "Sandviçleri bırakıp stratejik geri çekilme zamanı.",
+      "tags": [
+        "cursed",
+        "wild",
+        "funny"
+      ]
+    },
+    {
+      "id": "sis-perdesi",
+      "name": "5 Saat Tırmanıp Sadece Beyaz Sis Görmek",
+      "emoji": "😶‍🌫️",
+      "basePoints": -4,
+      "rarity": "cursed",
+      "difficulty": "hard",
+      "description": "Manzara muhteşem dediler, 2 metre önümü göremiyorum.",
+      "tags": [
+        "cursed",
+        "mountain",
+        "funny"
+      ]
+    },
+    {
+      "id": "tam-gunes-tutulmasi",
+      "name": "Gündüz Ortasında Tam Güneş Tutulması",
+      "emoji": "🌑",
+      "basePoints": 27,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Kuşlar susar, yıldızlar çıkar, 4 dakikalık kozmik büyü.",
+      "tags": [
+        "sky",
+        "wonder",
+        "legend"
+      ]
+    },
+    {
+      "id": "yildizli-gozlem",
+      "name": "Sıfır Işıklı Çölde Samanyolu Fotoğrafçılığı",
+      "emoji": "📸",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Çıplak gözle galaksinin kollarını izlemenin huzuru.",
+      "tags": [
+        "sky",
+        "desert"
+      ]
+    }
+  ]
+}

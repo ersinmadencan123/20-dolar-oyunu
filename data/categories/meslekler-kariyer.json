@@ -1,0 +1,563 @@
+{
+  "id": "meslekler-kariyer",
+  "name": "Meslekler & Kariyer İmparatorluğu",
+  "emoji": "💼",
+  "difficulty": "easy",
+  "color": "from-emerald-500 to-cyan-600",
+  "tagline": "Hayat boyu hangi mesleklerin rüya ekibini kuracaksın?",
+  "judgePersona": "Binlerce özgeçmiş okumuş, hem güldüren hem nokta atışı analiz yapan bir insan kaynakları gurusu",
+  "items": [
+    {
+      "id": "beyin-cerrahi",
+      "name": "Eli Hiç Titremeyen Ünlü Beyin Cerrahı",
+      "emoji": "🩺",
+      "basePoints": 28,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Hayat kurtarmanın ve prestijin en üst basamağı.",
+      "tags": [
+        "health",
+        "prestige",
+        "legend"
+      ]
+    },
+    {
+      "id": "havayolu-pilotu",
+      "name": "Kıtalar Arası Kaptan Pilot",
+      "emoji": "✈️",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Ofis manzarası her gün bulutların üstünde gün doğumu.",
+      "tags": [
+        "travel",
+        "prestige"
+      ]
+    },
+    {
+      "id": "astronot",
+      "name": "Uluslararası Uzay İstasyonu Astronotu",
+      "emoji": "👨‍🚀",
+      "basePoints": 29,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Çocukluk hayallerinin tartışmasız zirvesi.",
+      "tags": [
+        "science",
+        "legend",
+        "travel"
+      ]
+    },
+    {
+      "id": "avukat-savunma",
+      "name": "Hiç Dava Kaybetmeyen Yıldız Avukat",
+      "emoji": "⚖️",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "İtiraz ediyorum dediğinde mahkeme salonu buz keser.",
+      "tags": [
+        "law",
+        "smart",
+        "prestige"
+      ]
+    },
+    {
+      "id": "mimar-odullu",
+      "name": "Pritzker Ödüllü Vizyoner Mimar",
+      "emoji": "🏛️",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Şehirlerin siluetine yüz yıl kalacak imzasını atar.",
+      "tags": [
+        "art",
+        "smart"
+      ]
+    },
+    {
+      "id": "ogretmen-efsane",
+      "name": "Hayat Değiştiren Efsane Öğretmen",
+      "emoji": "👩‍🏫",
+      "basePoints": 27,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Bütün diğer meslekleri yetiştiren gerçek süper kahraman.",
+      "tags": [
+        "education",
+        "heart",
+        "legend"
+      ]
+    },
+    {
+      "id": "itfaiyeci-kahraman",
+      "name": "Alevlerin İçine Korkusuzca Giren İtfaiyeci",
+      "emoji": "🚒",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Cesaretin ve fedakarlığın canlı sembolü.",
+      "tags": [
+        "hero",
+        "heart"
+      ]
+    },
+    {
+      "id": "asci-sef",
+      "name": "Kendi Restoranının Sahibi Usta Şef",
+      "emoji": "👨‍🍳",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Lezzetle insanları mutlu eden mutfak sanatçısı.",
+      "tags": [
+        "art",
+        "food"
+      ]
+    },
+    {
+      "id": "veteriner",
+      "name": "Tüm Canlıların Dostu Şefkatli Veteriner",
+      "emoji": "🐾",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Konuşamayan hastaları bakışından anlayan kahraman.",
+      "tags": [
+        "health",
+        "heart"
+      ]
+    },
+    {
+      "id": "yazilim-mimari",
+      "name": "Uzaktan Çalışan Kıdemli Yazılım Mimarı",
+      "emoji": "💻",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Pijamayla dünya çapında sistemler kurar, maaşı tatmin eder.",
+      "tags": [
+        "tech",
+        "smart"
+      ]
+    },
+    {
+      "id": "fotografci-gezi",
+      "name": "National Geographic Doğa Fotoğrafçısı",
+      "emoji": "📷",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Gezerek maaş almanın en sanatsal hali.",
+      "tags": [
+        "art",
+        "travel"
+      ]
+    },
+    {
+      "id": "dis-hekimi",
+      "name": "Ağrısız Tedavi Yapan Güleryüzlü Diş Hekimi",
+      "emoji": "🦷",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Koltuk korkusunu yendiren paha biçilmez uzman.",
+      "tags": [
+        "health",
+        "prestige"
+      ]
+    },
+    {
+      "id": "dedektif",
+      "name": "İpucunu İlk Bakışta Çözen Özel Dedektif",
+      "emoji": "🕵️",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Trençkotu giydi mi hiçbir gizem saklı kalamaz.",
+      "tags": [
+        "smart",
+        "law"
+      ]
+    },
+    {
+      "id": "pazartesi-sendromu",
+      "name": "Mesaisiz ve Zamsız Sonsuz Stajyerlik",
+      "emoji": "😫",
+      "basePoints": -7,
+      "rarity": "cursed",
+      "difficulty": "easy",
+      "description": "Tecrübe kazanıyorsun cümlesiyle 3 yıldır fotokopi çekiyorsun.",
+      "tags": [
+        "cursed",
+        "funny"
+      ]
+    },
+    {
+      "id": "psikolog",
+      "name": "İnsan Ruhunu Okuyan Uzman Klinik Psikolog",
+      "emoji": "🧠",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Sadece dinleyerek düğümlenmiş hayatları çözer.",
+      "tags": [
+        "health",
+        "heart"
+      ]
+    },
+    {
+      "id": "oyun-gelistirici",
+      "name": "Milyonlarca Satan Bağımsız Oyun Yapımcısı",
+      "emoji": "🎮",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "Kendi hayal dünyasını milyonların bilgisayarına taşır.",
+      "tags": [
+        "tech",
+        "art"
+      ]
+    },
+    {
+      "id": "arkeolog",
+      "name": "Kayıp Medeniyetleri Gün Yüzüne Çıkaran Arkeolog",
+      "emoji": "🏺",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Fırçayla toprağı aralayıp 5000 yıl öncesine dokunur.",
+      "tags": [
+        "science",
+        "travel"
+      ]
+    },
+    {
+      "id": "diplomat",
+      "name": "5 Dil Bilen Büyükelçi ve Diplomat",
+      "emoji": "🌍",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "Krizleri gülümseyerek çözen uluslararası stratejist.",
+      "tags": [
+        "law",
+        "travel",
+        "prestige"
+      ]
+    },
+    {
+      "id": "seslendirme-sanatcisi",
+      "name": "Sesiyle Herkesi Büyüleyen Dublaj Sanatçısı",
+      "emoji": "🎙️",
+      "basePoints": 21,
+      "rarity": "common",
+      "difficulty": "medium",
+      "description": "Evden çıkmadan yüzlerce film karakterine hayat verir.",
+      "tags": [
+        "art",
+        "funny"
+      ]
+    },
+    {
+      "id": "deniz-biyoloğu",
+      "name": "Mercan Resiflerinde Dalan Deniz Biyoloğu",
+      "emoji": "🐠",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "İş kıyafeti takım elbise değil dalış paleti.",
+      "tags": [
+        "science",
+        "travel"
+      ]
+    },
+    {
+      "id": "borsa-analisti",
+      "name": "Krizleri Önceden Gören Finans Stratejisti",
+      "emoji": "📈",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Rakamların dilini konuşur, servet yönetir.",
+      "tags": [
+        "smart",
+        "prestige"
+      ]
+    },
+    {
+      "id": "gemi-kaptani",
+      "name": "Yedi Denizlere Hükmeden Uzak Yol Kaptanı",
+      "emoji": "⚓",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Fırtınada bile soğukkanlılığını kaybetmeyen deniz kurdu.",
+      "tags": [
+        "travel",
+        "hero"
+      ]
+    },
+    {
+      "id": "animasyon-yonetmeni",
+      "name": "Efsane Çizgi Film ve Animasyon Yönetmeni",
+      "emoji": "✏️",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Çocukların hafızasında ömür boyu yaşayacak karakterler yaratır.",
+      "tags": [
+        "art",
+        "heart"
+      ]
+    },
+    {
+      "id": "gastronom-elestirmen",
+      "name": "Bedava Lüks Restoran Gezen Yemek Yazarı",
+      "emoji": "🍽️",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "En lezzetli meslek; tek yan etkisi biraz kilo.",
+      "tags": [
+        "food",
+        "travel",
+        "funny"
+      ]
+    },
+    {
+      "id": "barista-sampiyon",
+      "name": "Dünya Latte Art Şampiyonu Kahve Ustası",
+      "emoji": "☕",
+      "basePoints": 20,
+      "rarity": "common",
+      "difficulty": "medium",
+      "description": "Sabahları insanları zombilikten kurtaran kahraman.",
+      "tags": [
+        "food",
+        "art"
+      ]
+    },
+    {
+      "id": "botanik-peyzaj",
+      "name": "Çölü Bahçeye Çeviren Peyzaj Mimarı",
+      "emoji": "🌿",
+      "basePoints": 21,
+      "rarity": "common",
+      "difficulty": "medium",
+      "description": "Gri şehirlere nefes aldıran yeşil dokunuş.",
+      "tags": [
+        "art",
+        "science"
+      ]
+    },
+    {
+      "id": "toksik-patron",
+      "name": "Pazar Akşamı 23:00'te Acil Mail Atan Yönetici",
+      "emoji": "📧",
+      "basePoints": -8,
+      "rarity": "cursed",
+      "difficulty": "medium",
+      "description": "Biz bir aileyiz deyip haftalık izni iptal eder.",
+      "tags": [
+        "cursed",
+        "funny"
+      ]
+    },
+    {
+      "id": "cagri-merkezi-kaos",
+      "name": "Sadece Sinirli Müşterilere Bakan Destek Hattı",
+      "emoji": "☎️",
+      "basePoints": -5,
+      "rarity": "cursed",
+      "difficulty": "medium",
+      "description": "Sabır seviyen 999'a çıktı ama kulakların hala çınlıyor.",
+      "tags": [
+        "cursed",
+        "funny"
+      ]
+    },
+    {
+      "id": "parfum-burun",
+      "name": "3000 Kokuyu Ayırt Eden Lüks Parfümör",
+      "emoji": "🌸",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Dünyada sadece birkaç yüz kişinin yapabildiği gizli sanat.",
+      "tags": [
+        "art",
+        "prestige"
+      ]
+    },
+    {
+      "id": "saat-ustasi",
+      "name": "İsviçre Mekanik Saat Baş Ustası",
+      "emoji": "⌚",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Büyüteçle 400 minik dişliyi birleştiren sabır anıtı.",
+      "tags": [
+        "art",
+        "smart"
+      ]
+    },
+    {
+      "id": "aktuarya-uzmani",
+      "name": "Geleceğin Risklerini Hesaplayan Aktüer",
+      "emoji": "🧮",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "İstatistik ve olasılıkla dev şirketlerin kaderini çizer.",
+      "tags": [
+        "smart",
+        "prestige"
+      ]
+    },
+    {
+      "id": "volkanolog",
+      "name": "Aktif Yanardağ Kraterinde Çalışan Volkanolog",
+      "emoji": "🌋",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "İş yeri 1100 derece lav kenarı, adrenalin garanti.",
+      "tags": [
+        "science",
+        "hero"
+      ]
+    },
+    {
+      "id": "kriptograf",
+      "name": "Kırılmaz Şifreler Tasarlayan Kriptograf",
+      "emoji": "🔐",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Dijital dünyanın kasalarını koruyan matematik dehası.",
+      "tags": [
+        "tech",
+        "smart"
+      ]
+    },
+    {
+      "id": "restorator",
+      "name": "500 Yıllık Tabloları Kurtaran Sanat Restoratörü",
+      "emoji": "🖼️",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Müzelerin en değerli hazinelerine ikinci hayat verir.",
+      "tags": [
+        "art",
+        "smart"
+      ]
+    },
+    {
+      "id": "etik-hacker",
+      "name": "Bankaların Güvenliğini Test Eden Beyaz Şapkalı Hacker",
+      "emoji": "🛡️",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Yasal olarak sistem kırıp ödül almanın en havalı yolu.",
+      "tags": [
+        "tech",
+        "smart"
+      ]
+    },
+    {
+      "id": "sualti-kaynakcisi",
+      "name": "Okyanus Dibinde Çalışan Sualtı Kaynakçısı",
+      "emoji": "🤿",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Dünyanın en zorlu ama en yüksek gelirli uzmanlıklarından.",
+      "tags": [
+        "hero",
+        "prestige"
+      ]
+    },
+    {
+      "id": "ciftci-akilli",
+      "name": "Dronlu ve Sensörlü Modern Organik Çiftçi",
+      "emoji": "🌾",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Toprağa teknolojiyle dokunup herkesi besler.",
+      "tags": [
+        "science",
+        "heart"
+      ]
+    },
+    {
+      "id": "luthier",
+      "name": "El Yapımı Konser Kemanı Yapan Luthier",
+      "emoji": "🎻",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Ağaca ruh verip yüzyıllık müzik aletleri doğurur.",
+      "tags": [
+        "art",
+        "heart"
+      ]
+    },
+    {
+      "id": "bozuk-excel",
+      "name": "Kaydetmeden Kapanan 50 Sayfalık Excel Dosyası",
+      "emoji": "📊",
+      "basePoints": -6,
+      "rarity": "cursed",
+      "difficulty": "hard",
+      "description": "Altı saatlik emek elektrik kesintisiyle buhar oldu.",
+      "tags": [
+        "cursed",
+        "funny"
+      ]
+    },
+    {
+      "id": "sahte-girisimci",
+      "name": "Sadece Motivasyon Sözü Satan Boş Danışman",
+      "emoji": "🪞",
+      "basePoints": -5,
+      "rarity": "cursed",
+      "difficulty": "hard",
+      "description": "Sabah 5'te soğuk duş al demekten başka fikri yok.",
+      "tags": [
+        "cursed",
+        "funny"
+      ]
+    },
+    {
+      "id": "dag-kurtarma",
+      "name": "Zirvelerde Hayat Kurtaran Arama Kurtarma Lideri",
+      "emoji": "🏔️",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "En zorlu hava şartlarında umudun adı.",
+      "tags": [
+        "hero",
+        "heart"
+      ]
+    },
+    {
+      "id": "kutuphane-bilimci",
+      "name": "Nadir El Yazmalarının Koruyucusu Arşivci",
+      "emoji": "📚",
+      "basePoints": 21,
+      "rarity": "common",
+      "difficulty": "hard",
+      "description": "İnsanlığın hafızasını sessizce koruyan bilge.",
+      "tags": [
+        "education",
+        "smart"
+      ]
+    }
+  ]
+}

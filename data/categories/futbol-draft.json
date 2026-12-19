@@ -1,0 +1,573 @@
+{
+  "id": "futbol-draft",
+  "name": "Efsane Futbol Kadrosu (Draft)",
+  "emoji": "⚽",
+  "difficulty": "easy",
+  "color": "from-green-500 to-emerald-700",
+  "tagline": "Şampiyonlar Ligi kupası mı, yoksa küme düşme hattı mı?",
+  "judgePersona": "Sivri dilli, istatistik manyağı ve kahvehane kültürünü bilen efsane bir futbol yorumcusu",
+  "items": [
+    {
+      "id": "prime-golcu",
+      "name": "Prime Dönem 40 Gollü Süper Forvet",
+      "emoji": "🎯",
+      "basePoints": 29,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Yarım pozisyondan gol çıkarır, kalecilerin kabusu.",
+      "tags": [
+        "attack",
+        "legend",
+        "star"
+      ]
+    },
+    {
+      "id": "kirmizi-stoper",
+      "name": "Her Derbide Kırmızı Gören Kasap Stoper",
+      "emoji": "🟥",
+      "basePoints": 10,
+      "rarity": "cursed",
+      "difficulty": "easy",
+      "description": "İlk 20 dakika geçit vermez, 21. dakikada soyunma odasına gider.",
+      "tags": [
+        "defense",
+        "chaotic",
+        "cursed"
+      ]
+    },
+    {
+      "id": "panenka-penaltici",
+      "name": "Soğukkanlı Panenka Penaltıcısı",
+      "emoji": "🧊",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "90+5'te nabzı 60. Topu orta üstten bırakıp yürür.",
+      "tags": [
+        "attack",
+        "clutch"
+      ]
+    },
+    {
+      "id": "taktik-hoca",
+      "name": "Taktik Dehası Efsane Teknik Direktör",
+      "emoji": "🧠",
+      "basePoints": 27,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "3-5-2 ile başlayıp devre arasında rakibi satrançta mat eder.",
+      "tags": [
+        "coach",
+        "smart",
+        "legend"
+      ]
+    },
+    {
+      "id": "cizgi-kaleci",
+      "name": "90'dan Top Çıkaran Panter Kaleci",
+      "emoji": "🧤",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Kalesine duvar örer, tek başına 15 puan kazandırır.",
+      "tags": [
+        "gk",
+        "defense",
+        "legend"
+      ]
+    },
+    {
+      "id": "maestro-10",
+      "name": "Gözü Kapalı Ara Pası Atan 10 Numara",
+      "emoji": "🪄",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Koşmaz ama bir pasıyla tüm stadı ayağa kaldırır.",
+      "tags": [
+        "midfield",
+        "star",
+        "smart"
+      ]
+    },
+    {
+      "id": "var-hakemi",
+      "name": "Şüpheli Derecede Dostane VAR Odası",
+      "emoji": "📺",
+      "basePoints": 21,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Ofsayt çizgisi nedense hep senin lehine yamuk çizilir.",
+      "tags": [
+        "chaotic",
+        "clutch",
+        "funny"
+      ]
+    },
+    {
+      "id": "ciyeri-bitmeyen",
+      "name": "Maç Başına 15 km Koşan Ön Libero",
+      "emoji": "🏃",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Üç ciğerli, rakip yıldızın gölgesi gibi peşinde.",
+      "tags": [
+        "midfield",
+        "defense"
+      ]
+    },
+    {
+      "id": "cam-yildiz",
+      "name": "Yılda 30 Maç Sakatlanan Süper Star",
+      "emoji": "🩼",
+      "basePoints": 6,
+      "rarity": "cursed",
+      "difficulty": "easy",
+      "description": "Forma satışı harika ama sahada en son geçen sezon görüldü.",
+      "tags": [
+        "star",
+        "cursed",
+        "flawed"
+      ]
+    },
+    {
+      "id": "taraftar-grubu",
+      "name": "90 Dakika Susmayan 50.000 Taraftar",
+      "emoji": "🏟️",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Rakibin dizlerini titreten 12. adam gücü.",
+      "tags": [
+        "support",
+        "atmosphere"
+      ]
+    },
+    {
+      "id": "frikik-ustasi",
+      "name": "35 Metreden Füze Yollayan Frikikçi",
+      "emoji": "🚀",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Baraj kurulduğunda kaleci sadece dua eder.",
+      "tags": [
+        "attack",
+        "midfield"
+      ]
+    },
+    {
+      "id": "hizli-kanat",
+      "name": "F1 Gibi Hızlı Ama Ortası Dağa Giden Kanat",
+      "emoji": "💨",
+      "basePoints": 16,
+      "rarity": "common",
+      "difficulty": "easy",
+      "description": "3 kişiyi çalımlar, sonra topu otoparka yollar.",
+      "tags": [
+        "attack",
+        "funny",
+        "flawed"
+      ]
+    },
+    {
+      "id": "kendi-kalesi",
+      "name": "Kritik Maçlarda Kendi Kalesine Atan Bek",
+      "emoji": "🤦",
+      "basePoints": -6,
+      "rarity": "cursed",
+      "difficulty": "easy",
+      "description": "Rakip forvetten daha tehlikeli kafa vuruşları var.",
+      "tags": [
+        "cursed",
+        "defense",
+        "funny"
+      ]
+    },
+    {
+      "id": "genc-harika",
+      "name": "17 Yaşında Wonderkid Akademi Mücevheri",
+      "emoji": "🌟",
+      "basePoints": 20,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Sezon sonunda 100 milyon Euro'ya Avrupa'ya satılır.",
+      "tags": [
+        "star",
+        "smart"
+      ]
+    },
+    {
+      "id": "duvar-stoper",
+      "name": "Hava Topu Kaybetmeyen Kaptan Stoper",
+      "emoji": "🛡️",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Kornerlerde rakip ceza sahasında da gol koklar.",
+      "tags": [
+        "defense",
+        "reliable"
+      ]
+    },
+    {
+      "id": "cim-bakimcisi",
+      "name": "Patates Tarlası Gibi Stadyum Zemini",
+      "emoji": "🥔",
+      "basePoints": -4,
+      "rarity": "cursed",
+      "difficulty": "medium",
+      "description": "Tiki-taka oynayan rakipleri bozar ama senin oyuncunun da bileğini büker.",
+      "tags": [
+        "cursed",
+        "chaotic"
+      ]
+    },
+    {
+      "id": "sol-bek-asist",
+      "name": "Sezonda 18 Asist Yapan Hücumcu Sol Bek",
+      "emoji": "⚡",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Koridoru tek başına kapatır, her ortası adrese teslim.",
+      "tags": [
+        "defense",
+        "attack"
+      ]
+    },
+    {
+      "id": "joker-yedek",
+      "name": "80'de Girip Maç Çeviren Süper Yedek",
+      "emoji": "🃏",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "İlk 11'de sessiz ama son 10 dakikada durdurulamaz.",
+      "tags": [
+        "attack",
+        "clutch"
+      ]
+    },
+    {
+      "id": "libero-kaleci",
+      "name": "Orta Sahaya Kadar Çıkan Ayaklı Kaleci",
+      "emoji": "🦶",
+      "basePoints": 21,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Oyun kurulumu harika ama bazen 40 metreden aşırtma yer.",
+      "tags": [
+        "gk",
+        "risk",
+        "smart"
+      ]
+    },
+    {
+      "id": "duran-top-hoca",
+      "name": "Kornerden 25 Gol Çıkaran Duran Top Uzmanı",
+      "emoji": "📐",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Her köşe vuruşu rakip için penaltı kadar tehlikeli.",
+      "tags": [
+        "coach",
+        "smart"
+      ]
+    },
+    {
+      "id": "sag-bek-motor",
+      "name": "90 Dakika Yorulmayan İki Yönlü Sağ Bek",
+      "emoji": "🔋",
+      "basePoints": 21,
+      "rarity": "common",
+      "difficulty": "medium",
+      "description": "Hem savunmada kilit hem hücumda ekstra kanat.",
+      "tags": [
+        "defense",
+        "reliable"
+      ]
+    },
+    {
+      "id": "pivot-santrfor",
+      "name": "2 Metrelik Kafa Golü Makinesi Santrfor",
+      "emoji": "🗼",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "İki stoperi sırtında taşır, uzun topları pamuk gibi indirir.",
+      "tags": [
+        "attack",
+        "reliable"
+      ]
+    },
+    {
+      "id": "sahte-dokuz",
+      "name": "Stoperlerin Dengesini Bozan Sahte 9",
+      "emoji": "🎭",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Orta sahaya gelip boşluk açar, savunmayı şaşkına çevirir.",
+      "tags": [
+        "attack",
+        "smart"
+      ]
+    },
+    {
+      "id": "kutu-kutu-orta",
+      "name": "Hem Gol Atan Hem Top Çalan 8 Numara",
+      "emoji": "⚙️",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "Takımın kalbi; maçın temposunu metronom gibi yönetir.",
+      "tags": [
+        "midfield",
+        "reliable",
+        "legend"
+      ]
+    },
+    {
+      "id": "scout-ekibi",
+      "name": "Güney Amerika'dan 1 Milyona Yıldız Bulan Scout",
+      "emoji": "🔭",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Bütçe dostu transferlerle kulübü ihya eder.",
+      "tags": [
+        "smart",
+        "support"
+      ]
+    },
+    {
+      "id": "fizyo-ekip",
+      "name": "Sakatlığı Yarı Sürede İyileştiren Sağlık Ekibi",
+      "emoji": "🏥",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Yoğun fikstürde tüm kadroyu zımba gibi ayakta tutar.",
+      "tags": [
+        "support",
+        "reliable"
+      ]
+    },
+    {
+      "id": "penalti-canavari-gk",
+      "name": "Seri Penaltılarda 5'te 4 Kurtaran Kaleci",
+      "emoji": "🧲",
+      "basePoints": 24,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Kupa finallerinin gerçek kilit ismi.",
+      "tags": [
+        "gk",
+        "clutch"
+      ]
+    },
+    {
+      "id": "derbi-golcusu",
+      "name": "Sadece Büyük Maçlarda Coşan Kanat",
+      "emoji": "🔥",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Küçük maçta uyur, final gecesi Ballon d'Or performansı verir.",
+      "tags": [
+        "attack",
+        "clutch"
+      ]
+    },
+    {
+      "id": "press-canavari",
+      "name": "Ön Alanda Rakibe Nefes Aldırmayan Pres Makinesi",
+      "emoji": "🐺",
+      "basePoints": 21,
+      "rarity": "common",
+      "difficulty": "medium",
+      "description": "Rakip kaleciye pas atmayı kabus haline getirir.",
+      "tags": [
+        "midfield",
+        "attack"
+      ]
+    },
+    {
+      "id": "uzun-tac-uzmani",
+      "name": "Taç Atışını Korner Gibi Kullanan Bek",
+      "emoji": "💪",
+      "basePoints": 18,
+      "rarity": "common",
+      "difficulty": "medium",
+      "description": "Topu havluyla kurulayıp altı pasa füze gibi yollar.",
+      "tags": [
+        "defense",
+        "funny"
+      ]
+    },
+    {
+      "id": "kaptan-lider",
+      "name": "Soyunma Odasında Dağları Deviren Efsane Kaptan",
+      "emoji": "©️",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "3-0 gerideyken devre arası konuşmasıyla maçı 4-3'e çevirir.",
+      "tags": [
+        "support",
+        "legend",
+        "clutch"
+      ]
+    },
+    {
+      "id": "ters-ayak-kanat",
+      "name": "İçe Kat Edip Uzak Köşeye Plase Bırakan Yıldız",
+      "emoji": "🎯",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Herkes ne yapacağını bilir ama kimse engelleyemez.",
+      "tags": [
+        "attack",
+        "star"
+      ]
+    },
+    {
+      "id": "transfer-calimi",
+      "name": "Son Gün Rakibin Elinden Kapılan Süper Yıldız",
+      "emoji": "✍️",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Sadece sahada değil sosyal medyada da moral üstünlüğü verir.",
+      "tags": [
+        "star",
+        "atmosphere"
+      ]
+    },
+    {
+      "id": "taktik-analist",
+      "name": "Yapay Zekalı Rakip Analiz Ekibi",
+      "emoji": "📊",
+      "basePoints": 21,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Rakip forvetin penaltıyı hangi köşeye atacağını %92 bilir.",
+      "tags": [
+        "smart",
+        "coach"
+      ]
+    },
+    {
+      "id": "ofsayt-abonesi",
+      "name": "Maç Başına 9 Kez Ofsayta Düşen Forvet",
+      "emoji": "🚩",
+      "basePoints": -3,
+      "rarity": "cursed",
+      "difficulty": "medium",
+      "description": "Yan hakem kol kası yaptı, gol sevinci hep yarım kaldı.",
+      "tags": [
+        "cursed",
+        "attack",
+        "funny"
+      ]
+    },
+    {
+      "id": "ego-savasi",
+      "name": "Frikik İçin Sahada Kavga Eden İki Yıldız",
+      "emoji": "💢",
+      "basePoints": -5,
+      "rarity": "cursed",
+      "difficulty": "hard",
+      "description": "İkisi de topu vermez, sonunda baraja vururlar.",
+      "tags": [
+        "cursed",
+        "chaotic",
+        "star"
+      ]
+    },
+    {
+      "id": "baskan-mudahale",
+      "name": "Devre Arası İlk 11'i Değiştiren Kulüp Başkanı",
+      "emoji": "👔",
+      "basePoints": -7,
+      "rarity": "cursed",
+      "difficulty": "hard",
+      "description": "Teknik direktörün taktik tahtasını tribünden yönetir.",
+      "tags": [
+        "cursed",
+        "chaotic"
+      ]
+    },
+    {
+      "id": "gece-kulubu-star",
+      "name": "Maçtan Önceki Gece Partide Yakalanan 10 Numara",
+      "emoji": "🪩",
+      "basePoints": 8,
+      "rarity": "cursed",
+      "difficulty": "hard",
+      "description": "Yetenek 100, disiplin 5; bazen uykulu haliyle bile hat-trick yapar.",
+      "tags": [
+        "star",
+        "risk",
+        "funny"
+      ]
+    },
+    {
+      "id": "altyapi-fabrikasi",
+      "name": "La Masia Seviyesinde Gençlik Akademisi",
+      "emoji": "🏫",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Her sezon A takıma iki dünya yıldızı çıkarır.",
+      "tags": [
+        "smart",
+        "support",
+        "legend"
+      ]
+    },
+    {
+      "id": "karli-deplasman",
+      "name": "Sivas Kışı Gibi Dondurucu Ev Sahası Avantajı",
+      "emoji": "🌨️",
+      "basePoints": 19,
+      "rarity": "common",
+      "difficulty": "medium",
+      "description": "Sıcak iklimden gelen rakipler ısınmaya çıkınca teslim olur.",
+      "tags": [
+        "atmosphere",
+        "funny"
+      ]
+    },
+    {
+      "id": "top-calan-stoper",
+      "name": "Kayarak Müdahalede Hata Yapmayan İtalyan Stoper",
+      "emoji": "🧱",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Savunmayı bir sanat formuna dönüştüren soğukkanlı duvar.",
+      "tags": [
+        "defense",
+        "legend"
+      ]
+    },
+    {
+      "id": "altin-eldiven-yedek",
+      "name": "As Kaleci Sakatlanınca Efsaneleşen Yedek Eldiven",
+      "emoji": "🧤",
+      "basePoints": 19,
+      "rarity": "common",
+      "difficulty": "hard",
+      "description": "Sırasını sessizce bekler, şans gelince devleşir.",
+      "tags": [
+        "gk",
+        "reliable"
+      ]
+    }
+  ]
+}

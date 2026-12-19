@@ -1,0 +1,569 @@
+{
+  "id": "bilim-laboratuvari",
+  "name": "Çılgın Bilim Laboratuvarı & İcatlar",
+  "emoji": "🔬",
+  "difficulty": "hard",
+  "color": "from-cyan-500 to-teal-700",
+  "tagline": "Nobel Ödülü mü kazanacaksın, yoksa laboratuvarı mı havaya uçuracaksın?",
+  "judgePersona": "Saçları elektrikten dikilmiş, Nobel takıntılı ama esprili bir baş bilim insanı",
+  "items": [
+    {
+      "id": "zaman-makinesi-mini",
+      "name": "Yalnızca 1 Gün Geriye Giden Zaman Makinesi",
+      "emoji": "⏳",
+      "basePoints": 28,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Hatalı kararları düzeltmek için tarihin en büyük icadı.",
+      "tags": [
+        "physics",
+        "invention",
+        "legend"
+      ]
+    },
+    {
+      "id": "kuantum-bilgisayar",
+      "name": "Mutlak Sıfırda Çalışan Kuantum Bilgisayar",
+      "emoji": "💻",
+      "basePoints": 29,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Süper bilgisayarların 10.000 yılda çözdüğünü 3 saniyede bitirir.",
+      "tags": [
+        "physics",
+        "tech",
+        "legend"
+      ]
+    },
+    {
+      "id": "gorunmezlik-pelerini",
+      "name": "Işığı Büken Metamateryal Görünmezlik Örtüsü",
+      "emoji": "🧥",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Optik fiziğin zaferi; artık saklambaçta yenilmezsin.",
+      "tags": [
+        "physics",
+        "invention"
+      ]
+    },
+    {
+      "id": "yapay-fotosentez",
+      "name": "Karbondioksiti Temiz Yakıta Çeviren Yaprak",
+      "emoji": "🍃",
+      "basePoints": 27,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "İklim krizini tek hamlede çözen yeşil kimya mucizesi.",
+      "tags": [
+        "chemistry",
+        "bio",
+        "legend"
+      ]
+    },
+    {
+      "id": "nano-doktor",
+      "name": "Damarda Yüzüp Hücre Onaran Nanorobotlar",
+      "emoji": "💉",
+      "basePoints": 28,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Tıp tarihini baştan yazan mikroskobik cerrahlar.",
+      "tags": [
+        "bio",
+        "tech",
+        "legend"
+      ]
+    },
+    {
+      "id": "ucan-kaykay",
+      "name": "Oda Sıcaklığı Süper İletken Uçan Kaykay",
+      "emoji": "🛹",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "1980'lerden beri beklenen manyetik süzülme nihayet gerçek!",
+      "tags": [
+        "physics",
+        "invention",
+        "funny"
+      ]
+    },
+    {
+      "id": "dev-teleskop",
+      "name": "Uzayın İlk Işığını Gören Kızılötesi Teleskop",
+      "emoji": "🔭",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "13 milyar yıl öncesinin fotoğrafını net şekilde çeker.",
+      "tags": [
+        "space",
+        "physics"
+      ]
+    },
+    {
+      "id": "crispr-duzenleyici",
+      "name": "Genetik Hastalıkları Silen DNA Makası",
+      "emoji": "🧬",
+      "basePoints": 27,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Yaşamın kaynak kodunu hatasız düzenleyen biyoteknoloji.",
+      "tags": [
+        "bio",
+        "legend"
+      ]
+    },
+    {
+      "id": "akilli-beyin-arayuzu",
+      "name": "Düşünceyle Bilgisayar Yöneten Nöro Çip",
+      "emoji": "🧠",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Klavye kullanmadan saniyede 200 kelime yazma gücü.",
+      "tags": [
+        "bio",
+        "tech"
+      ]
+    },
+    {
+      "id": "hologram-tahta",
+      "name": "Havada 3D Molekül Çizen Hologram Masası",
+      "emoji": "🔮",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Bilimkurgu filmlerinden fırlamış laboratuvar masası.",
+      "tags": [
+        "tech",
+        "chemistry"
+      ]
+    },
+    {
+      "id": "elektron-mikroskobu",
+      "name": "Atomları Tek Tek Gösteren Dev Mikroskop",
+      "emoji": "🔬",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "easy",
+      "description": "Görünmez dünyayı kristal netliğinde açığa çıkarır.",
+      "tags": [
+        "physics",
+        "bio"
+      ]
+    },
+    {
+      "id": "grafen-batarya",
+      "name": "10 Saniyede Dolup 1 Ay Giden Grafen Pil",
+      "emoji": "🔋",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "easy",
+      "description": "Şarj aleti taşıma çağını sonsuza dek kapatır.",
+      "tags": [
+        "chemistry",
+        "tech"
+      ]
+    },
+    {
+      "id": "patlayan-deney-tupu",
+      "name": "Yanlış Karıştırılan Mor Köpüklü Deney Tüpü",
+      "emoji": "💥",
+      "basePoints": -7,
+      "rarity": "cursed",
+      "difficulty": "easy",
+      "description": "Laboratuvarın tavanı artık parlak mor ve biraz dumanlı.",
+      "tags": [
+        "cursed",
+        "chemistry",
+        "funny"
+      ]
+    },
+    {
+      "id": "kacan-kobay",
+      "name": "Zekası 3 Katına Çıkan Kaçak Lab Faresi",
+      "emoji": "🐁",
+      "basePoints": -5,
+      "rarity": "cursed",
+      "difficulty": "easy",
+      "description": "Senin makaleni eleştirip düzeltme notu bırakmış.",
+      "tags": [
+        "cursed",
+        "bio",
+        "funny"
+      ]
+    },
+    {
+      "id": "parcacik-hizlandirici",
+      "name": "Masaüstü Mini Parçacık Hızlandırıcı",
+      "emoji": "⚛️",
+      "basePoints": 27,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "Yeni temel parçacıkları kahve molasında keşfet.",
+      "tags": [
+        "physics",
+        "legend"
+      ]
+    },
+    {
+      "id": "yapay-organ-yazici",
+      "name": "Canlı Doku Basan 3D Biyoyazıcı",
+      "emoji": "🫀",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "Organ nakli bekleme listelerini tarihe gömen devrim.",
+      "tags": [
+        "bio",
+        "invention"
+      ]
+    },
+    {
+      "id": "ses-cevirici",
+      "name": "Hayvan Seslerini Türkçeye Çeviren Cihaz",
+      "emoji": "🐕",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Kedinin aslında sadece mama değil evin tapusunu istediğini öğrendin.",
+      "tags": [
+        "tech",
+        "bio",
+        "funny"
+      ]
+    },
+    {
+      "id": "hava-durumu-makinesi",
+      "name": "Kurak Topraklara Yağmur İndiren Bulut Tohumlayıcı",
+      "emoji": "🌦️",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Tarımı ve ormanları kurtaran atmosfer mühendisliği.",
+      "tags": [
+        "chemistry",
+        "invention"
+      ]
+    },
+    {
+      "id": "kendini-onaran-beton",
+      "name": "Çatlayınca Kendini Kapatan Bakterili Beton",
+      "emoji": "🧱",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Depreme dayanıklı, asırlarca sağlam kalan akıllı yapı malzemesi.",
+      "tags": [
+        "bio",
+        "chemistry"
+      ]
+    },
+    {
+      "id": "plastik-yiyen-enzim",
+      "name": "Okyanuslardaki Plastiği 24 Saatte Eriten Enzim",
+      "emoji": "🌊",
+      "basePoints": 27,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "Gezegeni plastik kirliliğinden temizleyen biyolojik kahraman.",
+      "tags": [
+        "bio",
+        "chemistry",
+        "legend"
+      ]
+    },
+    {
+      "id": "lazer-kesici-hassas",
+      "name": "Saç Telinin Binde Birini İşleyen Femtosaniye Lazer",
+      "emoji": "⚡",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Hem göz ameliyatında hem mikroçip üretiminde kusursuz.",
+      "tags": [
+        "physics",
+        "tech"
+      ]
+    },
+    {
+      "id": "sivi-azot-tanki",
+      "name": "Eksi 196 Derece Sıvı Azot ve Dondurma Şovu",
+      "emoji": "🧊",
+      "basePoints": 19,
+      "rarity": "common",
+      "difficulty": "medium",
+      "description": "Örnekleri dondurur, mola saatinde 5 saniyede dondurma yapar.",
+      "tags": [
+        "chemistry",
+        "funny"
+      ]
+    },
+    {
+      "id": "anti-yercekimi-bot",
+      "name": "Ağırlığı %80 Azaltan Dış İskelet Kıyafeti",
+      "emoji": "🦾",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Tek elle 200 kiloluk ekipmanı tüy gibi taşırsın.",
+      "tags": [
+        "tech",
+        "invention"
+      ]
+    },
+    {
+      "id": "derin-deniz-denizaltisi",
+      "name": "Mariana Çukuru'na İnen Titanyum Araştırma Aracı",
+      "emoji": "🌊",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "medium",
+      "description": "Dünyanın en gizemli ve keşfedilmemiş noktasına yolculuk.",
+      "tags": [
+        "space",
+        "invention"
+      ]
+    },
+    {
+      "id": "nobel-komitesi-daveti",
+      "name": "Stockholm'den Gelen Gizemli Telefon",
+      "emoji": "🏅",
+      "basePoints": 28,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "Yıllarca uykusuz kalmanın en görkemli ödülü.",
+      "tags": [
+        "legend",
+        "physics"
+      ]
+    },
+    {
+      "id": "uyku-suresi-kisaltici",
+      "name": "2 Saat Uykuyu 8 Saat Gibi Yapan Dalga Başlığı",
+      "emoji": "😴",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "medium",
+      "description": "Güne 6 ekstra verimli saat kazandıran nörobilim harikası.",
+      "tags": [
+        "bio",
+        "invention"
+      ]
+    },
+    {
+      "id": "hatali-birim",
+      "name": "Metre Yerine İnç Kullanan Hesaplama Hatası",
+      "emoji": "📏",
+      "basePoints": -8,
+      "rarity": "cursed",
+      "difficulty": "medium",
+      "description": "200 milyon dolarlık sonda yanlış yörüngeye uçtu.",
+      "tags": [
+        "cursed",
+        "space",
+        "funny"
+      ]
+    },
+    {
+      "id": "kesilen-fon",
+      "name": "Proje Yarısındayken İptal Edilen Araştırma Bursu",
+      "emoji": "💸",
+      "basePoints": -6,
+      "rarity": "cursed",
+      "difficulty": "medium",
+      "description": "Bütçe bitti, deneylere artık mutfak malzemeleriyle devam.",
+      "tags": [
+        "cursed",
+        "funny"
+      ]
+    },
+    {
+      "id": "karanlik-madde-dedektor",
+      "name": "Evrenin %85'ini Çözen Karanlık Madde Sensörü",
+      "emoji": "🌌",
+      "basePoints": 29,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Fizik kitaplarının hepsini baştan yazdıran keşif.",
+      "tags": [
+        "physics",
+        "space",
+        "legend"
+      ]
+    },
+    {
+      "id": "termoelektrik-kumas",
+      "name": "Vücut Isısından Telefon Şarj Eden Akıllı Kumaş",
+      "emoji": "👕",
+      "basePoints": 21,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Yürürken kendi elektriğini üreten giyilebilir teknoloji.",
+      "tags": [
+        "chemistry",
+        "tech"
+      ]
+    },
+    {
+      "id": "hafiza-yedekleyici",
+      "name": "Anıları Kristale Kaydeden Optik Depolama",
+      "emoji": "💎",
+      "basePoints": 25,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Bir santimetreküp camda 360 terabayt veri milyar yıl saklanır.",
+      "tags": [
+        "physics",
+        "tech"
+      ]
+    },
+    {
+      "id": "sentetik-kan",
+      "name": "Her Kan Grubuna Uyan Yapay Oksijen Taşıyıcı",
+      "emoji": "🩸",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Acil servislerde milyonlarca hayat kurtaran buluş.",
+      "tags": [
+        "bio",
+        "chemistry"
+      ]
+    },
+    {
+      "id": "aerogel-yalitim",
+      "name": "%99.8 Hava Olan Donmuş Duman Aerogel",
+      "emoji": "☁️",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Altında alev yanarken üstündeki çiçeği yakmayan mucize madde.",
+      "tags": [
+        "chemistry",
+        "physics"
+      ]
+    },
+    {
+      "id": "ses-levitasyon",
+      "name": "Ses Dalgalarıyla Nesne Kaldıran Akustik Kıskaç",
+      "emoji": "🔊",
+      "basePoints": 22,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Hiç dokunmadan hassas kimyasalları havada birleştirir.",
+      "tags": [
+        "physics",
+        "invention"
+      ]
+    },
+    {
+      "id": "yapay-burun",
+      "name": "Nefesten Hastalık Teşhis Eden Elektronik Burun",
+      "emoji": "👃",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Saniyeler içinde erken teşhis koyan kimyasal sensör.",
+      "tags": [
+        "bio",
+        "tech"
+      ]
+    },
+    {
+      "id": "biyoluminisans-agac",
+      "name": "Gece Sokak Lambası Gibi Parlayan Ağaçlar",
+      "emoji": "🌳",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Elektrik harcamadan şehirleri aydınlatan genetik tasarım.",
+      "tags": [
+        "bio",
+        "invention"
+      ]
+    },
+    {
+      "id": "antimadde-tuzagi",
+      "name": "Manyetik Şişede Saklanan 1 Nanogram Antimadde",
+      "emoji": "☢️",
+      "basePoints": 28,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Elektrik kesilmezse galaksinin en güçlü enerji kaynağı.",
+      "tags": [
+        "physics",
+        "space",
+        "risk"
+      ]
+    },
+    {
+      "id": "hakem-reddi",
+      "name": "3 Yıllık Makaleye Gelen Sert Hakem Reddi",
+      "emoji": "📝",
+      "basePoints": -5,
+      "rarity": "cursed",
+      "difficulty": "hard",
+      "description": "Hakem 2, başlık dahil her satırı eleştirdi.",
+      "tags": [
+        "cursed",
+        "funny"
+      ]
+    },
+    {
+      "id": "kayip-not-defteri",
+      "name": "Üzerine Kahve Dökülmüş Tek Formül Defteri",
+      "emoji": "☕",
+      "basePoints": -6,
+      "rarity": "cursed",
+      "difficulty": "hard",
+      "description": "Yüzyılın formülü artık latte sanatı gibi görünüyor.",
+      "tags": [
+        "cursed",
+        "chemistry"
+      ]
+    },
+    {
+      "id": "robotik-asistan",
+      "name": "7/24 Pipetleme Yapan Hata Yapmaz Lab Robotu",
+      "emoji": "🤖",
+      "basePoints": 23,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "Sen uyurken 5000 deneyi milimetrik doğrulukla tamamlar.",
+      "tags": [
+        "tech",
+        "bio"
+      ]
+    },
+    {
+      "id": "kristal-zaman-saati",
+      "name": "Evrenin Yaşında 1 Saniye Şaşmayan Atom Saati",
+      "emoji": "🕰️",
+      "basePoints": 24,
+      "rarity": "rare",
+      "difficulty": "hard",
+      "description": "GPS ve uzay navigasyonunun kusursuz kalbi.",
+      "tags": [
+        "physics",
+        "space"
+      ]
+    },
+    {
+      "id": "karbon-yakalayici",
+      "name": "Havadan Elmas Üreten Karbon Dönüştürücü",
+      "emoji": "💍",
+      "basePoints": 26,
+      "rarity": "epic",
+      "difficulty": "hard",
+      "description": "Hem dünyayı temizler hem laboratuvarın bütçesini kendi çıkarır.",
+      "tags": [
+        "chemistry",
+        "invention"
+      ]
+    }
+  ]
+}
