@@ -1,0 +1,158 @@
+:root {
+  --bg-deep: #0b0d1c;
+  --bg-card: #151934;
+  --accent-gold: #facc15;
+  --accent-pink: #ec4899;
+  --accent-cyan: #22d3ee;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-deep);
+  background-image:
+    radial-gradient(circle at 15% 15%, rgba(236, 72, 153, 0.16), transparent 35%),
+    radial-gradient(circle at 85% 20%, rgba(34, 211, 238, 0.14), transparent 35%),
+    radial-gradient(circle at 50% 90%, rgba(139, 92, 246, 0.18), transparent 45%);
+  color: #f8fafc;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.font-display {
+  font-family: 'Fredoka', 'Plus Jakarta Sans', sans-serif;
+}
+
+/* Jackbox tarzı kalın çizgili parti butonları */
+.party-btn {
+  transition: transform 0.12s ease, box-shadow 0.12s ease, filter 0.12s ease;
+  box-shadow: 0 5px 0 rgba(0, 0, 0, 0.45);
+}
+
+.party-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  filter: brightness(1.07);
+  box-shadow: 0 7px 0 rgba(0, 0, 0, 0.45);
+}
+
+.party-btn:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow: 0 2px 0 rgba(0, 0, 0, 0.45);
+}
+
+.party-btn:disabled {
+  opacity: 0.42;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+/* Kart nadirlik çerçeveleri */
+.rarity-epic {
+  border-color: #facc15;
+  box-shadow: 0 0 32px rgba(250, 204, 21, 0.28);
+}
+
+.rarity-rare {
+  border-color: #38bdf8;
+  box-shadow: 0 0 26px rgba(56, 189, 248, 0.24);
+}
+
+.rarity-common {
+  border-color: #64748b;
+  box-shadow: 0 0 18px rgba(100, 116, 139, 0.18);
+}
+
+.rarity-cursed {
+  border-color: #ef4444;
+  box-shadow: 0 0 30px rgba(239, 68, 68, 0.32);
+}
+
+.rarity-mystery {
+  border-color: #c084fc;
+  box-shadow: 0 0 36px rgba(192, 132, 252, 0.45);
+  animation: mysteryPulse 1.8s ease-in-out infinite;
+}
+
+@keyframes mysteryPulse {
+  0%, 100% { transform: scale(1); box-shadow: 0 0 24px rgba(192, 132, 252, 0.35); }
+  50% { transform: scale(1.015); box-shadow: 0 0 46px rgba(236, 72, 153, 0.55); }
+}
+
+/* Son 3 saniye gerilim animasyonu */
+.timer-urgent {
+  animation: urgentPulse 0.45s ease-in-out infinite;
+}
+
+@keyframes urgentPulse {
+  0%, 100% { transform: scale(1); color: #f87171; }
+  50% { transform: scale(1.16); color: #ef4444; }
+}
+
+/* Çekiç vurma animasyonu */
+.gavel-hit {
+  animation: gavelSwing 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes gavelSwing {
+  0% { transform: rotate(-35deg) scale(1.25); }
+  50% { transform: rotate(22deg) scale(0.95); }
+  100% { transform: rotate(0deg) scale(1); }
+}
+
+/* Yeni teklif flaşı */
+.bid-pop {
+  animation: bidPop 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@keyframes bidPop {
+  0% { transform: scale(0.85); }
+  60% { transform: scale(1.12); }
+  100% { transform: scale(1); }
+}
+
+/* Uçan emoji tepkileri */
+.floating-emoji {
+  position: fixed;
+  bottom: 70px;
+  pointer-events: none;
+  z-index: 60;
+  animation: floatUp 2.4s ease-out forwards;
+  user-select: none;
+}
+
+@keyframes floatUp {
+  0% { opacity: 0; transform: translateY(0) scale(0.6) rotate(-8deg); }
+  15% { opacity: 1; transform: translateY(-40px) scale(1.15) rotate(8deg); }
+  100% { opacity: 0; transform: translateY(-340px) scale(1.35) rotate(-12deg); }
+}
+
+/* AI Jüri tarama çubuğu */
+.ai-scanner {
+  background: linear-gradient(90deg, transparent, #22d3ee, #ec4899, #facc15, transparent);
+  background-size: 200% 100%;
+  animation: scanSlide 1.6s linear infinite;
+}
+
+@keyframes scanSlide {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* Özel kaydırma çubuğu */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.5);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.35);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.55);
+}

@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🔨 20 Dolar Oyunu — Online Açık Artırma & AI Jüri</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body class="antialiased selection:bg-pink-500 selection:text-white">
+  <!-- Konfeti Canvas -->
+  <canvas id="confetti-canvas" class="fixed inset-0 pointer-events-none z-50"></canvas>
+
+  <!-- Toast Bildirimleri -->
+  <div id="toast-container" class="fixed top-4 right-4 z-50 flex flex-col gap-2 max-w-xs w-full pointer-events-none"></div>
+
+  <!-- Üst Sabit Ses Kontrolü & Bağlantı Durumu -->
+  <div class="fixed top-3 left-3 z-40 flex items-center gap-2">
+    <button id="btn-sound-toggle" title="Sesi Aç/Kapat"
+      class="bg-slate-900/85 hover:bg-slate-800 border border-slate-700 text-slate-200 rounded-full w-10 h-10 flex items-center justify-center shadow-lg backdrop-blur">
+      🔊
+    </button>
+    <span id="conn-badge"
+      class="px-3 py-1.5 rounded-full text-xs font-bold bg-slate-900/85 border border-slate-700 text-amber-300 shadow-lg backdrop-blur">
+      🟡 Bağlanıyor...
+    </span>
+  </div>
+
+  <div class="max-w-7xl mx-auto px-4 py-6 md:py-8">
+
+    <!-- ==================== 1. GİRİŞ EKRANI ==================== -->
+    <section id="screen-home" class="max-w-xl mx-auto mt-4 md:mt-10">
+      <div class="text-center mb-8">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-pink-500/15 border border-pink-400/40 text-pink-300 text-xs font-bold uppercase tracking-wider mb-4">
+          <span>⚡ Online Multiplayer</span>
+          <span>•</span>
+          <span>🤖 AI Jüri</span>
+        </div>
+        <h1 class="font-display text-5xl md:text-6xl font-bold tracking-tight bg-gradient-to-r from-yellow-300 via-pink-400 to-cyan-300 bg-clip-text text-transparent drop-shadow">
+          🔨 20 Dolar Oyunu
+        </h1>
+        <p class="text-slate-300 mt-3 text-base md:text-lg">
+          Bütçeni akıllıca bas, sürpriz kutularda risk al, finalde <strong>Yapay Zeka Jürisini</strong> güldür ve şampiyon ol!
+        </p>
+      </div>
+
+      <div class="bg-[#151934]/90 border-2 border-indigo-500/30 rounded-3xl p-6 md:p-8 shadow-2xl backdrop-blur">
+        <!-- Rumuz -->
+        <div class="mb-5">
+          <label class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Oyuncu Rumuzu</label>
+          <input id="input-name" type="text" maxlength="18" placeholder="Örn: GurmeAhmet"
+            class="w-full px-4 py-3.5 rounded-2xl bg-slate-900/90 border-2 border-slate-700 focus:border-cyan-400 focus:outline-none text-lg font-bold text-white placeholder-slate-500" />
+        </div>
+
+        <!-- Avatar Seçimi -->
+        <div class="mb-6">
+          <label class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Avatarını Seç</label>
+          <div id="avatar-picker" class="grid grid-cols-6 gap-2"></div>
+        </div>
+
+        <!-- Oda Kur / Katıl -->
+        <div class="space-y-4">
+          <button id="btn-create-room"
+            class="party-btn w-full py-4 rounded-2xl bg-gradient-to-r from-yellow-400 to-amber-500 text-slate-950 font-display font-bold text-xl tracking-wide">
+            🚀 YENİ ODA KUR
+          </button>
+
+          <div class="relative flex items-center py-1">
+            <div class="flex-grow border-t border-slate-700"></div>
+            <span class="flex-shrink mx-3 text-xs font-bold uppercase text-slate-500">veya koda katıl</span>
+            <div class="flex-grow border-t border-slate-700"></div>
+          </div>
+
+          <div class="flex gap-2">
+            <input id="input-room-code" type="text" maxlength="6" placeholder="ODA KODU"
+              class="flex-1 px-4 py-3.5 rounded-2xl bg-slate-900/90 border-2 border-slate-700 focus:border-pink-400 focus:outline-none text-center font-display text-xl font-bold uppercase tracking-widest text-white placeholder-slate-500" />
+            <button id="btn-join-room"
+              class="party-btn px-6 py-3.5 rounded-2xl bg-gradient-to-r from-pink-500 to-violet-600 text-white font-display font-bold text-lg">
+              KATIL
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <p class="text-center text-xs text-slate-500 mt-5">
+        Tek başına mı denemek istiyorsun? Oda kurup lobiye <strong>AI Bot Rakip</strong> ekleyerek anında oynayabilirsin!
+      </p>
+    </section>
+
+    <!-- ==================== 2. LOBİ EKRANI ==================== -->
+    <section id="screen-lobby" class="hidden">
+      <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-cyan-400">Oyun Lobisi</span>
+          <h2 class="font-display text-3xl md:text-4xl font-bold text-white">Açık Artırma Hazırlığı</h2>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <button id="btn-copy-code"
+            class="party-btn flex items-center gap-3 px-5 py-3 rounded-2xl bg-slate-900 border-2 border-yellow-400/60 hover:border-yellow-300">
+            <span class="text-xs uppercase font-bold text-slate-400">Oda Kodu:</span>
+            <span id="lobby-room-code" class="font-display text-2xl font-bold tracking-widest text-yellow-300">-----</span>
+            <span class="text-sm">📋</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- Sol: Oyuncular + Sohbet -->
+        <div class="lg:col-span-4 space-y-5">
+          <div class="bg-[#151934]/90 border-2 border-indigo-500/30 rounded-3xl p-5">
+            <div class="flex items-center justify-between mb-4">
+              <h3 class="font-display text-xl font-bold">👥 Oyuncular (<span id="lobby-player-count">0</span>/10)</h3>
+              <button id="btn-add-bot"
+                class="hidden text-xs font-bold px-3 py-1.5 rounded-xl bg-cyan-500/20 hover:bg-cyan-500/30 border border-cyan-400/50 text-cyan-200">
+                + 🤖 Bot Ekle
+              </button>
+            </div>
+            <div id="lobby-players" class="space-y-2.5"></div>
+          </div>
+
+          <!-- Lobi Sohbet -->
+          <div class="bg-[#151934]/90 border-2 border-indigo-500/30 rounded-3xl p-5">
+            <h3 class="font-display text-lg font-bold mb-3">💬 Oda Sohbeti</h3>
+            <div id="lobby-chat-log" class="h-44 overflow-y-auto space-y-1.5 text-sm mb-3 pr-1"></div>
+            <form id="lobby-chat-form" class="flex gap-2">
+              <input id="lobby-chat-input" type="text" maxlength="160" placeholder="Mesaj yaz..."
+                class="flex-1 px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-sm focus:border-cyan-400 focus:outline-none" />
+              <button type="submit" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-sm font-bold">Gönder</button>
+            </form>
+          </div>
+        </div>
+
+        <!-- Sağ: Kategori ve Oda Ayarları -->
+        <div class="lg:col-span-8 space-y-5">
+          <div class="bg-[#151934]/90 border-2 border-indigo-500/30 rounded-3xl p-5 md:p-6">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+              <h3 id="category-heading" class="font-display text-xl font-bold">🎯 Kategori Seçimi</h3>
+              <div class="flex items-center gap-2">
+                <button id="btn-random-category" type="button"
+                  class="hidden text-xs font-bold px-3 py-1.5 rounded-xl bg-pink-500/20 hover:bg-pink-500/30 border border-pink-400/50 text-pink-200">
+                  🎲 Rastgele Kategori
+                </button>
+                <span id="host-only-badge" class="text-xs px-3 py-1 rounded-full bg-slate-800 text-slate-400 font-semibold">Sadece Oda Kurucusu Değiştirebilir</span>
+              </div>
+            </div>
+            <div id="category-grid" class="grid grid-cols-2 sm:grid-cols-3 gap-3 max-h-80 overflow-y-auto pr-1"></div>
+          </div>
+
+          <div class="bg-[#151934]/90 border-2 border-indigo-500/30 rounded-3xl p-5 md:p-6">
+            <h3 class="font-display text-xl font-bold mb-4">⚙️ Oda Kuralları</h3>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+              <div>
+                <label class="block text-xs font-bold text-slate-400 mb-1.5">Başlangıç Bütçesi</label>
+                <select id="setting-budget" class="w-full px-3 py-2.5 rounded-xl bg-slate-900 border border-slate-700 font-bold text-yellow-300">
+                  <option value="15">15 $</option>
+                  <option value="20" selected>20 $ (Klasik)</option>
+                  <option value="30">30 $</option>
+                  <option value="50">50 $</option>
+                  <option value="100">100 $</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-400 mb-1.5">Tur Süresi</label>
+                <select id="setting-duration" class="w-full px-3 py-2.5 rounded-xl bg-slate-900 border border-slate-700 font-bold text-cyan-300">
+                  <option value="6">6 Saniye (Hızlı)</option>
+                  <option value="8">8 Saniye</option>
+                  <option value="10" selected>10 Saniye</option>
+                  <option value="15">15 Saniye</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-400 mb-1.5">Kart Sayısı</label>
+                <select id="setting-cards" class="w-full px-3 py-2.5 rounded-xl bg-slate-900 border border-slate-700 font-bold text-white">
+                  <option value="10">10 Kart (Kısa)</option>
+                  <option value="12">12 Kart</option>
+                  <option value="15" selected>15 Kart (Klasik)</option>
+                  <option value="20">20 Kart (Uzun)</option>
+                  <option value="25">25 Kart (Maraton)</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-400 mb-1.5">Sürpriz Kutu</label>
+                <select id="setting-mystery" class="w-full px-3 py-2.5 rounded-xl bg-slate-900 border border-slate-700 font-bold text-purple-300">
+                  <option value="0">Yok</option>
+                  <option value="2">2 Kutu</option>
+                  <option value="3" selected>3 Kutu</option>
+                  <option value="5">5 Kutu (Kaos!)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="mt-5 flex flex-wrap items-center justify-between gap-4 pt-4 border-t border-slate-700/60">
+              <label class="flex items-center gap-3 cursor-pointer select-none">
+                <input id="setting-ai" type="checkbox" checked class="w-5 h-5 accent-pink-500 rounded" />
+                <div>
+                  <div class="font-bold text-sm text-white">🤖 Yapay Zeka (AI Judge) Değerlendirmesi</div>
+                  <div class="text-xs text-slate-400">Oyun sonunda esprili jüri eleştirisi, sinerji bonusu ve özel unvanlar</div>
+                </div>
+              </label>
+
+              <button id="btn-start-game"
+                class="hidden party-btn px-8 py-4 rounded-2xl bg-gradient-to-r from-emerald-400 to-teal-500 text-slate-950 font-display font-bold text-xl">
+                OYUNU BAŞLAT 🔨
+              </button>
+              <div id="waiting-host-msg" class="text-sm font-semibold text-amber-300">
+                ⏳ Oda kurucusunun oyunu başlatması bekleniyor...
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. AÇIK ARTIRMA EKRANI ==================== -->
+    <section id="screen-auction" class="hidden">
+      <!-- Üst Bilgi Barı -->
+      <div class="flex flex-wrap items-center justify-between gap-3 bg-[#151934]/90 border border-indigo-500/30 rounded-2xl px-4 py-3 mb-5">
+        <div class="flex items-center gap-3">
+          <span id="auction-cat-emoji" class="text-2xl">🥙</span>
+          <div>
+            <div id="auction-cat-name" class="font-display font-bold text-base md:text-lg leading-tight">Kategori</div>
+            <div class="text-xs text-slate-400">Oda: <span id="auction-room-code" class="font-bold text-slate-200"></span></div>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <div class="px-3.5 py-1.5 rounded-xl bg-slate-900 border border-slate-700 text-sm font-bold">
+            Kart <span id="auction-progress" class="text-cyan-300">1 / 15</span>
+          </div>
+          <div class="px-4 py-1.5 rounded-xl bg-yellow-400/15 border-2 border-yellow-400/60 text-yellow-300 font-display font-bold text-lg">
+            💰 Bütçen: <span id="my-budget">20</span>$
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+        <!-- Merkez: Açık Artırma Sahnesi -->
+        <div class="lg:col-span-8 space-y-4">
+          <!-- Zamanlayıcı Çubuğu -->
+          <div class="bg-[#151934]/90 border border-indigo-500/30 rounded-2xl p-4">
+            <div class="flex items-center justify-between mb-2">
+              <div class="flex items-center gap-2 text-sm font-bold text-slate-300">
+                <span id="gavel-icon" class="text-2xl inline-block">🔨</span>
+                <span id="auction-status-label">TEKLİFLER AÇIK!</span>
+              </div>
+              <div id="timer-text" class="font-display text-3xl font-bold text-cyan-300 tabular-nums">10.0s</div>
+            </div>
+            <div class="w-full h-3.5 bg-slate-900 rounded-full overflow-hidden">
+              <div id="timer-bar" class="h-full bg-gradient-to-r from-cyan-400 via-pink-500 to-yellow-400 transition-all duration-100 rounded-full" style="width: 100%"></div>
+            </div>
+          </div>
+
+          <!-- Kart Gösterimi -->
+          <div id="auction-card" class="relative bg-gradient-to-b from-[#1a2044] to-[#11152e] border-4 rounded-3xl p-6 md:p-8 text-center transition-all">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+              <div class="flex items-center gap-2">
+                <span id="card-rarity-badge" class="px-3 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider bg-slate-800 text-slate-200">Standart</span>
+                <span id="card-difficulty-badge" class="px-2.5 py-1 rounded-full text-xs font-extrabold bg-slate-800 text-slate-300">Orta</span>
+                <span id="card-source-cat" class="hidden px-2.5 py-1 rounded-full text-xs font-bold bg-indigo-500/20 border border-indigo-400/40 text-indigo-200"></span>
+              </div>
+              <span id="card-points-badge" class="px-3.5 py-1 rounded-full text-sm font-extrabold bg-emerald-500/20 border border-emerald-400/50 text-emerald-300">⭐ +20 Puan</span>
+            </div>
+
+            <div id="card-emoji" class="text-7xl md:text-8xl my-3 drop-shadow-lg select-none">🥩</div>
+            <h2 id="card-name" class="font-display text-2xl md:text-4xl font-bold text-white mb-2">Kart Adı</h2>
+            <p id="card-desc" class="text-slate-300 text-sm md:text-base max-w-xl mx-auto">Kart açıklaması burada görünür.</p>
+
+            <!-- En Yüksek Teklif Bandı -->
+            <div id="highest-bid-box" class="mt-6 inline-flex flex-wrap items-center justify-center gap-3 px-6 py-3 rounded-2xl bg-slate-950/80 border-2 border-yellow-400/50">
+              <span class="text-xs uppercase font-bold text-slate-400">En Yüksek Teklif:</span>
+              <span id="current-bid-amount" class="font-display text-3xl font-bold text-yellow-300">0$</span>
+              <span id="current-bidder-name" class="text-sm font-bold px-3 py-1 rounded-full bg-slate-800 text-slate-300">Henüz teklif yok</span>
+            </div>
+
+            <!-- Satış / Açılış Overlay -->
+            <div id="reveal-banner" class="hidden mt-5 p-4 rounded-2xl bg-emerald-500/20 border-2 border-emerald-400 text-emerald-100 font-display text-xl font-bold"></div>
+          </div>
+
+          <!-- Teklif Butonları (Mobil Dostu Büyük Butonlar) -->
+          <div id="bid-controls" class="bg-[#151934]/90 border-2 border-indigo-500/30 rounded-3xl p-4">
+            <div class="grid grid-cols-2 sm:grid-cols-5 gap-3">
+              <button id="btn-bid-1" class="party-btn py-4 rounded-2xl bg-gradient-to-b from-cyan-400 to-cyan-600 text-slate-950 font-display font-bold text-xl">
+                +1$
+                <div id="lbl-bid-1" class="text-xs font-sans font-extrabold opacity-80">1$</div>
+              </button>
+              <button id="btn-bid-2" class="party-btn py-4 rounded-2xl bg-gradient-to-b from-emerald-400 to-emerald-600 text-slate-950 font-display font-bold text-xl">
+                +2$
+                <div id="lbl-bid-2" class="text-xs font-sans font-extrabold opacity-80">2$</div>
+              </button>
+              <button id="btn-bid-5" class="party-btn py-4 rounded-2xl bg-gradient-to-b from-yellow-400 to-amber-500 text-slate-950 font-display font-bold text-xl">
+                +5$
+                <div id="lbl-bid-5" class="text-xs font-sans font-extrabold opacity-80">5$</div>
+              </button>
+              <button id="btn-bid-allin" class="party-btn py-4 rounded-2xl bg-gradient-to-b from-pink-500 to-rose-600 text-white font-display font-bold text-xl">
+                ALL-IN! 🔥
+                <div id="lbl-bid-allin" class="text-xs font-sans font-extrabold opacity-90">20$</div>
+              </button>
+              <button id="btn-pass" class="party-btn col-span-2 sm:col-span-1 py-4 rounded-2xl bg-slate-800 hover:bg-slate-700 border border-slate-600 text-slate-200 font-display font-bold text-lg">
+                <span id="lbl-pass-title">PAS GEÇ</span>
+                <div class="text-[11px] font-sans text-slate-400">Bu kartı sal</div>
+              </button>
+            </div>
+          </div>
+
+          <!-- Emoji Tepkileri -->
+          <div class="flex items-center justify-center gap-2 sm:gap-3">
+            <span class="text-xs font-bold uppercase text-slate-400 mr-1">Tepki:</span>
+            <button data-emoji="😂" class="reaction-btn party-btn text-2xl px-3.5 py-2 rounded-2xl bg-slate-800/90 border border-slate-700">😂</button>
+            <button data-emoji="🔥" class="reaction-btn party-btn text-2xl px-3.5 py-2 rounded-2xl bg-slate-800/90 border border-slate-700">🔥</button>
+            <button data-emoji="😱" class="reaction-btn party-btn text-2xl px-3.5 py-2 rounded-2xl bg-slate-800/90 border border-slate-700">😱</button>
+            <button data-emoji="💸" class="reaction-btn party-btn text-2xl px-3.5 py-2 rounded-2xl bg-slate-800/90 border border-slate-700">💸</button>
+            <button data-emoji="🔨" class="reaction-btn party-btn text-2xl px-3.5 py-2 rounded-2xl bg-slate-800/90 border border-slate-700">🔨</button>
+          </div>
+        </div>
+
+        <!-- Sağ Panel: Oyuncu Sepetleri & Canlı Sohbet -->
+        <div class="lg:col-span-4 space-y-4">
+          <div class="bg-[#151934]/90 border border-indigo-500/30 rounded-3xl p-4">
+            <h3 class="font-display text-lg font-bold mb-3">🛍️ Oyuncular & Sepetler</h3>
+            <div id="auction-players" class="space-y-2.5 max-h-72 overflow-y-auto pr-1"></div>
+          </div>
+
+          <div class="bg-[#151934]/90 border border-indigo-500/30 rounded-3xl p-4">
+            <h3 class="font-display text-lg font-bold mb-2">💬 Canlı Sohbet</h3>
+            <div id="auction-chat-log" class="h-44 overflow-y-auto space-y-1.5 text-sm mb-3 pr-1"></div>
+            <form id="auction-chat-form" class="flex gap-2">
+              <input id="auction-chat-input" type="text" maxlength="160" placeholder="Rakipleri kızdır..."
+                class="flex-1 px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-sm focus:border-pink-400 focus:outline-none" />
+              <button type="submit" class="px-4 py-2 rounded-xl bg-pink-600 hover:bg-pink-500 text-sm font-bold">Gönder</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. AI JÜRİ YÜKLENİYOR EKRANI ==================== -->
+    <section id="screen-judging" class="hidden max-w-2xl mx-auto text-center py-14">
+      <div class="bg-[#151934]/95 border-2 border-cyan-400/40 rounded-3xl p-8 md:p-12 shadow-2xl relative overflow-hidden">
+        <div class="ai-scanner h-1.5 w-full absolute top-0 left-0"></div>
+        <div class="text-7xl mb-5 animate-bounce">🤖⚖️</div>
+        <h2 class="font-display text-3xl md:text-4xl font-bold bg-gradient-to-r from-cyan-300 via-pink-400 to-yellow-300 bg-clip-text text-transparent">
+          Yapay Zeka Jüri Karar Veriyor...
+        </h2>
+        <p id="judging-subtitle" class="text-slate-300 mt-4 text-lg font-medium">
+          Sepetlerdeki gizli sinerjiler ve absürt seçimler inceleniyor...
+        </p>
+        <div class="mt-8 flex justify-center gap-3 text-3xl">
+          <span class="animate-pulse">🧐</span>
+          <span class="animate-pulse" style="animation-delay: 0.2s">📊</span>
+          <span class="animate-pulse" style="animation-delay: 0.4s">🏆</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. AI JÜRİ SONUÇ & PODYUM EKRANI ==================== -->
+    <section id="screen-results" class="hidden space-y-6">
+      <!-- Şampiyon & Jüri Gerekçeli Kararı -->
+      <div class="bg-gradient-to-br from-[#1b1f44] via-[#221742] to-[#151934] border-2 border-yellow-400/60 rounded-3xl p-6 md:p-8 shadow-2xl text-center relative overflow-hidden">
+        <div class="inline-flex items-center gap-2 px-4 py-1 rounded-full bg-yellow-400/20 border border-yellow-400/50 text-yellow-300 text-xs font-extrabold uppercase tracking-wider mb-3">
+          <span>🏆 AI Jüri Gerekçeli Kararı</span>
+          <span>•</span>
+          <span id="results-provider-label">Yapay Zeka</span>
+        </div>
+        <h2 id="results-winner-headline" class="font-display text-3xl md:text-5xl font-bold text-white mb-4">
+          Şampiyon Açıklanıyor!
+        </h2>
+        <p id="results-verdict" class="text-lg md:text-xl text-slate-200 max-w-3xl mx-auto leading-relaxed min-h-[3.5rem]"></p>
+      </div>
+
+      <!-- Podyum (İlk 3) -->
+      <div id="results-podium" class="grid grid-cols-1 md:grid-cols-3 gap-4 items-end"></div>
+
+      <!-- Detaylı AI Jüri Karneleri -->
+      <div>
+        <h3 class="font-display text-2xl font-bold mb-4">📜 Tüm Oyuncuların AI Jüri Karnesi</h3>
+        <div id="results-cards" class="grid grid-cols-1 md:grid-cols-2 gap-5"></div>
+      </div>
+
+      <!-- Alt Aksiyonlar -->
+      <div class="flex justify-center pt-4">
+        <button id="btn-return-lobby"
+          class="hidden party-btn px-8 py-4 rounded-2xl bg-gradient-to-r from-yellow-400 to-amber-500 text-slate-950 font-display font-bold text-xl">
+          🔄 LOBİYE DÖN & YENİ OYUN KUR
+        </button>
+        <div id="results-wait-host" class="text-slate-400 font-semibold">
+          Yeni oyun için oda kurucusunun lobiye dönmesi bekleniyor...
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
